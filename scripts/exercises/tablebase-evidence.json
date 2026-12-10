@@ -1,0 +1,6044 @@
+[
+  [
+    {
+      "category": "win",
+      "dtz": 1,
+      "dtm": 1,
+      "moves": [
+        {
+          "uci": "b5b7",
+          "category": "loss",
+          "dtz": -1,
+          "dtm": null
+        },
+        {
+          "uci": "b5b1",
+          "category": "loss",
+          "dtz": -2,
+          "dtm": -2
+        },
+        {
+          "uci": "b5b2",
+          "category": "loss",
+          "dtz": -2,
+          "dtm": -2
+        },
+        {
+          "uci": "b5b3",
+          "category": "loss",
+          "dtz": -2,
+          "dtm": -2
+        },
+        {
+          "uci": "b5b4",
+          "category": "loss",
+          "dtz": -2,
+          "dtm": -2
+        },
+        {
+          "uci": "b5a6",
+          "category": "loss",
+          "dtz": -2,
+          "dtm": -2
+        },
+        {
+          "uci": "c6b6",
+          "category": "loss",
+          "dtz": -2,
+          "dtm": -2
+        },
+        {
+          "uci": "c6c7",
+          "category": "loss",
+          "dtz": -2,
+          "dtm": -2
+        },
+        {
+          "uci": "b5f1",
+          "category": "loss",
+          "dtz": -4,
+          "dtm": -4
+        },
+        {
+          "uci": "b5e2",
+          "category": "loss",
+          "dtz": -4,
+          "dtm": -4
+        },
+        {
+          "uci": "b5d3",
+          "category": "loss",
+          "dtz": -4,
+          "dtm": -4
+        },
+        {
+          "uci": "b5a4",
+          "category": "loss",
+          "dtz": -4,
+          "dtm": -4
+        },
+        {
+          "uci": "b5c4",
+          "category": "loss",
+          "dtz": -4,
+          "dtm": -4
+        },
+        {
+          "uci": "b5a5",
+          "category": "loss",
+          "dtz": -4,
+          "dtm": -4
+        },
+        {
+          "uci": "b5c5",
+          "category": "loss",
+          "dtz": -4,
+          "dtm": -4
+        },
+        {
+          "uci": "b5d5",
+          "category": "loss",
+          "dtz": -4,
+          "dtm": -4
+        },
+        {
+          "uci": "b5e5",
+          "category": "loss",
+          "dtz": -4,
+          "dtm": -4
+        },
+        {
+          "uci": "b5f5",
+          "category": "loss",
+          "dtz": -4,
+          "dtm": -4
+        },
+        {
+          "uci": "b5g5",
+          "category": "loss",
+          "dtz": -4,
+          "dtm": -4
+        },
+        {
+          "uci": "b5h5",
+          "category": "loss",
+          "dtz": -4,
+          "dtm": -4
+        },
+        {
+          "uci": "c6c5",
+          "category": "loss",
+          "dtz": -4,
+          "dtm": -4
+        },
+        {
+          "uci": "c6d5",
+          "category": "loss",
+          "dtz": -4,
+          "dtm": -4
+        },
+        {
+          "uci": "c6d6",
+          "category": "loss",
+          "dtz": -4,
+          "dtm": -4
+        },
+        {
+          "uci": "c6d7",
+          "category": "loss",
+          "dtz": -4,
+          "dtm": -4
+        },
+        {
+          "uci": "b5b6",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "b5b8",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        }
+      ],
+      "played": "b5b7"
+    }
+  ],
+  [
+    {
+      "category": "win",
+      "dtz": 1,
+      "dtm": 1,
+      "moves": [
+        {
+          "uci": "h1h8",
+          "category": "loss",
+          "dtz": -1,
+          "dtm": null
+        },
+        {
+          "uci": "h1d1",
+          "category": "loss",
+          "dtz": -2,
+          "dtm": -2
+        },
+        {
+          "uci": "h1e1",
+          "category": "loss",
+          "dtz": -2,
+          "dtm": -2
+        },
+        {
+          "uci": "h1f1",
+          "category": "loss",
+          "dtz": -2,
+          "dtm": -2
+        },
+        {
+          "uci": "h1g1",
+          "category": "loss",
+          "dtz": -2,
+          "dtm": -2
+        },
+        {
+          "uci": "h1h2",
+          "category": "loss",
+          "dtz": -2,
+          "dtm": -2
+        },
+        {
+          "uci": "h1h3",
+          "category": "loss",
+          "dtz": -2,
+          "dtm": -2
+        },
+        {
+          "uci": "h1h4",
+          "category": "loss",
+          "dtz": -2,
+          "dtm": -2
+        },
+        {
+          "uci": "h1h5",
+          "category": "loss",
+          "dtz": -2,
+          "dtm": -2
+        },
+        {
+          "uci": "h1h6",
+          "category": "loss",
+          "dtz": -2,
+          "dtm": -2
+        },
+        {
+          "uci": "h1h7",
+          "category": "loss",
+          "dtz": -2,
+          "dtm": -2
+        },
+        {
+          "uci": "b6c7",
+          "category": "loss",
+          "dtz": -2,
+          "dtm": -2
+        },
+        {
+          "uci": "h1a1",
+          "category": "loss",
+          "dtz": -4,
+          "dtm": -4
+        },
+        {
+          "uci": "h1b1",
+          "category": "loss",
+          "dtz": -4,
+          "dtm": -4
+        },
+        {
+          "uci": "h1c1",
+          "category": "loss",
+          "dtz": -4,
+          "dtm": -4
+        },
+        {
+          "uci": "b6a6",
+          "category": "loss",
+          "dtz": -4,
+          "dtm": -4
+        },
+        {
+          "uci": "b6c6",
+          "category": "loss",
+          "dtz": -4,
+          "dtm": -4
+        },
+        {
+          "uci": "b6b5",
+          "category": "loss",
+          "dtz": -8,
+          "dtm": -8
+        },
+        {
+          "uci": "b6a5",
+          "category": "loss",
+          "dtz": -10,
+          "dtm": -10
+        },
+        {
+          "uci": "b6c5",
+          "category": "loss",
+          "dtz": -10,
+          "dtm": -10
+        }
+      ],
+      "played": "h1h8"
+    }
+  ],
+  [
+    {
+      "category": "win",
+      "dtz": 3,
+      "dtm": 21,
+      "moves": [
+        {
+          "uci": "e6d7",
+          "category": "loss",
+          "dtz": -2,
+          "dtm": -20
+        },
+        {
+          "uci": "e6d6",
+          "category": "loss",
+          "dtz": -6,
+          "dtm": -26
+        },
+        {
+          "uci": "e6f6",
+          "category": "loss",
+          "dtz": -6,
+          "dtm": -26
+        },
+        {
+          "uci": "e6d5",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "e6f5",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        }
+      ],
+      "played": "e6d7"
+    },
+    {
+      "category": "loss",
+      "dtz": -2,
+      "dtm": -20,
+      "moves": [
+        {
+          "uci": "f8f7",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 19
+        },
+        {
+          "uci": "f8g7",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 19
+        },
+        {
+          "uci": "f8g8",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 17
+        }
+      ],
+      "played": "f8f7"
+    },
+    {
+      "category": "win",
+      "dtz": 1,
+      "dtm": 19,
+      "moves": [
+        {
+          "uci": "e5e6",
+          "category": "loss",
+          "dtz": -2,
+          "dtm": -18
+        },
+        {
+          "uci": "d7d6",
+          "category": "loss",
+          "dtz": -6,
+          "dtm": -26
+        },
+        {
+          "uci": "d7c6",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "d7c7",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "d7c8",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "d7d8",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        }
+      ],
+      "played": "e5e6"
+    },
+    {
+      "category": "loss",
+      "dtz": -2,
+      "dtm": -18,
+      "moves": [
+        {
+          "uci": "f7f6",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 17
+        },
+        {
+          "uci": "f7g6",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 15
+        },
+        {
+          "uci": "f7g7",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 15
+        },
+        {
+          "uci": "f7f8",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 13
+        },
+        {
+          "uci": "f7g8",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 13
+        }
+      ],
+      "played": "f7f6"
+    },
+    {
+      "category": "win",
+      "dtz": 1,
+      "dtm": 17,
+      "moves": [
+        {
+          "uci": "e6e7",
+          "category": "loss",
+          "dtz": -2,
+          "dtm": -16
+        },
+        {
+          "uci": "d7d6",
+          "category": "loss",
+          "dtz": -2,
+          "dtm": -18
+        },
+        {
+          "uci": "d7c6",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "d7c7",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "d7c8",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "d7d8",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "d7e8",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        }
+      ],
+      "played": "e6e7"
+    }
+  ],
+  [
+    {
+      "category": "draw",
+      "dtz": 0,
+      "dtm": 0,
+      "moves": [
+        {
+          "uci": "a6a7",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "b6a5",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "b6b5",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "b6c5",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "b6c6",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "b6c7",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        }
+      ],
+      "played": "a6a7"
+    }
+  ],
+  [
+    {
+      "category": "draw",
+      "dtz": 0,
+      "dtm": 0,
+      "moves": [
+        {
+          "uci": "e5d4",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "e5f4",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "e5d5",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "e5f5",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        }
+      ],
+      "played": "e5d4"
+    },
+    {
+      "category": "draw",
+      "dtz": 0,
+      "dtm": 0,
+      "moves": [
+        {
+          "uci": "e7d6",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "e7e6",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "e7d8",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "e7e8",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "e7f6",
+          "category": "win",
+          "dtz": 7,
+          "dtm": 31
+        },
+        {
+          "uci": "e7d7",
+          "category": "win",
+          "dtz": 7,
+          "dtm": 31
+        },
+        {
+          "uci": "e7f7",
+          "category": "win",
+          "dtz": 7,
+          "dtm": 31
+        },
+        {
+          "uci": "e7f8",
+          "category": "win",
+          "dtz": 7,
+          "dtm": 31
+        }
+      ],
+      "played": "e7d6"
+    },
+    {
+      "category": "draw",
+      "dtz": 0,
+      "dtm": 0,
+      "moves": [
+        {
+          "uci": "e4e5",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "d4c3",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "d4d3",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "d4e3",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "d4c4",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        }
+      ],
+      "played": "e4e5"
+    },
+    {
+      "category": "draw",
+      "dtz": 0,
+      "dtm": 0,
+      "moves": [
+        {
+          "uci": "d6c6",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "d6e6",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "d6c7",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "d6d7",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "d6e7",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        }
+      ],
+      "played": "d6c6"
+    },
+    {
+      "category": "draw",
+      "dtz": 0,
+      "dtm": 0,
+      "moves": [
+        {
+          "uci": "e5e6",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "d4c3",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "d4d3",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "d4e3",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "d4c4",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "d4e4",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        }
+      ],
+      "played": "e5e6"
+    }
+  ],
+  [
+    {
+      "category": "loss",
+      "dtz": -4,
+      "dtm": -28,
+      "moves": [
+        {
+          "uci": "e7d7",
+          "category": "win",
+          "dtz": 3,
+          "dtm": 27
+        },
+        {
+          "uci": "e7f7",
+          "category": "win",
+          "dtz": 3,
+          "dtm": 25
+        },
+        {
+          "uci": "e7e8",
+          "category": "win",
+          "dtz": 3,
+          "dtm": 25
+        },
+        {
+          "uci": "e7f8",
+          "category": "win",
+          "dtz": 3,
+          "dtm": 25
+        },
+        {
+          "uci": "e7d8",
+          "category": "win",
+          "dtz": 3,
+          "dtm": 23
+        }
+      ],
+      "played": "e7d7"
+    },
+    {
+      "category": "win",
+      "dtz": 3,
+      "dtm": 27,
+      "moves": [
+        {
+          "uci": "e5f6",
+          "category": "loss",
+          "dtz": -2,
+          "dtm": -26
+        },
+        {
+          "uci": "e5d5",
+          "category": "loss",
+          "dtz": -6,
+          "dtm": -30
+        },
+        {
+          "uci": "e5f5",
+          "category": "loss",
+          "dtz": -6,
+          "dtm": -30
+        },
+        {
+          "uci": "e5d4",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "e5f4",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        }
+      ],
+      "played": "e5f6"
+    },
+    {
+      "category": "loss",
+      "dtz": -2,
+      "dtm": -26,
+      "moves": [
+        {
+          "uci": "d7d8",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 25
+        },
+        {
+          "uci": "d7c6",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 23
+        },
+        {
+          "uci": "d7d6",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 23
+        },
+        {
+          "uci": "d7c7",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 23
+        },
+        {
+          "uci": "d7c8",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 23
+        },
+        {
+          "uci": "d7e8",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 23
+        }
+      ],
+      "played": "d7d8"
+    },
+    {
+      "category": "win",
+      "dtz": 1,
+      "dtm": 25,
+      "moves": [
+        {
+          "uci": "f6f7",
+          "category": "loss",
+          "dtz": -2,
+          "dtm": -24
+        },
+        {
+          "uci": "e4e5",
+          "category": "loss",
+          "dtz": -6,
+          "dtm": -26
+        },
+        {
+          "uci": "f6e6",
+          "category": "loss",
+          "dtz": -2,
+          "dtm": -26
+        },
+        {
+          "uci": "f6f5",
+          "category": "loss",
+          "dtz": -6,
+          "dtm": -30
+        },
+        {
+          "uci": "f6e5",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "f6g5",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "f6g6",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "f6g7",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        }
+      ],
+      "played": "f6f7"
+    },
+    {
+      "category": "loss",
+      "dtz": -2,
+      "dtm": -24,
+      "moves": [
+        {
+          "uci": "d8c7",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 23
+        },
+        {
+          "uci": "d8d7",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 23
+        },
+        {
+          "uci": "d8c8",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 23
+        }
+      ],
+      "played": "d8c7"
+    }
+  ],
+  [
+    {
+      "category": "win",
+      "dtz": 1,
+      "dtm": 25,
+      "moves": [
+        {
+          "uci": "c6c7",
+          "category": "loss",
+          "dtz": -2,
+          "dtm": -24
+        },
+        {
+          "uci": "a1a2",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "a1b2",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "a1b1",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 25
+        }
+      ],
+      "played": "c6c7"
+    },
+    {
+      "category": "loss",
+      "dtz": -2,
+      "dtm": -24,
+      "moves": [
+        {
+          "uci": "h8g7",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 23
+        },
+        {
+          "uci": "h8g8",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 23
+        },
+        {
+          "uci": "h8h7",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 21
+        },
+        {
+          "uci": "f3f2",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 21
+        }
+      ],
+      "played": "h8g7"
+    },
+    {
+      "category": "win",
+      "dtz": 1,
+      "dtm": 23,
+      "moves": [
+        {
+          "uci": "c7c8q",
+          "category": "loss",
+          "dtz": -4,
+          "dtm": -22
+        },
+        {
+          "uci": "c7c8r",
+          "category": "loss",
+          "dtz": -4,
+          "dtm": -38
+        },
+        {
+          "uci": "c7c8b",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "a1b1",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "a1a2",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "a1b2",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "c7c8n",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 23
+        }
+      ],
+      "played": "c7c8q"
+    },
+    {
+      "category": "loss",
+      "dtz": -4,
+      "dtm": -22,
+      "moves": [
+        {
+          "uci": "g7f6",
+          "category": "win",
+          "dtz": 3,
+          "dtm": 21
+        },
+        {
+          "uci": "g7f7",
+          "category": "win",
+          "dtz": 3,
+          "dtm": 21
+        },
+        {
+          "uci": "g7g6",
+          "category": "win",
+          "dtz": 3,
+          "dtm": 19
+        },
+        {
+          "uci": "g7h6",
+          "category": "win",
+          "dtz": 3,
+          "dtm": 19
+        },
+        {
+          "uci": "g7h7",
+          "category": "win",
+          "dtz": 3,
+          "dtm": 19
+        },
+        {
+          "uci": "f3f2",
+          "category": "win",
+          "dtz": 3,
+          "dtm": 19
+        }
+      ],
+      "played": "g7f6"
+    },
+    {
+      "category": "win",
+      "dtz": 3,
+      "dtm": 21,
+      "moves": [
+        {
+          "uci": "c8c3",
+          "category": "loss",
+          "dtz": -2,
+          "dtm": -20
+        },
+        {
+          "uci": "c8c6",
+          "category": "loss",
+          "dtz": -2,
+          "dtm": -20
+        },
+        {
+          "uci": "c8f8",
+          "category": "loss",
+          "dtz": -2,
+          "dtm": -20
+        },
+        {
+          "uci": "a1b2",
+          "category": "loss",
+          "dtz": -8,
+          "dtm": -20
+        },
+        {
+          "uci": "c8h3",
+          "category": "loss",
+          "dtz": -2,
+          "dtm": -22
+        },
+        {
+          "uci": "c8g4",
+          "category": "loss",
+          "dtz": -2,
+          "dtm": -22
+        },
+        {
+          "uci": "c8b7",
+          "category": "loss",
+          "dtz": -2,
+          "dtm": -22
+        },
+        {
+          "uci": "c8a8",
+          "category": "loss",
+          "dtz": -2,
+          "dtm": -22
+        },
+        {
+          "uci": "c8c5",
+          "category": "loss",
+          "dtz": -4,
+          "dtm": -22
+        },
+        {
+          "uci": "c8c1",
+          "category": "loss",
+          "dtz": -6,
+          "dtm": -22
+        },
+        {
+          "uci": "c8c4",
+          "category": "loss",
+          "dtz": -6,
+          "dtm": -22
+        },
+        {
+          "uci": "c8c7",
+          "category": "loss",
+          "dtz": -6,
+          "dtm": -22
+        },
+        {
+          "uci": "c8b8",
+          "category": "loss",
+          "dtz": -6,
+          "dtm": -22
+        },
+        {
+          "uci": "c8e8",
+          "category": "loss",
+          "dtz": -6,
+          "dtm": -22
+        },
+        {
+          "uci": "c8g8",
+          "category": "loss",
+          "dtz": -6,
+          "dtm": -22
+        },
+        {
+          "uci": "c8c2",
+          "category": "loss",
+          "dtz": -8,
+          "dtm": -22
+        },
+        {
+          "uci": "c8d7",
+          "category": "loss",
+          "dtz": -8,
+          "dtm": -22
+        },
+        {
+          "uci": "c8d8",
+          "category": "loss",
+          "dtz": -8,
+          "dtm": -22
+        },
+        {
+          "uci": "c8h8",
+          "category": "loss",
+          "dtz": -8,
+          "dtm": -22
+        },
+        {
+          "uci": "a1b1",
+          "category": "loss",
+          "dtz": -8,
+          "dtm": -22
+        },
+        {
+          "uci": "a1a2",
+          "category": "loss",
+          "dtz": -8,
+          "dtm": -22
+        },
+        {
+          "uci": "c8a6",
+          "category": "loss",
+          "dtz": -8,
+          "dtm": -24
+        },
+        {
+          "uci": "c8f5",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 19
+        },
+        {
+          "uci": "c8e6",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 17
+        }
+      ],
+      "played": "c8c3"
+    }
+  ],
+  [
+    {
+      "category": "win",
+      "dtz": 1,
+      "dtm": 25,
+      "moves": [
+        {
+          "uci": "f3f2",
+          "category": "loss",
+          "dtz": -2,
+          "dtm": -24
+        },
+        {
+          "uci": "h8g7",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h8h7",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h8g8",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 25
+        }
+      ],
+      "played": "f3f2"
+    },
+    {
+      "category": "loss",
+      "dtz": -2,
+      "dtm": -24,
+      "moves": [
+        {
+          "uci": "a1b1",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 23
+        },
+        {
+          "uci": "a1b2",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 23
+        },
+        {
+          "uci": "a1a2",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 21
+        },
+        {
+          "uci": "c6c7",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 21
+        }
+      ],
+      "played": "a1b1"
+    },
+    {
+      "category": "win",
+      "dtz": 1,
+      "dtm": 23,
+      "moves": [
+        {
+          "uci": "f2f1q",
+          "category": "loss",
+          "dtz": -4,
+          "dtm": -22
+        },
+        {
+          "uci": "h8g7",
+          "category": "loss",
+          "dtz": -2,
+          "dtm": -22
+        },
+        {
+          "uci": "h8h7",
+          "category": "loss",
+          "dtz": -2,
+          "dtm": -22
+        },
+        {
+          "uci": "h8g8",
+          "category": "loss",
+          "dtz": -2,
+          "dtm": -24
+        },
+        {
+          "uci": "f2f1r",
+          "category": "loss",
+          "dtz": -4,
+          "dtm": -36
+        },
+        {
+          "uci": "f2f1b",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "f2f1n",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 25
+        }
+      ],
+      "played": "f2f1q"
+    },
+    {
+      "category": "loss",
+      "dtz": -4,
+      "dtm": -22,
+      "moves": [
+        {
+          "uci": "b1c2",
+          "category": "win",
+          "dtz": 3,
+          "dtm": 21
+        },
+        {
+          "uci": "b1a2",
+          "category": "win",
+          "dtz": 3,
+          "dtm": 19
+        },
+        {
+          "uci": "b1b2",
+          "category": "win",
+          "dtz": 3,
+          "dtm": 19
+        }
+      ],
+      "played": "b1c2"
+    },
+    {
+      "category": "win",
+      "dtz": 3,
+      "dtm": 21,
+      "moves": [
+        {
+          "uci": "f1g2",
+          "category": "loss",
+          "dtz": -2,
+          "dtm": -20
+        },
+        {
+          "uci": "f1c4",
+          "category": "loss",
+          "dtz": -2,
+          "dtm": -20
+        },
+        {
+          "uci": "f1h3",
+          "category": "loss",
+          "dtz": -4,
+          "dtm": -20
+        },
+        {
+          "uci": "h8g7",
+          "category": "loss",
+          "dtz": -4,
+          "dtm": -20
+        },
+        {
+          "uci": "h8h7",
+          "category": "loss",
+          "dtz": -4,
+          "dtm": -20
+        },
+        {
+          "uci": "f1h1",
+          "category": "loss",
+          "dtz": -2,
+          "dtm": -22
+        },
+        {
+          "uci": "f1f3",
+          "category": "loss",
+          "dtz": -2,
+          "dtm": -22
+        },
+        {
+          "uci": "f1b5",
+          "category": "loss",
+          "dtz": -2,
+          "dtm": -22
+        },
+        {
+          "uci": "f1a6",
+          "category": "loss",
+          "dtz": -2,
+          "dtm": -22
+        },
+        {
+          "uci": "f1f6",
+          "category": "loss",
+          "dtz": -2,
+          "dtm": -22
+        },
+        {
+          "uci": "f1g1",
+          "category": "loss",
+          "dtz": -4,
+          "dtm": -22
+        },
+        {
+          "uci": "f1e2",
+          "category": "loss",
+          "dtz": -4,
+          "dtm": -22
+        },
+        {
+          "uci": "f1f2",
+          "category": "loss",
+          "dtz": -4,
+          "dtm": -22
+        },
+        {
+          "uci": "f1f4",
+          "category": "loss",
+          "dtz": -4,
+          "dtm": -22
+        },
+        {
+          "uci": "f1f5",
+          "category": "loss",
+          "dtz": -4,
+          "dtm": -22
+        },
+        {
+          "uci": "f1f7",
+          "category": "loss",
+          "dtz": -4,
+          "dtm": -22
+        },
+        {
+          "uci": "f1f8",
+          "category": "loss",
+          "dtz": -4,
+          "dtm": -22
+        },
+        {
+          "uci": "h8g8",
+          "category": "loss",
+          "dtz": -4,
+          "dtm": -22
+        },
+        {
+          "uci": "f1a1",
+          "category": "loss",
+          "dtz": -4,
+          "dtm": -24
+        },
+        {
+          "uci": "f1e1",
+          "category": "loss",
+          "dtz": -4,
+          "dtm": -24
+        },
+        {
+          "uci": "f1b1",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 21
+        },
+        {
+          "uci": "f1c1",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 21
+        },
+        {
+          "uci": "f1d1",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 21
+        },
+        {
+          "uci": "f1d3",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 17
+        }
+      ],
+      "played": "f1g2"
+    }
+  ],
+  [
+    {
+      "category": "draw",
+      "dtz": 0,
+      "dtm": 0,
+      "moves": [
+        {
+          "uci": "a8a2",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "a8a5",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "a8a6",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "a8a7",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "a8b8",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1g1",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1g2",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1h2",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "a8g8",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 49
+        },
+        {
+          "uci": "a8f8",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 41
+        },
+        {
+          "uci": "a8d8",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 27
+        },
+        {
+          "uci": "a8e8",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 27
+        },
+        {
+          "uci": "a8c8",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 25
+        },
+        {
+          "uci": "a8a3",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 19
+        },
+        {
+          "uci": "a8a4",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 19
+        },
+        {
+          "uci": "a8h8",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 17
+        }
+      ],
+      "played": "a8a2"
+    },
+    {
+      "category": "draw",
+      "dtz": 0,
+      "dtm": 0,
+      "moves": [
+        {
+          "uci": "b3a2",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "b3c4",
+          "category": "win",
+          "dtz": 29,
+          "dtm": 29
+        },
+        {
+          "uci": "b3b4",
+          "category": "win",
+          "dtz": 27,
+          "dtm": 27
+        },
+        {
+          "uci": "b3c3",
+          "category": "win",
+          "dtz": 25,
+          "dtm": 25
+        }
+      ],
+      "played": "b3a2"
+    }
+  ],
+  [
+    {
+      "category": "win",
+      "dtz": 3,
+      "dtm": 31,
+      "moves": [
+        {
+          "uci": "a8a5",
+          "category": "loss",
+          "dtz": -2,
+          "dtm": -30
+        },
+        {
+          "uci": "a8a6",
+          "category": "loss",
+          "dtz": -2,
+          "dtm": -30
+        },
+        {
+          "uci": "a8a7",
+          "category": "loss",
+          "dtz": -2,
+          "dtm": -30
+        },
+        {
+          "uci": "a8b8",
+          "category": "loss",
+          "dtz": -6,
+          "dtm": -34
+        },
+        {
+          "uci": "a8a2",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "a8a4",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "c1d1",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "c1d2",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "a8e8",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 45
+        },
+        {
+          "uci": "a8g8",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 31
+        },
+        {
+          "uci": "a8c8",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 25
+        },
+        {
+          "uci": "a8f8",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 25
+        },
+        {
+          "uci": "a8a3",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 19
+        },
+        {
+          "uci": "a8d8",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 19
+        },
+        {
+          "uci": "a8h8",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 17
+        }
+      ],
+      "played": "a8a5"
+    },
+    {
+      "category": "loss",
+      "dtz": -2,
+      "dtm": -30,
+      "moves": [
+        {
+          "uci": "b3c3",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 29
+        },
+        {
+          "uci": "b3b4",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 29
+        },
+        {
+          "uci": "b3c4",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 29
+        },
+        {
+          "uci": "a2a1q",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 29
+        },
+        {
+          "uci": "a2a1r",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 29
+        },
+        {
+          "uci": "a2a1b",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 29
+        },
+        {
+          "uci": "a2a1n",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 29
+        }
+      ],
+      "played": "b3c3"
+    },
+    {
+      "category": "win",
+      "dtz": 1,
+      "dtm": 29,
+      "moves": [
+        {
+          "uci": "a5a2",
+          "category": "loss",
+          "dtz": -28,
+          "dtm": -28
+        },
+        {
+          "uci": "a5a3",
+          "category": "loss",
+          "dtz": -2,
+          "dtm": -30
+        },
+        {
+          "uci": "a5a4",
+          "category": "loss",
+          "dtz": -4,
+          "dtm": -32
+        },
+        {
+          "uci": "a5a6",
+          "category": "loss",
+          "dtz": -4,
+          "dtm": -32
+        },
+        {
+          "uci": "a5a7",
+          "category": "loss",
+          "dtz": -4,
+          "dtm": -32
+        },
+        {
+          "uci": "a5a8",
+          "category": "loss",
+          "dtz": -4,
+          "dtm": -32
+        },
+        {
+          "uci": "a5c5",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "c1d1",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "a5b5",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 9
+        },
+        {
+          "uci": "a5d5",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 1
+        },
+        {
+          "uci": "a5e5",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 1
+        },
+        {
+          "uci": "a5f5",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 1
+        },
+        {
+          "uci": "a5g5",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 1
+        },
+        {
+          "uci": "a5h5",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 1
+        }
+      ],
+      "played": "a5a2"
+    },
+    {
+      "category": "loss",
+      "dtz": -28,
+      "dtm": -28,
+      "moves": [
+        {
+          "uci": "c3c4",
+          "category": "win",
+          "dtz": 27,
+          "dtm": 27
+        },
+        {
+          "uci": "c3d4",
+          "category": "win",
+          "dtz": 27,
+          "dtm": 27
+        },
+        {
+          "uci": "c3d3",
+          "category": "win",
+          "dtz": 25,
+          "dtm": 25
+        },
+        {
+          "uci": "c3b3",
+          "category": "win",
+          "dtz": 21,
+          "dtm": 21
+        },
+        {
+          "uci": "c3b4",
+          "category": "win",
+          "dtz": 21,
+          "dtm": 21
+        }
+      ],
+      "played": "c3c4"
+    },
+    {
+      "category": "win",
+      "dtz": 27,
+      "dtm": 27,
+      "moves": [
+        {
+          "uci": "a2d2",
+          "category": "loss",
+          "dtz": -26,
+          "dtm": -26
+        },
+        {
+          "uci": "c1d2",
+          "category": "loss",
+          "dtz": -26,
+          "dtm": -26
+        },
+        {
+          "uci": "a2a1",
+          "category": "loss",
+          "dtz": -28,
+          "dtm": -28
+        },
+        {
+          "uci": "a2e2",
+          "category": "loss",
+          "dtz": -28,
+          "dtm": -28
+        },
+        {
+          "uci": "a2h2",
+          "category": "loss",
+          "dtz": -28,
+          "dtm": -28
+        },
+        {
+          "uci": "a2a3",
+          "category": "loss",
+          "dtz": -28,
+          "dtm": -28
+        },
+        {
+          "uci": "a2a4",
+          "category": "loss",
+          "dtz": -28,
+          "dtm": -28
+        },
+        {
+          "uci": "a2a5",
+          "category": "loss",
+          "dtz": -28,
+          "dtm": -28
+        },
+        {
+          "uci": "a2a6",
+          "category": "loss",
+          "dtz": -28,
+          "dtm": -28
+        },
+        {
+          "uci": "a2a7",
+          "category": "loss",
+          "dtz": -28,
+          "dtm": -28
+        },
+        {
+          "uci": "a2a8",
+          "category": "loss",
+          "dtz": -28,
+          "dtm": -28
+        },
+        {
+          "uci": "c1b1",
+          "category": "loss",
+          "dtz": -28,
+          "dtm": -28
+        },
+        {
+          "uci": "c1d1",
+          "category": "loss",
+          "dtz": -28,
+          "dtm": -28
+        },
+        {
+          "uci": "c1b2",
+          "category": "loss",
+          "dtz": -28,
+          "dtm": -28
+        },
+        {
+          "uci": "c1c2",
+          "category": "loss",
+          "dtz": -28,
+          "dtm": -28
+        },
+        {
+          "uci": "a2b2",
+          "category": "loss",
+          "dtz": -30,
+          "dtm": -30
+        },
+        {
+          "uci": "a2c2",
+          "category": "loss",
+          "dtz": -30,
+          "dtm": -30
+        },
+        {
+          "uci": "a2f2",
+          "category": "loss",
+          "dtz": -30,
+          "dtm": -30
+        },
+        {
+          "uci": "a2g2",
+          "category": "loss",
+          "dtz": -30,
+          "dtm": -30
+        }
+      ],
+      "played": "a2d2"
+    }
+  ],
+  [
+    {
+      "category": "win",
+      "dtz": 15,
+      "dtm": 41,
+      "moves": [
+        {
+          "uci": "c1d1",
+          "category": "loss",
+          "dtz": -14,
+          "dtm": -40
+        },
+        {
+          "uci": "c1c4",
+          "category": "loss",
+          "dtz": -14,
+          "dtm": -40
+        },
+        {
+          "uci": "c1b1",
+          "category": "loss",
+          "dtz": -16,
+          "dtm": -42
+        },
+        {
+          "uci": "c1e1",
+          "category": "loss",
+          "dtz": -16,
+          "dtm": -42
+        },
+        {
+          "uci": "c1f1",
+          "category": "loss",
+          "dtz": -16,
+          "dtm": -42
+        },
+        {
+          "uci": "c1g1",
+          "category": "loss",
+          "dtz": -16,
+          "dtm": -42
+        },
+        {
+          "uci": "c1h1",
+          "category": "loss",
+          "dtz": -16,
+          "dtm": -42
+        },
+        {
+          "uci": "c1c3",
+          "category": "loss",
+          "dtz": -16,
+          "dtm": -42
+        },
+        {
+          "uci": "c1c7",
+          "category": "loss",
+          "dtz": -16,
+          "dtm": -42
+        },
+        {
+          "uci": "c1c5",
+          "category": "loss",
+          "dtz": -14,
+          "dtm": -44
+        },
+        {
+          "uci": "c1c8",
+          "category": "loss",
+          "dtz": -16,
+          "dtm": -44
+        },
+        {
+          "uci": "c1a1",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "c1c6",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "c1c2",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 35
+        }
+      ],
+      "played": "c1d1"
+    },
+    {
+      "category": "loss",
+      "dtz": -14,
+      "dtm": -40,
+      "moves": [
+        {
+          "uci": "d7e7",
+          "category": "win",
+          "dtz": 13,
+          "dtm": 39
+        },
+        {
+          "uci": "d7e6",
+          "category": "win",
+          "dtz": 11,
+          "dtm": 39
+        },
+        {
+          "uci": "d7e8",
+          "category": "win",
+          "dtz": 7,
+          "dtm": 27
+        },
+        {
+          "uci": "d7c6",
+          "category": "win",
+          "dtz": 3,
+          "dtm": 27
+        },
+        {
+          "uci": "a2d2",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 13
+        }
+      ],
+      "played": "d7e7"
+    },
+    {
+      "category": "win",
+      "dtz": 13,
+      "dtm": 39,
+      "moves": [
+        {
+          "uci": "d1d4",
+          "category": "loss",
+          "dtz": -12,
+          "dtm": -38
+        },
+        {
+          "uci": "d1d5",
+          "category": "loss",
+          "dtz": -12,
+          "dtm": -40
+        },
+        {
+          "uci": "d1d3",
+          "category": "loss",
+          "dtz": -14,
+          "dtm": -40
+        },
+        {
+          "uci": "d1b1",
+          "category": "loss",
+          "dtz": -16,
+          "dtm": -42
+        },
+        {
+          "uci": "d1c1",
+          "category": "loss",
+          "dtz": -16,
+          "dtm": -42
+        },
+        {
+          "uci": "d1e1",
+          "category": "loss",
+          "dtz": -16,
+          "dtm": -42
+        },
+        {
+          "uci": "d1f1",
+          "category": "loss",
+          "dtz": -16,
+          "dtm": -42
+        },
+        {
+          "uci": "d1g1",
+          "category": "loss",
+          "dtz": -16,
+          "dtm": -42
+        },
+        {
+          "uci": "d1h1",
+          "category": "loss",
+          "dtz": -16,
+          "dtm": -42
+        },
+        {
+          "uci": "b8c7",
+          "category": "loss",
+          "dtz": -16,
+          "dtm": -42
+        },
+        {
+          "uci": "b8c8",
+          "category": "loss",
+          "dtz": -16,
+          "dtm": -42
+        },
+        {
+          "uci": "d1a1",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "d1d2",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "d1d6",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "d1d7",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "d1d8",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        }
+      ],
+      "played": "d1d4"
+    },
+    {
+      "category": "loss",
+      "dtz": -12,
+      "dtm": -38,
+      "moves": [
+        {
+          "uci": "e7e6",
+          "category": "win",
+          "dtz": 11,
+          "dtm": 37
+        },
+        {
+          "uci": "a2a1",
+          "category": "win",
+          "dtz": 11,
+          "dtm": 35
+        },
+        {
+          "uci": "a2a3",
+          "category": "win",
+          "dtz": 11,
+          "dtm": 35
+        },
+        {
+          "uci": "a2b2",
+          "category": "win",
+          "dtz": 5,
+          "dtm": 35
+        },
+        {
+          "uci": "a2e2",
+          "category": "win",
+          "dtz": 5,
+          "dtm": 35
+        },
+        {
+          "uci": "a2f2",
+          "category": "win",
+          "dtz": 5,
+          "dtm": 35
+        },
+        {
+          "uci": "a2g2",
+          "category": "win",
+          "dtz": 5,
+          "dtm": 35
+        },
+        {
+          "uci": "a2h2",
+          "category": "win",
+          "dtz": 5,
+          "dtm": 35
+        },
+        {
+          "uci": "a2c2",
+          "category": "win",
+          "dtz": 5,
+          "dtm": 33
+        },
+        {
+          "uci": "e7f6",
+          "category": "win",
+          "dtz": 7,
+          "dtm": 31
+        },
+        {
+          "uci": "a2a5",
+          "category": "win",
+          "dtz": 5,
+          "dtm": 29
+        },
+        {
+          "uci": "a2a6",
+          "category": "win",
+          "dtz": 5,
+          "dtm": 29
+        },
+        {
+          "uci": "e7f7",
+          "category": "win",
+          "dtz": 7,
+          "dtm": 27
+        },
+        {
+          "uci": "e7e8",
+          "category": "win",
+          "dtz": 7,
+          "dtm": 27
+        },
+        {
+          "uci": "e7f8",
+          "category": "win",
+          "dtz": 7,
+          "dtm": 25
+        },
+        {
+          "uci": "a2d2",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 13
+        },
+        {
+          "uci": "a2a4",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 13
+        },
+        {
+          "uci": "a2a7",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 11
+        },
+        {
+          "uci": "a2a8",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 9
+        }
+      ],
+      "played": "a2a1"
+    },
+    {
+      "category": "win",
+      "dtz": 11,
+      "dtm": 35,
+      "moves": [
+        {
+          "uci": "b8c7",
+          "category": "loss",
+          "dtz": -10,
+          "dtm": -34
+        },
+        {
+          "uci": "b8c8",
+          "category": "loss",
+          "dtz": -14,
+          "dtm": -38
+        },
+        {
+          "uci": "d4d5",
+          "category": "loss",
+          "dtz": -12,
+          "dtm": -40
+        },
+        {
+          "uci": "d4d2",
+          "category": "loss",
+          "dtz": -14,
+          "dtm": -40
+        },
+        {
+          "uci": "d4d3",
+          "category": "loss",
+          "dtz": -14,
+          "dtm": -40
+        },
+        {
+          "uci": "d4b4",
+          "category": "loss",
+          "dtz": -14,
+          "dtm": -40
+        },
+        {
+          "uci": "d4c4",
+          "category": "loss",
+          "dtz": -14,
+          "dtm": -40
+        },
+        {
+          "uci": "d4e4",
+          "category": "loss",
+          "dtz": -14,
+          "dtm": -40
+        },
+        {
+          "uci": "d4f4",
+          "category": "loss",
+          "dtz": -14,
+          "dtm": -40
+        },
+        {
+          "uci": "d4g4",
+          "category": "loss",
+          "dtz": -14,
+          "dtm": -40
+        },
+        {
+          "uci": "d4h4",
+          "category": "loss",
+          "dtz": -14,
+          "dtm": -40
+        },
+        {
+          "uci": "d4d1",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "d4a4",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "d4d6",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "d4d7",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "d4d8",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        }
+      ],
+      "played": "b8c7"
+    },
+    {
+      "category": "loss",
+      "dtz": -10,
+      "dtm": -34,
+      "moves": [
+        {
+          "uci": "a1c1",
+          "category": "win",
+          "dtz": 9,
+          "dtm": 33
+        },
+        {
+          "uci": "a1b1",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 29
+        },
+        {
+          "uci": "a1a7",
+          "category": "win",
+          "dtz": 3,
+          "dtm": 27
+        },
+        {
+          "uci": "a1e1",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 19
+        },
+        {
+          "uci": "a1f1",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 19
+        },
+        {
+          "uci": "a1g1",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 19
+        },
+        {
+          "uci": "a1h1",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 19
+        },
+        {
+          "uci": "a1a2",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 17
+        },
+        {
+          "uci": "a1a3",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 17
+        },
+        {
+          "uci": "a1a5",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 15
+        },
+        {
+          "uci": "e7e6",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 15
+        },
+        {
+          "uci": "a1a6",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 13
+        },
+        {
+          "uci": "e7f6",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 13
+        },
+        {
+          "uci": "e7f7",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 13
+        },
+        {
+          "uci": "e7e8",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 13
+        },
+        {
+          "uci": "e7f8",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 13
+        },
+        {
+          "uci": "a1d1",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 11
+        },
+        {
+          "uci": "a1a4",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 11
+        },
+        {
+          "uci": "a1a8",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 7
+        }
+      ],
+      "played": "a1c1"
+    },
+    {
+      "category": "win",
+      "dtz": 9,
+      "dtm": 33,
+      "moves": [
+        {
+          "uci": "c7b6",
+          "category": "loss",
+          "dtz": -8,
+          "dtm": -32
+        },
+        {
+          "uci": "c7b8",
+          "category": "loss",
+          "dtz": -12,
+          "dtm": -36
+        },
+        {
+          "uci": "d4c4",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        }
+      ],
+      "played": "c7b6"
+    },
+    {
+      "category": "loss",
+      "dtz": -8,
+      "dtm": -32,
+      "moves": [
+        {
+          "uci": "c1g1",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 31
+        },
+        {
+          "uci": "c1h1",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 31
+        },
+        {
+          "uci": "c1b1",
+          "category": "win",
+          "dtz": 7,
+          "dtm": 29
+        },
+        {
+          "uci": "c1f1",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 27
+        },
+        {
+          "uci": "c1e1",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 21
+        },
+        {
+          "uci": "c1a1",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 19
+        },
+        {
+          "uci": "c1c2",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 19
+        },
+        {
+          "uci": "c1c3",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 19
+        },
+        {
+          "uci": "e7e6",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 19
+        },
+        {
+          "uci": "e7f6",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 19
+        },
+        {
+          "uci": "e7f7",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 19
+        },
+        {
+          "uci": "c1d1",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 11
+        },
+        {
+          "uci": "c1c4",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 11
+        },
+        {
+          "uci": "c1c5",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 11
+        },
+        {
+          "uci": "c1c6",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 11
+        },
+        {
+          "uci": "c1c7",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 11
+        },
+        {
+          "uci": "e7e8",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 11
+        },
+        {
+          "uci": "e7f8",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 11
+        },
+        {
+          "uci": "c1c8",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 9
+        }
+      ],
+      "played": "c1b1"
+    },
+    {
+      "category": "win",
+      "dtz": 7,
+      "dtm": 29,
+      "moves": [
+        {
+          "uci": "b6c6",
+          "category": "loss",
+          "dtz": -8,
+          "dtm": -28
+        },
+        {
+          "uci": "b6a7",
+          "category": "loss",
+          "dtz": -10,
+          "dtm": -34
+        },
+        {
+          "uci": "b6c7",
+          "category": "loss",
+          "dtz": -10,
+          "dtm": -34
+        },
+        {
+          "uci": "b6a6",
+          "category": "loss",
+          "dtz": -6,
+          "dtm": -38
+        },
+        {
+          "uci": "b6a5",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "b6c5",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "d4b4",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        }
+      ],
+      "played": "b6c6"
+    },
+    {
+      "category": "loss",
+      "dtz": -8,
+      "dtm": -28,
+      "moves": [
+        {
+          "uci": "e7e6",
+          "category": "win",
+          "dtz": 7,
+          "dtm": 27
+        },
+        {
+          "uci": "b1b2",
+          "category": "win",
+          "dtz": 7,
+          "dtm": 25
+        },
+        {
+          "uci": "b1b3",
+          "category": "win",
+          "dtz": 7,
+          "dtm": 25
+        },
+        {
+          "uci": "e7f6",
+          "category": "win",
+          "dtz": 7,
+          "dtm": 25
+        },
+        {
+          "uci": "e7f7",
+          "category": "win",
+          "dtz": 7,
+          "dtm": 25
+        },
+        {
+          "uci": "b1b7",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 25
+        },
+        {
+          "uci": "e7e8",
+          "category": "win",
+          "dtz": 7,
+          "dtm": 23
+        },
+        {
+          "uci": "b1c1",
+          "category": "win",
+          "dtz": 5,
+          "dtm": 23
+        },
+        {
+          "uci": "e7f8",
+          "category": "win",
+          "dtz": 3,
+          "dtm": 23
+        },
+        {
+          "uci": "b1a1",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 15
+        },
+        {
+          "uci": "b1e1",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 15
+        },
+        {
+          "uci": "b1f1",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 15
+        },
+        {
+          "uci": "b1g1",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 15
+        },
+        {
+          "uci": "b1h1",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 15
+        },
+        {
+          "uci": "b1b4",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 11
+        },
+        {
+          "uci": "b1b5",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 11
+        },
+        {
+          "uci": "b1b6",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 11
+        },
+        {
+          "uci": "b1d1",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 9
+        }
+      ],
+      "played": "b1c1"
+    },
+    {
+      "category": "win",
+      "dtz": 5,
+      "dtm": 23,
+      "moves": [
+        {
+          "uci": "c6b5",
+          "category": "loss",
+          "dtz": -4,
+          "dtm": -22
+        },
+        {
+          "uci": "c6d5",
+          "category": "loss",
+          "dtz": -10,
+          "dtm": -30
+        },
+        {
+          "uci": "c6b6",
+          "category": "loss",
+          "dtz": -8,
+          "dtm": -32
+        },
+        {
+          "uci": "d4c4",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        }
+      ],
+      "played": "c6b5"
+    },
+    {
+      "category": "loss",
+      "dtz": -4,
+      "dtm": -22,
+      "moves": [
+        {
+          "uci": "c1b1",
+          "category": "win",
+          "dtz": 3,
+          "dtm": 21
+        },
+        {
+          "uci": "c1a1",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 19
+        },
+        {
+          "uci": "c1e1",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 19
+        },
+        {
+          "uci": "c1f1",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 19
+        },
+        {
+          "uci": "c1g1",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 19
+        },
+        {
+          "uci": "c1h1",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 19
+        },
+        {
+          "uci": "c1c2",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 19
+        },
+        {
+          "uci": "c1c3",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 19
+        },
+        {
+          "uci": "e7e6",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 19
+        },
+        {
+          "uci": "e7f6",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 19
+        },
+        {
+          "uci": "e7f7",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 19
+        },
+        {
+          "uci": "c1d1",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 11
+        },
+        {
+          "uci": "c1c4",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 11
+        },
+        {
+          "uci": "c1c5",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 11
+        },
+        {
+          "uci": "c1c6",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 11
+        },
+        {
+          "uci": "c1c7",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 11
+        },
+        {
+          "uci": "e7e8",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 11
+        },
+        {
+          "uci": "e7f8",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 11
+        },
+        {
+          "uci": "c1c8",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 9
+        }
+      ],
+      "played": "c1b1"
+    },
+    {
+      "category": "win",
+      "dtz": 3,
+      "dtm": 21,
+      "moves": [
+        {
+          "uci": "d4b4",
+          "category": "loss",
+          "dtz": -2,
+          "dtm": -20
+        },
+        {
+          "uci": "b5c6",
+          "category": "loss",
+          "dtz": -8,
+          "dtm": -28
+        },
+        {
+          "uci": "b5a6",
+          "category": "loss",
+          "dtz": -6,
+          "dtm": -38
+        },
+        {
+          "uci": "b5a4",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "b5c4",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "b5a5",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "b5c5",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        }
+      ],
+      "played": "d4b4"
+    }
+  ],
+  [
+    {
+      "category": "draw",
+      "dtz": 0,
+      "dtm": 0,
+      "moves": [
+        {
+          "uci": "b1c1",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "b1h1",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "b1b2",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "b1b3",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "b1b4",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "b1b5",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "b1b7",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "b1b8",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "b1d1",
+          "category": "win",
+          "dtz": 3,
+          "dtm": 3
+        },
+        {
+          "uci": "b1e1",
+          "category": "win",
+          "dtz": 3,
+          "dtm": 3
+        },
+        {
+          "uci": "b1f1",
+          "category": "win",
+          "dtz": 3,
+          "dtm": 3
+        },
+        {
+          "uci": "b1g1",
+          "category": "win",
+          "dtz": 3,
+          "dtm": 3
+        },
+        {
+          "uci": "b1b6",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 3
+        },
+        {
+          "uci": "b1a1",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 1
+        }
+      ],
+      "played": "b1c1"
+    },
+    {
+      "category": "draw",
+      "dtz": 0,
+      "dtm": 0,
+      "moves": [
+        {
+          "uci": "c7b6",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "c7d7",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "c7d6",
+          "category": "win",
+          "dtz": 11,
+          "dtm": 47
+        },
+        {
+          "uci": "c7d8",
+          "category": "win",
+          "dtz": 13,
+          "dtm": 39
+        },
+        {
+          "uci": "h2c2",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 15
+        }
+      ],
+      "played": "c7b6"
+    },
+    {
+      "category": "draw",
+      "dtz": 0,
+      "dtm": 0,
+      "moves": [
+        {
+          "uci": "c1b1",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "c1c8",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "a8b8",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "c1d1",
+          "category": "win",
+          "dtz": 3,
+          "dtm": 3
+        },
+        {
+          "uci": "c1e1",
+          "category": "win",
+          "dtz": 3,
+          "dtm": 3
+        },
+        {
+          "uci": "c1f1",
+          "category": "win",
+          "dtz": 3,
+          "dtm": 3
+        },
+        {
+          "uci": "c1g1",
+          "category": "win",
+          "dtz": 3,
+          "dtm": 3
+        },
+        {
+          "uci": "c1c3",
+          "category": "win",
+          "dtz": 3,
+          "dtm": 3
+        },
+        {
+          "uci": "c1c4",
+          "category": "win",
+          "dtz": 3,
+          "dtm": 3
+        },
+        {
+          "uci": "c1c5",
+          "category": "win",
+          "dtz": 3,
+          "dtm": 3
+        },
+        {
+          "uci": "c1c7",
+          "category": "win",
+          "dtz": 3,
+          "dtm": 3
+        },
+        {
+          "uci": "c1h1",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 3
+        },
+        {
+          "uci": "c1c2",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 3
+        },
+        {
+          "uci": "c1c6",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 3
+        },
+        {
+          "uci": "c1a1",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 1
+        }
+      ],
+      "played": "c1b1"
+    },
+    {
+      "category": "draw",
+      "dtz": 0,
+      "dtm": 0,
+      "moves": [
+        {
+          "uci": "b6a6",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "b6c6",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "b6c7",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "b6c5",
+          "category": "win",
+          "dtz": 13,
+          "dtm": 43
+        },
+        {
+          "uci": "b6a5",
+          "category": "win",
+          "dtz": 13,
+          "dtm": 27
+        },
+        {
+          "uci": "h2b2",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 15
+        }
+      ],
+      "played": "b6a6"
+    },
+    {
+      "category": "draw",
+      "dtz": 0,
+      "dtm": 0,
+      "moves": [
+        {
+          "uci": "b1a1",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "b1b2",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "b1b3",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "b1b4",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "b1b7",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "b1b8",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "a8b8",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "b1h1",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 27
+        },
+        {
+          "uci": "b1b5",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 27
+        },
+        {
+          "uci": "b1c1",
+          "category": "win",
+          "dtz": 3,
+          "dtm": 3
+        },
+        {
+          "uci": "b1d1",
+          "category": "win",
+          "dtz": 3,
+          "dtm": 3
+        },
+        {
+          "uci": "b1e1",
+          "category": "win",
+          "dtz": 3,
+          "dtm": 3
+        },
+        {
+          "uci": "b1f1",
+          "category": "win",
+          "dtz": 3,
+          "dtm": 3
+        },
+        {
+          "uci": "b1g1",
+          "category": "win",
+          "dtz": 3,
+          "dtm": 3
+        },
+        {
+          "uci": "b1b6",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 3
+        }
+      ],
+      "played": "b1a1"
+    }
+  ],
+  [
+    {
+      "category": "draw",
+      "dtz": 0,
+      "dtm": 0,
+      "moves": [
+        {
+          "uci": "a6a2",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "a6a3",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "a6a4",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "a6a5",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "a6b6",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "a6c6",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "a6e6",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "a6g6",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "e7d7",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "e7f7",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "e7d8",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "e7e8",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "e7f8",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "a6f6",
+          "category": "win",
+          "dtz": 3,
+          "dtm": 29
+        },
+        {
+          "uci": "a6a8",
+          "category": "win",
+          "dtz": 5,
+          "dtm": 23
+        },
+        {
+          "uci": "a6h6",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 19
+        },
+        {
+          "uci": "a6a1",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 17
+        },
+        {
+          "uci": "a6a7",
+          "category": "win",
+          "dtz": 3,
+          "dtm": 15
+        },
+        {
+          "uci": "a6d6",
+          "category": "win",
+          "dtz": 3,
+          "dtm": 13
+        }
+      ],
+      "played": "a6b6"
+    },
+    {
+      "category": "draw",
+      "dtz": 0,
+      "dtm": 0,
+      "moves": [
+        {
+          "uci": "h1a1",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1c1",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1d1",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1e1",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1f1",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1g1",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1h2",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1h3",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1h4",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1h7",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1h8",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "e5d4",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "e5f4",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "e5d5",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "e5f5",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1h5",
+          "category": "win",
+          "dtz": 3,
+          "dtm": 33
+        },
+        {
+          "uci": "h1b1",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 31
+        },
+        {
+          "uci": "h1h6",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 31
+        }
+      ],
+      "played": "e5d5"
+    },
+    {
+      "category": "draw",
+      "dtz": 0,
+      "dtm": 0,
+      "moves": [
+        {
+          "uci": "b6b2",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "b6b3",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "b6b4",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "b6b5",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "b6a6",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "b6d6",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "b6f6",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "b6g6",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "b6b8",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "e7d7",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "e7f7",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "e7d8",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "e7e8",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "e7f8",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "b6e6",
+          "category": "win",
+          "dtz": 5,
+          "dtm": 23
+        },
+        {
+          "uci": "b6c6",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 21
+        },
+        {
+          "uci": "b6b7",
+          "category": "win",
+          "dtz": 3,
+          "dtm": 19
+        },
+        {
+          "uci": "e7f6",
+          "category": "win",
+          "dtz": 3,
+          "dtm": 19
+        },
+        {
+          "uci": "b6h6",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 17
+        },
+        {
+          "uci": "b6b1",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 15
+        }
+      ],
+      "played": "b6g6"
+    },
+    {
+      "category": "draw",
+      "dtz": 0,
+      "dtm": 0,
+      "moves": [
+        {
+          "uci": "e4e5",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1a1",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1b1",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1c1",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1e1",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1f1",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1h2",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1h3",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1h4",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1h5",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1h7",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1h8",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "d5c4",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "d5d4",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "d5c5",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "d5e5",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1d1",
+          "category": "win",
+          "dtz": 3,
+          "dtm": 31
+        },
+        {
+          "uci": "h1g1",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 31
+        },
+        {
+          "uci": "h1h6",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 31
+        }
+      ],
+      "played": "e4e5"
+    },
+    {
+      "category": "draw",
+      "dtz": 0,
+      "dtm": 0,
+      "moves": [
+        {
+          "uci": "g6g2",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "g6g3",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "g6g4",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "g6a6",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "g6b6",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "g6g7",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "e7d7",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "e7f7",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "e7d8",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "e7e8",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "e7f8",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "g6g5",
+          "category": "win",
+          "dtz": 11,
+          "dtm": 57
+        },
+        {
+          "uci": "g6g8",
+          "category": "win",
+          "dtz": 11,
+          "dtm": 57
+        },
+        {
+          "uci": "g6f6",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 21
+        },
+        {
+          "uci": "g6c6",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 15
+        },
+        {
+          "uci": "g6h6",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 15
+        },
+        {
+          "uci": "g6e6",
+          "category": "win",
+          "dtz": 3,
+          "dtm": 13
+        },
+        {
+          "uci": "g6g1",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 11
+        },
+        {
+          "uci": "g6d6",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 11
+        }
+      ],
+      "played": "g6g2"
+    },
+    {
+      "category": "draw",
+      "dtz": 0,
+      "dtm": 0,
+      "moves": [
+        {
+          "uci": "e5e6",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1a1",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1b1",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1c1",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1d1",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1e1",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1f1",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1h3",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1h4",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1h5",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1h6",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1h7",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1h8",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "d5c4",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "d5d4",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "d5e4",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "d5c5",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "d5c6",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1g1",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 29
+        },
+        {
+          "uci": "h1h2",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 29
+        }
+      ],
+      "played": "e5e6"
+    },
+    {
+      "category": "draw",
+      "dtz": 0,
+      "dtm": 0,
+      "moves": [
+        {
+          "uci": "g2a2",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "g2b2",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "g2c2",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "g2d2",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "g2e2",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "g2f2",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "g2g3",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "g2g4",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "g2g5",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "g2g7",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "g2g8",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "e7f6",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "e7d8",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "e7e8",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "e7f8",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "g2g6",
+          "category": "win",
+          "dtz": 11,
+          "dtm": 43
+        },
+        {
+          "uci": "g2g1",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 11
+        },
+        {
+          "uci": "g2h2",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 11
+        }
+      ],
+      "played": "g2a2"
+    },
+    {
+      "category": "draw",
+      "dtz": 0,
+      "dtm": 0,
+      "moves": [
+        {
+          "uci": "h1b1",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1c1",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1d1",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1e1",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1f1",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1g1",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1h3",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1h4",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1h6",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1h7",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1h8",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "d5c4",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "d5d4",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "d5e4",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "d5c5",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "d5e5",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "d5c6",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1h5",
+          "category": "win",
+          "dtz": 3,
+          "dtm": 29
+        },
+        {
+          "uci": "h1h2",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 29
+        },
+        {
+          "uci": "h1a1",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 27
+        }
+      ],
+      "played": "h1b1"
+    },
+    {
+      "category": "draw",
+      "dtz": 0,
+      "dtm": 0,
+      "moves": [
+        {
+          "uci": "a2c2",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "a2d2",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "a2e2",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "a2f2",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "a2g2",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "a2h2",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "a2a3",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "a2a4",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "a2a5",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "a2a6",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "a2a7",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "a2a8",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "e7f6",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "e7d8",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "e7e8",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "e7f8",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "a2a1",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 11
+        },
+        {
+          "uci": "a2b2",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 11
+        }
+      ],
+      "played": "a2a6"
+    }
+  ],
+  [
+    {
+      "category": "draw",
+      "dtz": 0,
+      "dtm": 0,
+      "moves": [
+        {
+          "uci": "a2a6",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "e8f8",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "e8d8",
+          "category": "win",
+          "dtz": 5,
+          "dtm": 53
+        },
+        {
+          "uci": "a2f2",
+          "category": "win",
+          "dtz": 3,
+          "dtm": 25
+        },
+        {
+          "uci": "a2h2",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 5
+        },
+        {
+          "uci": "a2g2",
+          "category": "win",
+          "dtz": 3,
+          "dtm": 3
+        },
+        {
+          "uci": "a2a1",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 1
+        },
+        {
+          "uci": "a2b2",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 1
+        },
+        {
+          "uci": "a2c2",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 1
+        },
+        {
+          "uci": "a2d2",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 1
+        },
+        {
+          "uci": "a2e2",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 1
+        },
+        {
+          "uci": "a2a3",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 1
+        },
+        {
+          "uci": "a2a4",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 1
+        },
+        {
+          "uci": "a2a5",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 1
+        },
+        {
+          "uci": "a2a7",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 1
+        },
+        {
+          "uci": "a2a8",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 1
+        }
+      ],
+      "played": "a2a6"
+    },
+    {
+      "category": "draw",
+      "dtz": 0,
+      "dtm": 0,
+      "moves": [
+        {
+          "uci": "e6d5",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "e6f5",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        }
+      ],
+      "played": "e6d5"
+    },
+    {
+      "category": "draw",
+      "dtz": 0,
+      "dtm": 0,
+      "moves": [
+        {
+          "uci": "a6a2",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "a6a3",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "a6a4",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "a6a5",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "a6b6",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "a6g6",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "e8d7",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "e8e7",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "e8f7",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "e8d8",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "e8f8",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "a6a7",
+          "category": "win",
+          "dtz": 5,
+          "dtm": 19
+        },
+        {
+          "uci": "a6a8",
+          "category": "win",
+          "dtz": 3,
+          "dtm": 17
+        },
+        {
+          "uci": "a6c6",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 17
+        },
+        {
+          "uci": "a6h6",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 15
+        },
+        {
+          "uci": "a6a1",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 13
+        },
+        {
+          "uci": "a6f6",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 11
+        },
+        {
+          "uci": "a6d6",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 9
+        },
+        {
+          "uci": "a6e6",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 5
+        }
+      ],
+      "played": "a6a2"
+    },
+    {
+      "category": "draw",
+      "dtz": 0,
+      "dtm": 0,
+      "moves": [
+        {
+          "uci": "e5e6",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1b1",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1c1",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1d1",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1e1",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1f1",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1g1",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1h3",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1h4",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1h5",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1h6",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1h7",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1h8",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "d5c4",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "d5d4",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "d5e4",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "d5c5",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "d5c6",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "d5d6",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "d5e6",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1a1",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 33
+        },
+        {
+          "uci": "h1h2",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 33
+        }
+      ],
+      "played": "e5e6"
+    },
+    {
+      "category": "draw",
+      "dtz": 0,
+      "dtm": 0,
+      "moves": [
+        {
+          "uci": "a2b2",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "a2c2",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "a2d2",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "a2e2",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "a2f2",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "a2g2",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "a2a3",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "a2a4",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "a2a5",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "a2a6",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "e8e7",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "e8d8",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "e8f8",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "a2a7",
+          "category": "win",
+          "dtz": 5,
+          "dtm": 15
+        },
+        {
+          "uci": "a2a8",
+          "category": "win",
+          "dtz": 3,
+          "dtm": 15
+        },
+        {
+          "uci": "a2a1",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 11
+        },
+        {
+          "uci": "a2h2",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 11
+        }
+      ],
+      "played": "a2b2"
+    },
+    {
+      "category": "draw",
+      "dtz": 0,
+      "dtm": 0,
+      "moves": [
+        {
+          "uci": "e6e7",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1a1",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1c1",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1d1",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1e1",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1f1",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1g1",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1h3",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1h4",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1h6",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1h7",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1h8",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "d5c4",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "d5d4",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "d5e4",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "d5c5",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "d5e5",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "d5c6",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "d5d6",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1h5",
+          "category": "win",
+          "dtz": 3,
+          "dtm": 35
+        },
+        {
+          "uci": "h1b1",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 31
+        },
+        {
+          "uci": "h1h2",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 31
+        }
+      ],
+      "played": "e6e7"
+    },
+    {
+      "category": "draw",
+      "dtz": 0,
+      "dtm": 0,
+      "moves": [
+        {
+          "uci": "e8e7",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "b2a2",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "b2c2",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "b2d2",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "b2e2",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "b2f2",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "b2g2",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "b2b3",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "b2b4",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "b2b5",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "b2b6",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "e8d7",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "e8f7",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "b2b7",
+          "category": "win",
+          "dtz": 3,
+          "dtm": 27
+        },
+        {
+          "uci": "b2b8",
+          "category": "win",
+          "dtz": 3,
+          "dtm": 23
+        },
+        {
+          "uci": "b2b1",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 17
+        },
+        {
+          "uci": "b2h2",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 17
+        }
+      ],
+      "played": "e8e7"
+    },
+    {
+      "category": "draw",
+      "dtz": 0,
+      "dtm": 0,
+      "moves": [
+        {
+          "uci": "h1a1",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1c1",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1d1",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1e1",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1f1",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1g1",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1h3",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1h4",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1h6",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1h7",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1h8",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "d5c4",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "d5d4",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "d5e4",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "d5c5",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "d5e5",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "d5c6",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h1h5",
+          "category": "win",
+          "dtz": 3,
+          "dtm": 29
+        },
+        {
+          "uci": "h1b1",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 27
+        },
+        {
+          "uci": "h1h2",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 27
+        }
+      ],
+      "played": "h1a1"
+    },
+    {
+      "category": "draw",
+      "dtz": 0,
+      "dtm": 0,
+      "moves": [
+        {
+          "uci": "b2c2",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "b2d2",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "b2e2",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "b2f2",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "b2g2",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "b2h2",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "b2b3",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "b2b4",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "b2b5",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "b2b6",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "b2b7",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "b2b8",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "e7f6",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "e7d7",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "e7f7",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "e7d8",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "e7e8",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "e7f8",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "b2b1",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 21
+        },
+        {
+          "uci": "b2a2",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 21
+        }
+      ],
+      "played": "b2c2"
+    }
+  ],
+  [
+    {
+      "category": "draw",
+      "dtz": 0,
+      "dtm": 0,
+      "moves": [
+        {
+          "uci": "a6a7",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "c1f4",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "c1b2",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "c1d2",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "c1a3",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "c1e3",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "c1g5",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "c1h6",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "b6a5",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "b6b5",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "b6c5",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "b6c6",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "b6c7",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        }
+      ],
+      "played": "a6a7"
+    }
+  ],
+  [
+    {
+      "category": "win",
+      "dtz": 3,
+      "dtm": 5,
+      "moves": [
+        {
+          "uci": "f1h3",
+          "category": "loss",
+          "dtz": -2,
+          "dtm": -4
+        },
+        {
+          "uci": "f1b5",
+          "category": "loss",
+          "dtz": -2,
+          "dtm": -4
+        },
+        {
+          "uci": "f1e2",
+          "category": "loss",
+          "dtz": -2,
+          "dtm": -8
+        },
+        {
+          "uci": "f1g2",
+          "category": "loss",
+          "dtz": -2,
+          "dtm": -8
+        },
+        {
+          "uci": "f1d3",
+          "category": "loss",
+          "dtz": -2,
+          "dtm": -8
+        },
+        {
+          "uci": "f1c4",
+          "category": "loss",
+          "dtz": -2,
+          "dtm": -8
+        },
+        {
+          "uci": "b6c7",
+          "category": "loss",
+          "dtz": -6,
+          "dtm": -8
+        },
+        {
+          "uci": "b6c6",
+          "category": "loss",
+          "dtz": -6,
+          "dtm": -12
+        },
+        {
+          "uci": "b6c5",
+          "category": "loss",
+          "dtz": -8,
+          "dtm": -14
+        },
+        {
+          "uci": "b6b5",
+          "category": "loss",
+          "dtz": -6,
+          "dtm": -16
+        },
+        {
+          "uci": "b6a5",
+          "category": "loss",
+          "dtz": -6,
+          "dtm": -18
+        },
+        {
+          "uci": "a6a7",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        }
+      ],
+      "played": "f1h3"
+    },
+    {
+      "category": "loss",
+      "dtz": -2,
+      "dtm": -4,
+      "moves": [
+        {
+          "uci": "a8b8",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 3
+        }
+      ],
+      "played": "a8b8"
+    },
+    {
+      "category": "win",
+      "dtz": 1,
+      "dtm": 3,
+      "moves": [
+        {
+          "uci": "a6a7",
+          "category": "loss",
+          "dtz": -2,
+          "dtm": -2
+        },
+        {
+          "uci": "h3g4",
+          "category": "loss",
+          "dtz": -4,
+          "dtm": -6
+        },
+        {
+          "uci": "h3f5",
+          "category": "loss",
+          "dtz": -4,
+          "dtm": -6
+        },
+        {
+          "uci": "h3e6",
+          "category": "loss",
+          "dtz": -4,
+          "dtm": -6
+        },
+        {
+          "uci": "h3d7",
+          "category": "loss",
+          "dtz": -4,
+          "dtm": -6
+        },
+        {
+          "uci": "b6c6",
+          "category": "loss",
+          "dtz": -8,
+          "dtm": -10
+        },
+        {
+          "uci": "h3g2",
+          "category": "loss",
+          "dtz": -2,
+          "dtm": -14
+        },
+        {
+          "uci": "h3f1",
+          "category": "loss",
+          "dtz": -4,
+          "dtm": -16
+        },
+        {
+          "uci": "b6b5",
+          "category": "loss",
+          "dtz": -6,
+          "dtm": -16
+        },
+        {
+          "uci": "b6c5",
+          "category": "loss",
+          "dtz": -8,
+          "dtm": -16
+        },
+        {
+          "uci": "h3c8",
+          "category": "loss",
+          "dtz": -4,
+          "dtm": -18
+        },
+        {
+          "uci": "b6a5",
+          "category": "loss",
+          "dtz": -6,
+          "dtm": -18
+        }
+      ],
+      "played": "a6a7"
+    },
+    {
+      "category": "loss",
+      "dtz": -2,
+      "dtm": -2,
+      "moves": [
+        {
+          "uci": "b8a8",
+          "category": "win",
+          "dtz": 1,
+          "dtm": 1
+        }
+      ],
+      "played": "b8a8"
+    },
+    {
+      "category": "win",
+      "dtz": 1,
+      "dtm": 1,
+      "moves": [
+        {
+          "uci": "h3g2",
+          "category": "loss",
+          "dtz": -1,
+          "dtm": null
+        },
+        {
+          "uci": "h3f1",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h3g4",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h3f5",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h3e6",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h3d7",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "h3c8",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "b6a6",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "b6a5",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "b6b5",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "b6c5",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "b6c6",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        },
+        {
+          "uci": "b6c7",
+          "category": "draw",
+          "dtz": 0,
+          "dtm": 0
+        }
+      ],
+      "played": "h3g2"
+    }
+  ]
+]

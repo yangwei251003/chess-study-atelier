@@ -1,0 +1,666 @@
+{
+  "engine": "Stockfish 19",
+  "rows": [
+    {
+      "fen": "rnbqkbnr/ppp2ppp/4p3/3pP3/3P4/8/PPP2PPP/RNBQKBNR b KQkq - 0 3",
+      "lines": [
+        {
+          "name": "立即撞击 d4",
+          "moves": [
+            "c7c5",
+            "c2c3",
+            "b8c6",
+            "g1f3",
+            "d8b6",
+            "a2a3",
+            "c8d7"
+          ],
+          "observation": "c 兵攻击 d4，白方须决定维持兵链还是交换。",
+          "authoredPlies": 1,
+          "depth": 16,
+          "evaluation": {
+            "cp": -22
+          }
+        },
+        {
+          "name": "先出马",
+          "moves": [
+            "g8e7",
+            "c2c3",
+            "c7c5",
+            "f1d3",
+            "b8c6",
+            "g1e2",
+            "e7f5"
+          ],
+          "observation": "这步为马经 f5 施压作准备，留给白方一次巩固中心的机会。",
+          "authoredPlies": 1,
+          "depth": 16,
+          "evaluation": {
+            "cp": -32
+          }
+        }
+      ]
+    },
+    {
+      "fen": "r1bq1rk1/pp1pppbp/2n2np1/8/3NP3/1BN1B3/PPP2PPP/R2QK2R b KQ - 5 8",
+      "lines": [
+        {
+          "name": "立即突破",
+          "moves": [
+            "d7d5",
+            "e4d5",
+            "c6a5",
+            "d1f3",
+            "c8g4",
+            "f3g3",
+            "a5b3"
+          ],
+          "observation": "黑 d 兵正面争夺中心，比较双方在 d5 一带的交换。",
+          "authoredPlies": 1,
+          "depth": 16,
+          "evaluation": {
+            "cp": -35
+          }
+        },
+        {
+          "name": "先稳固中心",
+          "moves": [
+            "d7d6",
+            "f2f3",
+            "c8d7",
+            "h2h4",
+            "h7h5",
+            "d1d2",
+            "c6d4"
+          ],
+          "observation": "黑兵支援 e5、c5 格。如果以后再推 d5，将再花一个节奏。",
+          "authoredPlies": 1,
+          "depth": 16,
+          "evaluation": {
+            "cp": -62
+          }
+        }
+      ]
+    },
+    {
+      "fen": "rnbqkbnr/ppp2ppp/3p4/8/2B1P3/8/PB3PPP/RN1QK1NR w KQkq - 0 6",
+      "lines": [
+        {
+          "name": "发展王马",
+          "moves": [
+            "g1f3",
+            "c8e6",
+            "c4e6",
+            "f7e6",
+            "d1b3",
+            "b8c6",
+            "b1a3"
+          ],
+          "observation": "让王马进入战场并准备短易位。",
+          "authoredPlies": 1,
+          "depth": 16,
+          "evaluation": {
+            "cp": 0
+          }
+        },
+        {
+          "name": "加压 f7",
+          "moves": [
+            "d1b3",
+            "g8h6",
+            "g1f3",
+            "b8d7",
+            "e1g1",
+            "d7c5",
+            "b3c3"
+          ],
+          "observation": "后与 c4 象同时瞄准 f7，但白方的两马仍没有出动。",
+          "authoredPlies": 1,
+          "depth": 16,
+          "evaluation": {
+            "cp": -20
+          }
+        }
+      ]
+    },
+    {
+      "fen": "r1bqkb1r/ppp2ppp/2p2n2/8/4P3/3P4/PPP2PPP/RNBQKB1R b KQkq - 0 5",
+      "lines": [
+        {
+          "name": "象瞄准 f2",
+          "moves": [
+            "f8c5",
+            "f1e2",
+            "f6g4",
+            "e2g4",
+            "d8h4",
+            "d1f3",
+            "h4g4"
+          ],
+          "observation": "象与白王同侧形成压力，留下迅速易位的可能。",
+          "authoredPlies": 1,
+          "depth": 16,
+          "evaluation": {
+            "cp": -205
+          }
+        },
+        {
+          "name": "象转向王翼",
+          "moves": [
+            "f8d6",
+            "f1e2",
+            "c8e6",
+            "c2c3",
+            "d8e7",
+            "c1e3",
+            "e8c8"
+          ],
+          "observation": "象从 d6 瞄向 h2，同时为短易位让开 f8。",
+          "authoredPlies": 1,
+          "depth": 16,
+          "evaluation": {
+            "cp": -228
+          }
+        }
+      ]
+    },
+    {
+      "fen": "r1bqk2r/pppp1ppp/2n2n2/2b1p3/2B1P3/3P1N2/PPP2PPP/RNBQK2R w KQkq - 1 5",
+      "lines": [
+        {
+          "name": "先安置白王",
+          "moves": [
+            "e1g1",
+            "d7d6",
+            "c2c3",
+            "h7h6",
+            "f1e1",
+            "e8g8",
+            "a2a4"
+          ],
+          "observation": "王车同时完成调动，f 车可较快投入中心。",
+          "authoredPlies": 1,
+          "depth": 16,
+          "evaluation": {
+            "cp": 18
+          }
+        },
+        {
+          "name": "先出后马",
+          "moves": [
+            "b1c3",
+            "a7a6",
+            "c3d5",
+            "h7h6",
+            "c2c3",
+            "d7d6",
+            "e1g1"
+          ],
+          "observation": "c3 马支援 e4 与 d5；王还要再花一着完成易位。",
+          "authoredPlies": 1,
+          "depth": 16,
+          "evaluation": {
+            "cp": 13
+          }
+        }
+      ]
+    },
+    {
+      "fen": "2rq1rk1/pp1bppbp/2np1np1/8/2BNP3/2N1BP2/PPPQ2PP/2KR3R w - - 7 11",
+      "lines": [
+        {
+          "name": "先推进 h 兵",
+          "moves": [
+            "h2h4",
+            "c6d4",
+            "d2d4",
+            "f6g4",
+            "f3g4",
+            "g7d4",
+            "d1d4"
+          ],
+          "observation": "h 兵提供打开 h 线的可能，检查黑方在 c 线的反击。",
+          "authoredPlies": 1,
+          "depth": 16,
+          "evaluation": {
+            "cp": -500
+          }
+        },
+        {
+          "name": "把象退回 b3",
+          "moves": [
+            "c4b3",
+            "c6d4",
+            "e3d4",
+            "b7b5",
+            "d4a7",
+            "b5b4",
+            "c3d5"
+          ],
+          "observation": "象保留在同一条攻击斜线上，也避开可能的追击。",
+          "authoredPlies": 1,
+          "depth": 16,
+          "evaluation": {
+            "cp": 68
+          }
+        }
+      ]
+    },
+    {
+      "fen": "r2q1rk1/pp1bppbp/2np1np1/8/3NP3/1BN1BP2/PPPQ2PP/R3K2R b KQ - 2 10",
+      "lines": [
+        {
+          "name": "车进入 c 线",
+          "moves": [
+            "a8c8",
+            "e1c1",
+            "c6d4",
+            "e3d4",
+            "b7b5",
+            "d4a7",
+            "b5b4"
+          ],
+          "observation": "a8 车沿底线调到 c8，c6 马腾开后才能形成直线压力。",
+          "authoredPlies": 1,
+          "depth": 16,
+          "evaluation": {
+            "cp": -65
+          }
+        },
+        {
+          "name": "先挪动 c6 马",
+          "moves": [
+            "c6a5",
+            "g2g4",
+            "a5b3",
+            "a2b3",
+            "a7a5",
+            "h2h4",
+            "h7h5"
+          ],
+          "observation": "先改变马位并攻击 b3 象，可比较黑车尚未上 c 线的差别。",
+          "authoredPlies": 1,
+          "depth": 16,
+          "evaluation": {
+            "cp": -56
+          }
+        }
+      ]
+    },
+    {
+      "fen": "rnbq1rk1/ppp1bppp/5n2/8/2BP4/5N2/PP3PPP/RNBQ1RK1 w - - 5 8",
+      "lines": [
+        {
+          "name": "先占 e 线",
+          "moves": [
+            "f1e1",
+            "b8d7",
+            "b1c3",
+            "d7b6",
+            "c4b3",
+            "c7c6",
+            "d1d3"
+          ],
+          "observation": "白车直接作用于 e 线的 e7 象，注意黑方的防守与反调。",
+          "authoredPlies": 1,
+          "depth": 16,
+          "evaluation": {
+            "cp": 53
+          }
+        },
+        {
+          "name": "先发展后马",
+          "moves": [
+            "b1c3",
+            "c8g4",
+            "c1e3",
+            "b8d7",
+            "h2h3",
+            "d7b6",
+            "c4b3"
+          ],
+          "observation": "马覆盖 d5 与 e4，车可以稍后决定占哪条线。",
+          "authoredPlies": 1,
+          "depth": 16,
+          "evaluation": {
+            "cp": 53
+          }
+        }
+      ]
+    },
+    {
+      "fen": "rnbq1rk1/1p2bppp/p2p1n2/4p3/4P3/1NN5/PPP1BPPP/R1BQ1RK1 w - - 4 9",
+      "lines": [
+        {
+          "name": "立即进驻",
+          "moves": [
+            "c3d5",
+            "f6e4",
+            "c1e3",
+            "b8d7",
+            "d1d3",
+            "e4f6",
+            "d5e7"
+          ],
+          "observation": "从 c3 跳入 d5，核查黑方能否换掉这匹马。",
+          "authoredPlies": 1,
+          "depth": 16,
+          "evaluation": {
+            "cp": -25
+          }
+        },
+        {
+          "name": "先牵制守子",
+          "moves": [
+            "c1g5",
+            "c8e6",
+            "a2a4",
+            "b8d7",
+            "f1e1",
+            "a8c8",
+            "e2f3"
+          ],
+          "observation": "c1 象瞄准 f6 马，先处理争夺 d5 的一枚守子。",
+          "authoredPlies": 1,
+          "depth": 16,
+          "evaluation": {
+            "cp": 6
+          }
+        }
+      ]
+    },
+    {
+      "fen": "rnbq1rk1/pp4pp/2pbpn2/3p1p2/2PP4/2N2NP1/PP2PPBP/R1BQ1RK1 w - - 2 8",
+      "lines": [
+        {
+          "name": "王马进入 e5",
+          "moves": [
+            "f3e5",
+            "b8d7",
+            "c1f4",
+            "d6b8",
+            "e2e3",
+            "d7e5",
+            "f4e5"
+          ],
+          "observation": "马在 e5 获得 d4 兵保护，同时必须算清黑方轻子的交换。",
+          "authoredPlies": 1,
+          "depth": 16,
+          "evaluation": {
+            "cp": 43
+          }
+        },
+        {
+          "name": "先为后象开线",
+          "moves": [
+            "b2b3",
+            "b8d7",
+            "c1b2",
+            "a7a5",
+            "d1c2",
+            "f6e4",
+            "e2e3"
+          ],
+          "observation": "准备从 b2 或 a3 发展后象，暂缓进驻 e5。",
+          "authoredPlies": 1,
+          "depth": 16,
+          "evaluation": {
+            "cp": 28
+          }
+        }
+      ]
+    },
+    {
+      "fen": "rnbqkbnr/p1p2ppp/1p2p3/3pP3/3P4/5N2/PPP2PPP/RNBQKB1R b KQkq - 1 4",
+      "lines": [
+        {
+          "name": "交换受限象",
+          "moves": [
+            "c8a6",
+            "f1a6",
+            "b8a6",
+            "c2c4",
+            "c7c6",
+            "d1a4",
+            "d8c8"
+          ],
+          "observation": "a6 象沿长斜线瞄准 f1 象，检查白方是否愿意换。",
+          "authoredPlies": 1,
+          "depth": 16,
+          "evaluation": {
+            "cp": -88
+          }
+        },
+        {
+          "name": "优先攻兵链",
+          "moves": [
+            "c7c5",
+            "c2c3",
+            "d8d7",
+            "h2h4",
+            "h7h5",
+            "b1a3",
+            "c8a6"
+          ],
+          "observation": "用 c 兵打击 d4；c8 象暂时还没有出动。",
+          "authoredPlies": 1,
+          "depth": 16,
+          "evaluation": {
+            "cp": -80
+          }
+        }
+      ]
+    },
+    {
+      "fen": "rnbq1rk1/pp4pp/2pbpn2/3p1p2/2PP4/1P3NP1/P3PPBP/RNBQ1RK1 w - - 1 8",
+      "lines": [
+        {
+          "name": "从 a3 争兑",
+          "moves": [
+            "c1a3",
+            "f6e4",
+            "a3d6",
+            "d8d6",
+            "d1c1",
+            "b7b6",
+            "b1c3"
+          ],
+          "observation": "白象沿 a3–f8 的斜线直接攻击 d6 象。",
+          "authoredPlies": 1,
+          "depth": 16,
+          "evaluation": {
+            "cp": 38
+          }
+        },
+        {
+          "name": "走上长斜线",
+          "moves": [
+            "c1b2",
+            "d8e7",
+            "d1c1",
+            "a7a5",
+            "b2a3",
+            "d6b4",
+            "f3e5"
+          ],
+          "observation": "白象留在 b2，不立即争兑；d4 兵暂时挡住它的长斜线。",
+          "authoredPlies": 1,
+          "depth": 16,
+          "evaluation": {
+            "cp": 32
+          }
+        }
+      ]
+    },
+    {
+      "fen": "r1bq1rk1/pp1nbppp/2p1pn2/3p2B1/2PP4/2NBPN2/PP3PPP/R2QK2R w KQ - 0 8",
+      "lines": [
+        {
+          "name": "黑以 e 兵回吃",
+          "moves": [
+            "c4d5",
+            "e6d5",
+            "h2h3",
+            "f6e4",
+            "g5f4",
+            "d7f6",
+            "e1g1",
+            "c8f5"
+          ],
+          "observation": "走完固定两着后，比较黑方后翼兵多数与白方 c 线的压力。",
+          "authoredPlies": 2,
+          "depth": 16,
+          "evaluation": {
+            "cp": 22
+          }
+        },
+        {
+          "name": "黑以 c 兵回吃",
+          "moves": [
+            "c4d5",
+            "c6d5",
+            "a1c1",
+            "b7b6",
+            "e1g1",
+            "c8b7",
+            "h2h3",
+            "f6e4"
+          ],
+          "observation": "这次黑方 e 兵留在 e6，黑白 c 兵均不在 c 线上。",
+          "authoredPlies": 2,
+          "depth": 16,
+          "evaluation": {
+            "cp": 61
+          }
+        }
+      ]
+    },
+    {
+      "fen": "rnbqk2r/pppp1ppp/4pn2/8/1bPP4/P1N5/1P2PPPP/R1BQKBNR b KQkq - 0 4",
+      "lines": [
+        {
+          "name": "造成 c 线叠兵",
+          "moves": [
+            "b4c3",
+            "b2c3",
+            "e8g8",
+            "e2e3",
+            "c7c5",
+            "f1d3",
+            "d7d5",
+            "c4d5"
+          ],
+          "observation": "白 b 兵回吃后与 c4 兵叠在 c 线，但白方保留双象。",
+          "authoredPlies": 2,
+          "depth": 16,
+          "evaluation": {
+            "cp": -14
+          }
+        },
+        {
+          "name": "保留黑格象",
+          "moves": [
+            "b4e7",
+            "e2e4",
+            "d7d6",
+            "h2h3",
+            "c7c5",
+            "d4d5",
+            "b8d7"
+          ],
+          "observation": "象从 b4 退到 e7，白方的后翼兵形保持完整。",
+          "authoredPlies": 1,
+          "depth": 16,
+          "evaluation": {
+            "cp": -110
+          }
+        }
+      ]
+    },
+    {
+      "fen": "r1bqkb1r/ppp2ppp/2p5/4Pn2/8/5N2/PPP2PPP/RNBQ1RK1 w kq - 1 8",
+      "lines": [
+        {
+          "name": "进入无后局面",
+          "moves": [
+            "d1d8",
+            "e8d8",
+            "b1c3",
+            "d8e8",
+            "h2h3",
+            "h7h6",
+            "f1d1",
+            "f8e7"
+          ],
+          "observation": "黑王被迫回吃，今后不能易位；白方仍要安排剩余子力。",
+          "authoredPlies": 2,
+          "depth": 16,
+          "evaluation": {
+            "cp": 17
+          }
+        },
+        {
+          "name": "保留双方的后",
+          "moves": [
+            "d1e2",
+            "f5d4",
+            "f3d4",
+            "d8d4",
+            "h2h3",
+            "c8f5",
+            "b1c3"
+          ],
+          "observation": "白方暂缓换后，让黑王安全继续成为中局因素。",
+          "authoredPlies": 1,
+          "depth": 16,
+          "evaluation": {
+            "cp": 4
+          }
+        }
+      ]
+    },
+    {
+      "fen": "r1bqkbnr/1ppp1ppp/p1n5/1B2p3/4P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 0 4",
+      "lines": [
+        {
+          "name": "立即交换",
+          "moves": [
+            "b5c6",
+            "d7c6",
+            "e1g1",
+            "c8g4",
+            "h2h3",
+            "h7h5",
+            "d2d3",
+            "d8f6"
+          ],
+          "observation": "这条支线黑 d 兵回吃，给双象开线，同时留下 c 线叠兵。",
+          "authoredPlies": 2,
+          "depth": 16,
+          "evaluation": {
+            "cp": 1
+          }
+        },
+        {
+          "name": "保留这枚象",
+          "moves": [
+            "b5a4",
+            "g8f6",
+            "e1g1",
+            "f6e4",
+            "d2d4",
+            "b7b5",
+            "a4b3"
+          ],
+          "observation": "撤到 a4 继续瞄向 c6，后续还要留意黑方 b 兵的推进。",
+          "authoredPlies": 1,
+          "depth": 16,
+          "evaluation": {
+            "cp": 27
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,365 @@
+{
+  "engine": "Stockfish 19",
+  "cases": [
+    {
+      "id": "0017R",
+      "prescribed": "d3c4",
+      "computed": "d3c4",
+      "depth": 16
+    },
+    {
+      "id": "005HG",
+      "prescribed": "d6e5",
+      "computed": "d6e5",
+      "depth": 16
+    },
+    {
+      "id": "006om",
+      "prescribed": "e4c5",
+      "computed": "e4c5",
+      "depth": 16
+    },
+    {
+      "id": "00HzX",
+      "prescribed": "c2c1",
+      "computed": "c2c1",
+      "depth": 16
+    },
+    {
+      "id": "00KNK",
+      "prescribed": "h5f6",
+      "computed": "h5f6",
+      "depth": 16
+    },
+    {
+      "id": "0018S",
+      "prescribed": "d4a1",
+      "computed": "d4a1",
+      "depth": 16
+    },
+    {
+      "id": "003wQ",
+      "prescribed": "f6d6",
+      "computed": "f6d6",
+      "depth": 16
+    },
+    {
+      "id": "006XF",
+      "prescribed": "h5f7",
+      "computed": "h5f7",
+      "depth": 16
+    },
+    {
+      "id": "00EJb",
+      "prescribed": "d1d2",
+      "computed": "d1d2",
+      "depth": 16
+    },
+    {
+      "id": "00GiQ",
+      "prescribed": "f3g5",
+      "computed": "f3g5",
+      "depth": 16
+    },
+    {
+      "id": "004mT",
+      "prescribed": "f8a8",
+      "computed": "f8a8",
+      "depth": 16
+    },
+    {
+      "id": "008EC",
+      "prescribed": "e7f7",
+      "computed": "e7f7",
+      "depth": 16
+    },
+    {
+      "id": "00H87",
+      "prescribed": "g4c8",
+      "computed": "g4c8",
+      "depth": 16
+    },
+    {
+      "id": "00OLF",
+      "prescribed": "c8c7",
+      "computed": "c8c7",
+      "depth": 16
+    },
+    {
+      "id": "00WJN",
+      "prescribed": "f8a3",
+      "computed": "f8a3",
+      "depth": 16
+    },
+    {
+      "id": "001XA",
+      "prescribed": "b1b7",
+      "computed": "b1b7",
+      "depth": 16
+    },
+    {
+      "id": "00798",
+      "prescribed": "g5h4",
+      "computed": "g5h4",
+      "depth": 16
+    },
+    {
+      "id": "00AFG",
+      "prescribed": "f5h6",
+      "computed": "f5h6",
+      "depth": 16
+    },
+    {
+      "id": "00AdI",
+      "prescribed": "d8d3",
+      "computed": "d8d3",
+      "depth": 16
+    },
+    {
+      "id": "00Dke",
+      "prescribed": "c4f7",
+      "computed": "c4f7",
+      "depth": 16
+    },
+    {
+      "id": "001h8",
+      "prescribed": "h4h7",
+      "computed": "h4h7",
+      "depth": 16
+    },
+    {
+      "id": "004Op",
+      "prescribed": "d8d1",
+      "computed": "d8d1",
+      "depth": 16
+    },
+    {
+      "id": "0068B",
+      "prescribed": "d2d7",
+      "computed": "d2d7",
+      "depth": 16
+    },
+    {
+      "id": "006E1",
+      "prescribed": "f8e8",
+      "computed": "f8e8",
+      "depth": 16
+    },
+    {
+      "id": "00DcC",
+      "prescribed": "c5e6",
+      "computed": "c5e6",
+      "depth": 16
+    },
+    {
+      "id": "00A8H",
+      "prescribed": "d1d8",
+      "computed": "d1d8",
+      "depth": 16
+    },
+    {
+      "id": "00Ar2",
+      "prescribed": "g5f4",
+      "computed": "g5f4",
+      "depth": 16
+    },
+    {
+      "id": "00Huv",
+      "prescribed": "h4h6",
+      "computed": "h4h6",
+      "depth": 16
+    },
+    {
+      "id": "00UyQ",
+      "prescribed": "f4f3",
+      "computed": "f4f3",
+      "depth": 16
+    },
+    {
+      "id": "00ldC",
+      "prescribed": "f6g6",
+      "computed": "f6g6",
+      "depth": 16
+    },
+    {
+      "id": "00761",
+      "prescribed": "h7g7",
+      "computed": "h7g7",
+      "depth": 16
+    },
+    {
+      "id": "00PUc",
+      "prescribed": "d8d6",
+      "computed": "d8d6",
+      "depth": 16
+    },
+    {
+      "id": "0128O",
+      "prescribed": "d1d7",
+      "computed": "d1d7",
+      "depth": 16
+    },
+    {
+      "id": "016vg",
+      "prescribed": "e6e5",
+      "computed": "e6e5",
+      "depth": 16
+    },
+    {
+      "id": "018eM",
+      "prescribed": "e2e7",
+      "computed": "e2e7",
+      "depth": 16
+    },
+    {
+      "id": "002LF",
+      "prescribed": "e3e5",
+      "computed": "e3e5",
+      "depth": 16
+    },
+    {
+      "id": "00Yuf",
+      "prescribed": "f5c2",
+      "computed": "f5c2",
+      "depth": 16
+    },
+    {
+      "id": "01A5W",
+      "prescribed": "g3g6",
+      "computed": "g3g6",
+      "depth": 16
+    },
+    {
+      "id": "01aM3",
+      "prescribed": "d2f2",
+      "computed": "d2f2",
+      "depth": 16
+    },
+    {
+      "id": "029M7",
+      "prescribed": "f2a7",
+      "computed": "f2a7",
+      "depth": 16
+    },
+    {
+      "id": "00DII",
+      "prescribed": "e1e8",
+      "computed": "e1e8",
+      "depth": 16
+    },
+    {
+      "id": "00Pgk",
+      "prescribed": "d8d4",
+      "computed": "d8d4",
+      "depth": 16
+    },
+    {
+      "id": "00eae",
+      "prescribed": "e3e6",
+      "computed": "e3e6",
+      "depth": 16
+    },
+    {
+      "id": "00qIK",
+      "prescribed": "b6e3",
+      "computed": "b6e3",
+      "depth": 16
+    },
+    {
+      "id": "01Aoh",
+      "prescribed": "d3h7",
+      "computed": "d3h7",
+      "depth": 16
+    },
+    {
+      "id": "01Tr9",
+      "prescribed": "e4g5",
+      "computed": "e4g5",
+      "depth": 16
+    },
+    {
+      "id": "01XK2",
+      "prescribed": "f4e2",
+      "computed": "f4e2",
+      "depth": 16
+    },
+    {
+      "id": "01j9y",
+      "prescribed": "f5e7",
+      "computed": "f5e7",
+      "depth": 16
+    },
+    {
+      "id": "01o3H",
+      "prescribed": "a8a7",
+      "computed": "a8a7",
+      "depth": 16
+    },
+    {
+      "id": "02yVL",
+      "prescribed": "b1b6",
+      "computed": "b1b6",
+      "depth": 16
+    },
+    {
+      "id": "009FP",
+      "prescribed": "c1g5",
+      "computed": "c1g5",
+      "depth": 16
+    },
+    {
+      "id": "00ZWf",
+      "prescribed": "f8d6",
+      "computed": "f8d6",
+      "depth": 16
+    },
+    {
+      "id": "01G5k",
+      "prescribed": "c6b7",
+      "computed": "c6b7",
+      "depth": 16
+    },
+    {
+      "id": "01HgH",
+      "prescribed": "e6g4",
+      "computed": "e6g4",
+      "depth": 16
+    },
+    {
+      "id": "01ctt",
+      "prescribed": "f4d6",
+      "computed": "f4d6",
+      "depth": 16
+    },
+    {
+      "id": "002e5",
+      "prescribed": "g4c4",
+      "computed": "g4c4",
+      "depth": 16
+    },
+    {
+      "id": "00FGc",
+      "prescribed": "c4c3",
+      "computed": "c4c3",
+      "depth": 16
+    },
+    {
+      "id": "00GVf",
+      "prescribed": "h1h8",
+      "computed": "h1h8",
+      "depth": 16
+    },
+    {
+      "id": "00IKw",
+      "prescribed": "d8d7",
+      "computed": "d8d7",
+      "depth": 16
+    },
+    {
+      "id": "00MwU",
+      "prescribed": "h8f8",
+      "computed": "h8f8",
+      "depth": 16
+    }
+  ]
+}
