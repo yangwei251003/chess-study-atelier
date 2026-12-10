@@ -1,0 +1,3 @@
+# Preserve published bytes for browser integrity checks on every OS.
+stockfish-19-lite-single.js -text
+stockfish-19-lite-single.wasm -text
