@@ -1,0 +1,602 @@
+{
+  "00bou": {
+    "engine": "Stockfish 19",
+    "top": [
+      {
+        "move": "e2h5",
+        "depth": 17,
+        "pv": [
+          "e2h5",
+          "e8d8",
+          "e1e8"
+        ],
+        "cpWhite": null,
+        "mateWhite": 2
+      },
+      {
+        "move": "g5f4",
+        "depth": 17,
+        "pv": [
+          "g5f4",
+          "d6f4",
+          "d5f4",
+          "g8e7",
+          "h2h4",
+          "e8d8",
+          "f4h5",
+          "h8g8",
+          "g2g4"
+        ],
+        "cpWhite": -324,
+        "mateWhite": null
+      },
+      {
+        "move": "g5h4",
+        "depth": 17,
+        "pv": [
+          "g5h4",
+          "g8e7",
+          "e2h5",
+          "e8d8",
+          "e1e7",
+          "d6e7",
+          "h1e1",
+          "e7d6",
+          "d5f6"
+        ],
+        "cpWhite": -328,
+        "mateWhite": null
+      }
+    ]
+  },
+  "00TJN": {
+    "engine": "Stockfish 19",
+    "top": [
+      {
+        "move": "f3f7",
+        "depth": 17,
+        "pv": [
+          "f3f7",
+          "g8f7",
+          "d5d7"
+        ],
+        "cpWhite": null,
+        "mateWhite": 2
+      },
+      {
+        "move": "d5d1",
+        "depth": 17,
+        "pv": [
+          "d5d1",
+          "b1a2",
+          "g7c3",
+          "c6f3",
+          "g2f3",
+          "a8d8",
+          "d1d8",
+          "e8d8",
+          "f3f4"
+        ],
+        "cpWhite": -736,
+        "mateWhite": null
+      },
+      {
+        "move": "g7c3",
+        "depth": 17,
+        "pv": [
+          "g7c3",
+          "b1a2",
+          "d5d4",
+          "c6f3",
+          "g2f3",
+          "a8c8",
+          "g1g2",
+          "a2e6",
+          "d4b4"
+        ],
+        "cpWhite": -736,
+        "mateWhite": null
+      }
+    ]
+  },
+  "02zCV": {
+    "engine": "Stockfish 19",
+    "top": [
+      {
+        "move": "g4g2",
+        "depth": 17,
+        "pv": [
+          "g4g2",
+          "f1g2",
+          "h3g2",
+          "h1g1",
+          "h8h1"
+        ],
+        "cpWhite": null,
+        "mateWhite": -3
+      },
+      {
+        "move": "g7f6",
+        "depth": 17,
+        "pv": [
+          "g7f6",
+          "c1f4",
+          "g4f4",
+          "b3e3",
+          "f4e3",
+          "e1e3",
+          "f6f5",
+          "e4f6",
+          "f8g7"
+        ],
+        "cpWhite": 792,
+        "mateWhite": null
+      },
+      {
+        "move": "f4e6",
+        "depth": 17,
+        "pv": [
+          "f4e6",
+          "e4g3",
+          "e6d4",
+          "f3d4",
+          "b6d4",
+          "e1e4",
+          "g4e4",
+          "g3e4",
+          "g7f6"
+        ],
+        "cpWhite": 816,
+        "mateWhite": null
+      }
+    ]
+  },
+  "05bmj": {
+    "engine": "Stockfish 19",
+    "top": [
+      {
+        "move": "g7f8q",
+        "depth": 17,
+        "pv": [
+          "g7f8q",
+          "g8h7",
+          "f8f7"
+        ],
+        "cpWhite": null,
+        "mateWhite": 2
+      },
+      {
+        "move": "g7f8n",
+        "depth": 17,
+        "pv": [
+          "g7f8n",
+          "f7g7",
+          "f8e6",
+          "g8f7",
+          "g6g7",
+          "f7e6",
+          "a8a6",
+          "e6e5",
+          "a6a5"
+        ],
+        "cpWhite": -848,
+        "mateWhite": null
+      },
+      {
+        "move": "a8f8",
+        "depth": 17,
+        "pv": [
+          "a8f8",
+          "f7f8",
+          "g7f8q",
+          "g8f8",
+          "g6f6",
+          "f8e7",
+          "f6f4",
+          "c4f4",
+          "g3f4"
+        ],
+        "cpWhite": -1202,
+        "mateWhite": null
+      }
+    ]
+  },
+  "038rm": {
+    "engine": "Stockfish 19",
+    "top": [
+      {
+        "move": "d4f3",
+        "depth": 17,
+        "pv": [
+          "d4f3",
+          "g1h1",
+          "c4f4",
+          "f6f4",
+          "g4f4",
+          "a1c1",
+          "h8g8",
+          "c1c4",
+          "f4g3"
+        ],
+        "cpWhite": -574,
+        "mateWhite": null
+      },
+      {
+        "move": "g4g3",
+        "depth": 17,
+        "pv": [
+          "g4g3",
+          "g1h1",
+          "b6c7",
+          "f1g1",
+          "g3f3",
+          "f4d5",
+          "f3e4",
+          "d5c3",
+          "e4e3"
+        ],
+        "cpWhite": 1111,
+        "mateWhite": null
+      }
+    ]
+  },
+  "00rAM": {
+    "engine": "Stockfish 19",
+    "top": [
+      {
+        "move": "d8d3",
+        "depth": 17,
+        "pv": [
+          "d8d3",
+          "d1d3",
+          "g7a1",
+          "d3d1",
+          "a1c3",
+          "g3e5",
+          "c3b3",
+          "a4b3",
+          "e6b3"
+        ],
+        "cpWhite": -608,
+        "mateWhite": null
+      },
+      {
+        "move": "c5e3",
+        "depth": 17,
+        "pv": [
+          "c5e3",
+          "f2e3",
+          "d8d3",
+          "d1d3",
+          "g7a1",
+          "a4d1",
+          "a1d1",
+          "d3d1",
+          "e6b3"
+        ],
+        "cpWhite": -15,
+        "mateWhite": null
+      },
+      {
+        "move": "c5f8",
+        "depth": 17,
+        "pv": [
+          "c5f8",
+          "a4c2",
+          "d8c8",
+          "c2e2",
+          "g5g4",
+          "f3h4",
+          "g7g5",
+          "a1c1",
+          "e8d8"
+        ],
+        "cpWhite": 84,
+        "mateWhite": null
+      }
+    ],
+    "declineRecapture": {
+      "move": "g3e5",
+      "depth": 16,
+      "pv": [
+        "g3e5",
+        "g7h7",
+        "d1d3",
+        "h7d3",
+        "a1d1",
+        "d3b3",
+        "a4b3",
+        "e6b3",
+        "d1d3"
+      ],
+      "cpWhite": -617,
+      "mateWhite": null
+    }
+  },
+  "0ClcP": {
+    "engine": "Stockfish 19",
+    "top": [
+      {
+        "move": "h2g2",
+        "depth": 17,
+        "pv": [
+          "h2g2",
+          "c6g2",
+          "d6c5",
+          "f1f2",
+          "g4h5",
+          "b2b4",
+          "c5a7",
+          "g2h2",
+          "h5h2"
+        ],
+        "cpWhite": -904,
+        "mateWhite": null
+      },
+      {
+        "move": "g4g3",
+        "depth": 17,
+        "pv": [
+          "g4g3",
+          "c5d6",
+          "c7d6",
+          "c6f3",
+          "h2h3",
+          "f3g3",
+          "h3g3",
+          "b2b4",
+          "d8b8"
+        ],
+        "cpWhite": -31,
+        "mateWhite": null
+      },
+      {
+        "move": "h2h1",
+        "depth": 17,
+        "pv": [
+          "h2h1",
+          "g2h1",
+          "g4g3",
+          "h1g2",
+          "g3h2",
+          "g1f2",
+          "h2h4",
+          "f2g1"
+        ],
+        "cpWhite": 0,
+        "mateWhite": null
+      }
+    ],
+    "declineRecapture": {
+      "move": "g1g2",
+      "depth": 16,
+      "pv": [
+        "g1g2",
+        "g4g3",
+        "g2h1",
+        "g3h2"
+      ],
+      "cpWhite": null,
+      "mateWhite": -2
+    }
+  },
+  "0MeYe": {
+    "engine": "Stockfish 19",
+    "top": [
+      {
+        "move": "d2c3",
+        "depth": 17,
+        "pv": [
+          "d2c3",
+          "a3c3",
+          "a1a8",
+          "d6f8",
+          "a8f8",
+          "g8f8",
+          "f1a1",
+          "c3c4",
+          "c5d7"
+        ],
+        "cpWhite": 265,
+        "mateWhite": null
+      },
+      {
+        "move": "a1a3",
+        "depth": 17,
+        "pv": [
+          "a1a3",
+          "a8a3",
+          "d2b2",
+          "b5b4",
+          "b2b4",
+          "c3e2",
+          "g1h1",
+          "a3a2",
+          "b4b1"
+        ],
+        "cpWhite": -120,
+        "mateWhite": null
+      },
+      {
+        "move": "d2b2",
+        "depth": 17,
+        "pv": [
+          "d2b2",
+          "a3a1",
+          "f1a1",
+          "a8a1",
+          "b2a1",
+          "b5b4",
+          "g2g3",
+          "h7h5",
+          "g1g2"
+        ],
+        "cpWhite": -387,
+        "mateWhite": null
+      }
+    ],
+    "declineRecapture": {
+      "move": "a3a1",
+      "depth": 16,
+      "pv": [
+        "a3a1",
+        "f1a1",
+        "a8a1",
+        "c3a1",
+        "h7h5",
+        "a1d1",
+        "h5h4",
+        "d1d2",
+        "d6e7"
+      ],
+      "cpWhite": 324,
+      "mateWhite": null
+    }
+  },
+  "0Uq8t": {
+    "engine": "Stockfish 19",
+    "top": [
+      {
+        "move": "f2f5",
+        "depth": 17,
+        "pv": [
+          "f2f5",
+          "g5f5",
+          "d2d8",
+          "f8e7",
+          "c2f5",
+          "e7d8",
+          "f5h3",
+          "d8c7",
+          "c1d2"
+        ],
+        "cpWhite": 677,
+        "mateWhite": null
+      },
+      {
+        "move": "f2e2",
+        "depth": 17,
+        "pv": [
+          "f2e2",
+          "f5c2",
+          "c1c2",
+          "d8d2",
+          "e2d2",
+          "g5d2",
+          "c2d2",
+          "g3g2",
+          "b2b4"
+        ],
+        "cpWhite": -961,
+        "mateWhite": null
+      },
+      {
+        "move": "f2g2",
+        "depth": 17,
+        "pv": [
+          "f2g2",
+          "f5c2",
+          "c1c2",
+          "d8d2",
+          "g2d2",
+          "g5d2",
+          "c2d2",
+          "g3g2",
+          "b2b4"
+        ],
+        "cpWhite": -964,
+        "mateWhite": null
+      }
+    ],
+    "declineRecapture": {
+      "move": "f8e8",
+      "depth": 16,
+      "pv": [
+        "f8e8",
+        "c2a4",
+        "e8e7",
+        "f5g5",
+        "e7f7",
+        "g5f5",
+        "f7e7",
+        "d2e2",
+        "e7d6"
+      ],
+      "cpWhite": null,
+      "mateWhite": 5
+    }
+  },
+  "0MxX5": {
+    "engine": "Stockfish 19",
+    "top": [
+      {
+        "move": "b3c3",
+        "depth": 17,
+        "pv": [
+          "b3c3",
+          "c2c3",
+          "f4e2",
+          "g1f1",
+          "e2c3",
+          "c1c3",
+          "e6b6",
+          "h2h1",
+          "e5e4"
+        ],
+        "cpWhite": -790,
+        "mateWhite": null
+      },
+      {
+        "move": "c5c4",
+        "depth": 17,
+        "pv": [
+          "c5c4",
+          "c2d2",
+          "d7d8",
+          "c3a5",
+          "c4d3",
+          "e2d1",
+          "d8b8",
+          "e3g2",
+          "f4d5"
+        ],
+        "cpWhite": 2,
+        "mateWhite": null
+      },
+      {
+        "move": "b3a3",
+        "depth": 17,
+        "pv": [
+          "b3a3",
+          "e2f1",
+          "a3b3",
+          "c3a1",
+          "a4a3",
+          "c2c5",
+          "d7d8",
+          "c5a5",
+          "d8b8"
+        ],
+        "cpWhite": 112,
+        "mateWhite": null
+      }
+    ],
+    "declineRecapture": {
+      "move": "e2f1",
+      "depth": 16,
+      "pv": [
+        "e2f1",
+        "c3c2",
+        "c1c2",
+        "e6d6",
+        "c2c4",
+        "d6e7",
+        "h2h1",
+        "d7d4",
+        "h1h2"
+      ],
+      "cpWhite": -796,
+      "mateWhite": null
+    }
+  }
+}

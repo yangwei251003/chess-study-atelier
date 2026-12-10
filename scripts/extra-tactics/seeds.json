@@ -1,0 +1,72 @@
+[
+  {
+    "PuzzleId": "00bou",
+    "FEN": "r1b1k1nr/pppp1ppp/3b4/3N2B1/3p4/8/PP1KBPPP/4R2R b kq - 3 11",
+    "Moves": "f7f6 e2h5 e8f8 e1e8",
+    "GameUrl": "https://lichess.org/game/MIYxu2Dz/black#22",
+    "Themes": "discoveredCheck doubleCheck mate mateIn2 middlegame operaMate short"
+  },
+  {
+    "PuzzleId": "00TJN",
+    "FEN": "r3r1k1/pp3pB1/2q3pp/3R1b2/8/P4Q2/BP3PPP/1R4K1 b - - 0 23",
+    "Moves": "f5b1 f3f7 g8f7 d5d7",
+    "GameUrl": "https://lichess.org/game/G6iE2Sej/black#46",
+    "Themes": "attraction doubleCheck kingsideAttack mate mateIn2 middlegame sacrifice short"
+  },
+  {
+    "PuzzleId": "02zCV",
+    "FEN": "r4k1r/1pp2pp1/1b1p1P2/pP6/P2P1nq1/1Q3N1p/3N1P2/R1B1RB1K w - - 0 21",
+    "Moves": "d2e4 g4g2 f1g2 h3g2 h1g1 h8h1",
+    "GameUrl": "https://lichess.org/game/v38zZpfY#41",
+    "Themes": "advancedPawn discoveredCheck doubleCheck exposedKing kingsideAttack long mate mateIn3 middlegame sacrifice"
+  },
+  {
+    "PuzzleId": "05bmj",
+    "FEN": "R4bk1/5rP1/5pR1/8/2r5/p5P1/1p4K1/8 b - - 0 41",
+    "Moves": "b2b1q g7f8q g8h7 f8f7",
+    "GameUrl": "https://lichess.org/game/aWfK0QI1/black#82",
+    "Themes": "advancedPawn deflection discoveredCheck doubleCheck endgame mate mateIn2 promotion short"
+  },
+  {
+    "PuzzleId": "038rm",
+    "FEN": "7r/p6p/1b3Q1p/8/2qn1Nk1/8/PP3P2/R4RK1 w - - 0 27",
+    "Moves": "f2f3 d4f3 g1h1 c4f4 f6f4 g4f4",
+    "GameUrl": "https://lichess.org/game/ha6P9yhP#53",
+    "Themes": "advantage discoveredAttack discoveredCheck doubleCheck long middlegame"
+  },
+  {
+    "PuzzleId": "00rAM",
+    "FEN": "3rr1k1/1p3pq1/p1n1b2p/2b3p1/Q7/P2BPNB1/1P3PPP/R2R2K1 w - - 0 20",
+    "Moves": "b2b4 d8d3 d1d3 g7a1",
+    "GameUrl": "https://lichess.org/game/tkkuVJDA#39",
+    "Themes": "advantage deflection middlegame short"
+  },
+  {
+    "PuzzleId": "0ClcP",
+    "FEN": "3r1k2/2p2pp1/2Qb1n2/8/6q1/4B1P1/PP4Br/4RRK1 w - - 4 23",
+    "Moves": "e3c5 h2g2 c6g2 d6c5",
+    "GameUrl": "https://lichess.org/game/dzab4hWN#45",
+    "Themes": "crushing deflection master middlegame short"
+  },
+  {
+    "PuzzleId": "0MeYe",
+    "FEN": "r5k1/5ppp/3qp3/1pNp4/3P4/r1P4P/n2Q1PP1/R4RK1 b - - 3 25",
+    "Moves": "a2c3 d2c3 a3c3 a1a8 d6f8 a8f8",
+    "GameUrl": "https://lichess.org/game/YNn9oGXN/black#50",
+    "Themes": "advantage deflection long master middlegame"
+  },
+  {
+    "PuzzleId": "0Uq8t",
+    "FEN": "3r1k2/6p1/p7/5bq1/6p1/2P5/PPBR1Q2/2K5 b - - 3 30",
+    "Moves": "g4g3 f2f5 g5f5 d2d8 f8e7 c2f5",
+    "GameUrl": "https://lichess.org/game/RY1pr2mn/black#60",
+    "Themes": "crushing deflection endgame intermezzo long master"
+  },
+  {
+    "PuzzleId": "0MxX5",
+    "FEN": "6k1/3r1pb1/4q1p1/2p1p3/p1N2nP1/PrBP4/2Q1BP1R/2R3K1 w - - 10 35",
+    "Moves": "c4e3 b3c3 c2c3 f4e2",
+    "GameUrl": "https://lichess.org/game/rBhjEXXY#69",
+    "Themes": "crushing deflection master masterVsMaster middlegame short"
+  }
+]
