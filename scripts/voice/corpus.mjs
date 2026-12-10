@@ -18,7 +18,7 @@ const ordered = [];
 function add(id, text) {
   if (text && !ordered.some((item) => item.text === text)) ordered.push({ id, text, spoken: spoken(text) });
 }
-const threat = reader.match(/return '(黑方刚走 [^']+)'/u)?.[1];
+const threat = reader.match(/return\s+(['"])(黑方刚走 [^'"]+)\1/u)?.[2];
 if (!threat) throw Error('The first Italian threat prompt was not found in reader.js');
 add('italian-threat', threat);
 for (const opening of openings) {
