@@ -7,541 +7,4012 @@
       "id": "italian-threat",
       "text": "黑方刚走 …Nf6。黑马从 f6 攻击 e4 的白兵。你打算先护住中心，还是借这个节奏反击？",
       "file": "italian-threat-5a4e7ea938.mp3",
-      "seconds": 9.672
+      "seconds": 9.672,
+      "bytes": 58032
     },
     {
       "id": "italian-goal",
       "text": "辨认对手的威胁，选择出子、护兵或反击中心的时机。",
       "file": "italian-goal-93bad6ca6e.mp3",
-      "seconds": 5.16
+      "seconds": 5.16,
+      "bytes": 30960
     },
     {
       "id": "italian-line-1",
       "text": "d3 支撑 e4 兵，同时打开 c1 象的斜线。完成易位后再准备中心推进。",
       "file": "italian-line-1-7c4f0569f8.mp3",
-      "seconds": 7.8
+      "seconds": 7.8,
+      "bytes": 46800
     },
     {
       "id": "italian-line-1-ply-1",
       "text": "白方两步推进王兵，占住 e4，也为王翼象腾出了通道。",
       "file": "italian-line-1-ply-1-701e316af2.mp3",
-      "seconds": 5.304
+      "seconds": 5.304,
+      "bytes": 31824
     },
     {
       "id": "italian-line-1-ply-2",
       "text": "黑方对称占住 e5。双方的中心兵相互顶住，下一步要靠子力来争夺中心。",
       "file": "italian-line-1-ply-2-0dce40b281.mp3",
-      "seconds": 7.104
+      "seconds": 7.104,
+      "bytes": 42624
     },
     {
       "id": "italian-line-1-ply-3",
       "text": "白马到 f3，直接攻击 e5 兵，同时为王翼易位腾出一格。",
       "file": "italian-line-1-ply-3-257f30f8f0.mp3",
-      "seconds": 5.64
+      "seconds": 5.64,
+      "bytes": 33840
     },
     {
       "id": "italian-line-1-ply-4",
       "text": "黑马到 c6，出子时顺便保护 e5。现在如果白马直接吃兵，黑马就能回吃。",
       "file": "italian-line-1-ply-4-99a6582ef2.mp3",
-      "seconds": 7.416
+      "seconds": 7.416,
+      "bytes": 44496
     },
     {
       "id": "italian-line-1-ply-5",
       "text": "白象到 c4，沿斜线看住 f7。先记住这条线，再看黑方用马还是象出子。",
       "file": "italian-line-1-ply-5-9dba1e761d.mp3",
-      "seconds": 7.392
+      "seconds": 7.392,
+      "bytes": 44352
     },
     {
       "id": "italian-line-1-ply-6",
       "text": "黑马到 f6，立即攻击 e4 白兵。白方可以补防，也可以先制造威胁，让黑方应对。",
       "file": "italian-line-1-ply-6-f922a5cf21.mp3",
-      "seconds": 7.944
+      "seconds": 7.944,
+      "bytes": 47664
     },
     {
       "id": "italian-line-1-ply-7",
       "text": "白方走 d3，d 兵保护 e4，也打开了 c1 象的斜线。先稳住中心，再寻找推进时机。",
       "file": "italian-line-1-ply-7-cf652308cc.mp3",
-      "seconds": 8.328
+      "seconds": 8.328,
+      "bytes": 49968
     },
     {
       "id": "italian-line-1-ply-8",
       "text": "黑象到 c5，投入对 f2 的争夺。白方已保护 e4，现在有时间先安置自己的王。",
       "file": "italian-line-1-ply-8-38163de63a.mp3",
-      "seconds": 7.728
+      "seconds": 7.728,
+      "bytes": 46368
     },
     {
       "id": "italian-line-1-ply-9",
       "text": "白方短易位，王离开中心，车也可以由 f1 转到 e1 支援中心。",
       "file": "italian-line-1-ply-9-940bb16534.mp3",
-      "seconds": 6.336
+      "seconds": 6.336,
+      "bytes": 38016
     },
     {
       "id": "italian-line-1-ply-10",
       "text": "黑方走 d6，为 e5 再添保护，并为 c8 象打开斜线。中心暂时维持封闭。",
       "file": "italian-line-1-ply-10-223aceb362.mp3",
-      "seconds": 7.776
+      "seconds": 7.776,
+      "bytes": 46656
     },
     {
       "id": "italian-line-1-ply-11",
       "text": "白方走 c3，为未来的 d4 准备兵力支持。但 c3 被占后，b1 马需要另找出路。",
       "file": "italian-line-1-ply-11-5fe4c41f99.mp3",
-      "seconds": 8.376
+      "seconds": 8.376,
+      "bytes": 50256
     },
     {
       "id": "italian-line-1-ply-12",
       "text": "黑方也短易位。两王都已安置，接下来要比较中心突破前双方的子力协调。",
       "file": "italian-line-1-ply-12-abf0ca9aa4.mp3",
-      "seconds": 7.152
+      "seconds": 7.152,
+      "bytes": 42912
     },
     {
       "id": "italian-line-1-ply-13",
       "text": "白车到 e1，从后面支援 e4 兵。以后 d 兵前进时，这份保护就更重要。",
       "file": "italian-line-1-ply-13-5addbca056.mp3",
-      "seconds": 7.08
+      "seconds": 7.08,
+      "bytes": 42480
     },
     {
       "id": "italian-line-1-ply-14",
       "text": "黑方推进 a 兵，给 c5 象留下 a7 退路。现在可以比较白方立即冲击中心与继续调马的区别。",
       "file": "italian-line-1-ply-14-d07c302b55.mp3",
-      "seconds": 9.168
+      "seconds": 9.168,
+      "bytes": 55008
     },
     {
       "id": "italian-line-2",
       "text": "以 d4 挑战黑方 e5 兵，争取用中心线上的先手补偿物质。核对黑方吃兵后的强制着。",
       "file": "italian-line-2-74212aba84.mp3",
-      "seconds": 8.592
+      "seconds": 8.592,
+      "bytes": 51552
     },
     {
       "id": "italian-line-2-ply-7",
       "text": "白方立刻走 d4，攻击 e5。与其直接保护 e4，白方选择先迫使黑方作出中心决定。",
       "file": "italian-line-2-ply-7-6c5e341c04.mp3",
-      "seconds": 8.232
+      "seconds": 8.232,
+      "bytes": 49392
     },
     {
       "id": "italian-line-2-ply-8",
       "text": "黑方用 e 兵吃到 d4，换掉进攻它的白兵。黑马仍然盯着 e4。",
       "file": "italian-line-2-ply-8-5f1bf0e728.mp3",
-      "seconds": 5.904
+      "seconds": 5.904,
+      "bytes": 35424
     },
     {
       "id": "italian-line-2-ply-9",
       "text": "白方短易位，暂时把 e4 兵留给黑马。白车到 f1 后可以很快利用 e 线。",
       "file": "italian-line-2-ply-9-881e56b039.mp3",
-      "seconds": 7.32
+      "seconds": 7.32,
+      "bytes": 43920
     },
     {
       "id": "italian-line-2-ply-10",
       "text": "黑马吃掉 e4 兵，离开 f6。黑王仍在 e8，白方可以用车争取一个节奏。",
       "file": "italian-line-2-ply-10-3ddedb7828.mp3",
-      "seconds": 7.344
+      "seconds": 7.344,
+      "bytes": 44064
     },
     {
       "id": "italian-line-2-ply-11",
       "text": "白车到 e1 攻击黑马。黑马身后是本方王，黑方需要同时处理钉住和中心压力。",
       "file": "italian-line-2-ply-11-a336a3fe1a.mp3",
-      "seconds": 7.704
+      "seconds": 7.704,
+      "bytes": 46224
     },
     {
       "id": "italian-line-2-ply-12",
       "text": "黑方走 d5。这个兵既保护 e4 马，又攻击 c4 白象，逼白方作出回应。",
       "file": "italian-line-2-ply-12-70d2b777a2.mp3",
-      "seconds": 7.56
+      "seconds": 7.56,
+      "bytes": 45360
     },
     {
       "id": "italian-line-2-ply-13",
       "text": "白象吃掉 d5 兵，拆掉黑马的兵保护。注意黑后仍能沿 d 线回吃。",
       "file": "italian-line-2-ply-13-3a1860b5a7.mp3",
-      "seconds": 6.768
+      "seconds": 6.768,
+      "bytes": 40608
     },
     {
       "id": "italian-line-2-ply-14",
       "text": "黑后吃回 d5 白象，再次保护 e4 马。但后在中心，也可能成为白方发展子力的目标。",
       "file": "italian-line-2-ply-14-53330abc06.mp3",
-      "seconds": 8.76
+      "seconds": 8.76,
+      "bytes": 52560
     },
     {
       "id": "italian-line-2-ply-15",
       "text": "白方出马到 c3，同时攻击 d5 后与 e4 马。请先算黑后的应着，再判断这次先手值多少。",
       "file": "italian-line-2-ply-15-ae76b4fd60.mp3",
-      "seconds": 8.808
+      "seconds": 8.808,
+      "bytes": 52848
     },
     {
       "id": "italian-line-3",
       "text": "黑象先到 c5。白方用 c3 支持 d4，黑方可用将军争取兑子和出子时间。",
       "file": "italian-line-3-bc84aebcb5.mp3",
-      "seconds": 7.752
+      "seconds": 7.752,
+      "bytes": 46512
     },
     {
       "id": "italian-line-3-ply-6",
       "text": "黑象到 c5，开始瞄准 f2。黑方这一步还没有用马攻击 e4，白方可以安排自己的中心推进。",
       "file": "italian-line-3-ply-6-57f13f8f72.mp3",
-      "seconds": 8.64
+      "seconds": 8.64,
+      "bytes": 51840
     },
     {
       "id": "italian-line-3-ply-7",
       "text": "白方先走 c3，准备以 d4 冲击 e5。换兵后，c 兵有机会回吃到 d4，维持双兵中心。",
       "file": "italian-line-3-ply-7-e9737b06dc.mp3",
-      "seconds": 8.616
+      "seconds": 8.616,
+      "bytes": 51696
     },
     {
       "id": "italian-line-3-ply-8",
       "text": "黑马到 f6 攻击 e4。白方已经准备好 c3 兵，可以用中心推进来应对。",
       "file": "italian-line-3-ply-8-3691983e58.mp3",
-      "seconds": 7.296
+      "seconds": 7.296,
+      "bytes": 43776
     },
     {
       "id": "italian-line-3-ply-9",
       "text": "白方推进 d4，同时攻击 c5 象与 e5 兵。注意双方接下来的吃子次序。",
       "file": "italian-line-3-ply-9-5443f18e96.mp3",
-      "seconds": 7.272
+      "seconds": 7.272,
+      "bytes": 43632
     },
     {
       "id": "italian-line-3-ply-10",
       "text": "黑方用 e 兵吃掉 d4 兵，先消除对 c5 象的攻击。",
       "file": "italian-line-3-ply-10-b6a0c7b213.mp3",
-      "seconds": 5.184
+      "seconds": 5.184,
+      "bytes": 31104
     },
     {
       "id": "italian-line-3-ply-11",
       "text": "白方 c 兵吃回 d4，重新攻击 c5 象，建立 d4、e4 两个中心兵。",
       "file": "italian-line-3-ply-11-3fea19f2fb.mp3",
-      "seconds": 6.888
+      "seconds": 6.888,
+      "bytes": 41328
     },
     {
       "id": "italian-line-3-ply-12",
       "text": "黑象退到 b4，同时将军。c3 和 d2 都已腾空，使这条斜线突然畅通。",
       "file": "italian-line-3-ply-12-cfad243154.mp3",
-      "seconds": 7.44
+      "seconds": 7.44,
+      "bytes": 44640
     },
     {
       "id": "italian-line-3-ply-13",
       "text": "白方用 c1 象走到 d2 挡将，也顺势出动了一个新子。",
       "file": "italian-line-3-ply-13-d525530e43.mp3",
-      "seconds": 5.256
+      "seconds": 5.256,
+      "bytes": 31536
     },
     {
       "id": "italian-line-3-ply-14",
       "text": "黑象吃掉 d2 白象，继续将军，迫使白方先处理王的安全。",
       "file": "italian-line-3-ply-14-7217272b38.mp3",
-      "seconds": 5.712
+      "seconds": 5.712,
+      "bytes": 34272
     },
     {
       "id": "italian-line-3-ply-15",
       "text": "白方用 b1 马吃回 d2。它在解将的同时完成出动，接下来要留意 e4 兵的防守。",
       "file": "italian-line-3-ply-15-2a5f76ed9b.mp3",
-      "seconds": 8.064
+      "seconds": 8.064,
+      "bytes": 48384
     },
     {
       "id": "italian-line-4",
       "text": "白马与白象共同瞄准 f7。黑方以中心反击换取主动，白方需要计算后续先手。",
       "file": "italian-line-4-32a1205a3c.mp3",
-      "seconds": 7.824
+      "seconds": 7.824,
+      "bytes": 46944
     },
     {
       "id": "italian-line-4-ply-7",
       "text": "白马跳到 g5，与 c4 象共同瞄准 f7。黑方需要马上改变这条攻击线。",
       "file": "italian-line-4-ply-7-0b3d07d4f3.mp3",
-      "seconds": 7.272
+      "seconds": 7.272,
+      "bytes": 43632
     },
     {
       "id": "italian-line-4-ply-8",
       "text": "黑方推进 d5，阻断 c4 象通往 f7 的斜线，同时攻击白象，以中心反击王翼进攻。",
       "file": "italian-line-4-ply-8-5c62a0fbe7.mp3",
-      "seconds": 8.28
+      "seconds": 8.28,
+      "bytes": 49680
     },
     {
       "id": "italian-line-4-ply-9",
       "text": "白方 e 兵吃到 d5。中心兵被换掉，但白方自己的 d5 兵也挡在 c4 象前面。",
       "file": "italian-line-4-ply-9-2ca13cfd40.mp3",
-      "seconds": 7.704
+      "seconds": 7.704,
+      "bytes": 46224
     },
     {
       "id": "italian-line-4-ply-10",
       "text": "黑方 c6 马跳到 a5，从侧面攻击 c4 象。白象现在可以考虑带将军离开。",
       "file": "italian-line-4-ply-10-5349e77771.mp3",
-      "seconds": 7.848
+      "seconds": 7.848,
+      "bytes": 47088
     },
     {
       "id": "italian-line-4-ply-11",
       "text": "白象转到 b5 将军。由于 c6 马已经离开，这条斜线一直通到 e8 王。",
       "file": "italian-line-4-ply-11-824a566b90.mp3",
-      "seconds": 7.296
+      "seconds": 7.296,
+      "bytes": 43776
     },
     {
       "id": "italian-line-4-ply-12",
       "text": "黑方用 c6 兵挡将，同时反攻 b5 象。黑方愿意让兵形改变，以争取出子节奏。",
       "file": "italian-line-4-ply-12-42d36d9b1c.mp3",
-      "seconds": 8.016
+      "seconds": 8.016,
+      "bytes": 48096
     },
     {
       "id": "italian-line-4-ply-13",
       "text": "白方 d5 兵吃到 c6，消除对 b5 象的兵攻，接下来要算黑方的回吃。",
       "file": "italian-line-4-ply-13-9228160c0f.mp3",
-      "seconds": 6.72
+      "seconds": 6.72,
+      "bytes": 40320
     },
     {
       "id": "italian-line-4-ply-14",
       "text": "黑方 b 兵吃回 c6，再次攻击 b5 象。白方多兵，黑方得到节奏和半开放的 b 线。",
       "file": "italian-line-4-ply-14-9be9e56fe9.mp3",
-      "seconds": 8.184
+      "seconds": 8.184,
+      "bytes": 49104
     },
     {
       "id": "italian-line-5",
       "text": "先保护白王并保留兵形弹性。判断何时 d4 比多走一步准备着更迫切。",
       "file": "italian-line-5-f3eb2c1cd3.mp3",
-      "seconds": 7.152
+      "seconds": 7.152,
+      "bytes": 42912
     },
     {
       "id": "italian-line-5-ply-7",
       "text": "白方走 d3，先稳住 e4，暂时保留中心张力。白方可以在王安全之后再准备 d4。",
       "file": "italian-line-5-ply-7-cac37f3220.mp3",
-      "seconds": 7.752
+      "seconds": 7.752,
+      "bytes": 46512
     },
     {
       "id": "italian-line-5-ply-8",
       "text": "黑马走到 f6 攻击 e4，但 d3 白兵已经提供保护，白方不必为这次攻击再多走一着。",
       "file": "italian-line-5-ply-8-1174aa0c89.mp3",
-      "seconds": 8.16
+      "seconds": 8.16,
+      "bytes": 48960
     },
     {
       "id": "italian-line-5-ply-10",
       "text": "黑方也完成短易位。两边王翼都已安置，中心兵何时推进，开始影响整盘棋的方向。",
       "file": "italian-line-5-ply-10-2ac6045bf7.mp3",
-      "seconds": 7.776
+      "seconds": 7.776,
+      "bytes": 46656
     },
     {
       "id": "italian-line-5-ply-11",
       "text": "白方推进 c3，给 d4 增加支持，如果白象退到 b3，以后还可转到腾空的 c2。",
       "file": "italian-line-5-ply-11-3f801755d3.mp3",
-      "seconds": 7.656
+      "seconds": 7.656,
+      "bytes": 45936
     },
     {
       "id": "italian-line-5-ply-12",
       "text": "黑方走 d6 巩固 e5，并打开 c8 象的斜线。白方需要判断中心交换会让哪一方出子更顺。",
       "file": "italian-line-5-ply-12-bb4866da5b.mp3",
-      "seconds": 8.76
+      "seconds": 8.76,
+      "bytes": 52560
     },
     {
       "id": "spanish-goal",
       "text": "围绕 e5 兵的守卫者，比较保留象对和主动交换。",
       "file": "spanish-goal-20f8e00207.mp3",
-      "seconds": 4.872
+      "seconds": 4.872,
+      "bytes": 29232
     },
     {
       "id": "spanish-line-1",
       "text": "象退到 a4 保持牵制的可能，白车走 e1 后为中心兵提供后援。",
       "file": "spanish-line-1-f3d1efc0eb.mp3",
-      "seconds": 6.216
+      "seconds": 6.216,
+      "bytes": 37296
     },
     {
       "id": "spanish-line-2",
       "text": "白方造成重兵，黑方获得双象和开放线路；比较进入残局的代价。",
       "file": "spanish-line-2-afdb472eb6.mp3",
-      "seconds": 6.096
+      "seconds": 6.096,
+      "bytes": 36576
     },
     {
       "id": "spanish-line-3",
       "text": "黑方王失去易位权但后已换掉，进入以兵形和双象为中心的中局。",
       "file": "spanish-line-3-3d3935f291.mp3",
-      "seconds": 6.0
+      "seconds": 6,
+      "bytes": 36000
     },
     {
       "id": "spanish-line-4",
       "text": "保住中心兵，先完成出子，再决定是否打开中心。",
       "file": "spanish-line-4-2dab0e5783.mp3",
-      "seconds": 4.752
+      "seconds": 4.752,
+      "bytes": 28512
     },
     {
       "id": "scotch-goal",
       "text": "用早一步 d4 打开中心，练中心换兵后的子力协调。",
       "file": "scotch-goal-b682b0473b.mp3",
-      "seconds": 4.992
+      "seconds": 4.992,
+      "bytes": 29952
     },
     {
       "id": "scotch-line-1",
       "text": "黑象压住 d4，白象支援后，黑后可从 f6 增援威胁。",
       "file": "scotch-line-1-96d1b2a650.mp3",
-      "seconds": 5.736
+      "seconds": 5.736,
+      "bytes": 34416
     },
     {
       "id": "scotch-line-2",
       "text": "白方以推进 e5 抢空间，黑方依托中心线路展开反击。",
       "file": "scotch-line-2-b2987699ef.mp3",
-      "seconds": 5.328
+      "seconds": 5.328,
+      "bytes": 31968
     },
     {
       "id": "scotch-line-3",
       "text": "白象先出动，形成与意大利开局相通的局面。",
       "file": "scotch-line-3-2c72f386a7.mp3",
-      "seconds": 4.32
+      "seconds": 4.32,
+      "bytes": 25920
     },
     {
       "id": "scotch-line-4",
       "text": "白后居中，黑方争取带先手出子。",
       "file": "scotch-line-4-f7c9aa54ce.mp3",
-      "seconds": 3.504
+      "seconds": 3.504,
+      "bytes": 21024
     },
     {
       "id": "sicilian-goal",
       "text": "黑方从侧翼攻击 d4，比较开放中心与准备 c3 的节奏。",
       "file": "sicilian-goal-447f6ef258.mp3",
-      "seconds": 5.496
+      "seconds": 5.496,
+      "bytes": 32976
     },
     {
       "id": "sicilian-line-1",
       "text": "半开放 c 线为黑车提供目标；白方保有空间和较快出子的机会。",
       "file": "sicilian-line-1-dbebfcb11c.mp3",
-      "seconds": 6.072
+      "seconds": 6.072,
+      "bytes": 36432
     },
     {
       "id": "sicilian-line-2",
       "text": "白方准备双兵中心。黑方先冲击 e4，白方比较用兵推进还是换兵。",
       "file": "sicilian-line-2-cad0f90aa0.mp3",
-      "seconds": 6.648
+      "seconds": 6.648,
+      "bytes": 39888
     },
     {
       "id": "sicilian-line-3",
       "text": "白中心获得空间，黑马反复攻击中心链根。",
       "file": "sicilian-line-3-9bfec5e4f4.mp3",
-      "seconds": 4.224
+      "seconds": 4.224,
+      "bytes": 25344
     },
     {
       "id": "sicilian-line-4",
       "text": "双方先做侧翼象，白方在王翼推进前应保护中心。",
       "file": "sicilian-line-4-76d89cb7d0.mp3",
-      "seconds": 4.92
+      "seconds": 4.92,
+      "bytes": 29520
     },
     {
       "id": "french-goal",
       "text": "认清兵链的基点，判断换兵、推进或支援。",
       "file": "french-goal-8315fecf2e.mp3",
-      "seconds": 4.248
+      "seconds": 4.248,
+      "bytes": 25488
     },
     {
       "id": "french-line-1",
       "text": "白方占有空间。黑方冲击 d4 兵链基点，后从 b6 加压。",
       "file": "french-line-1-4fe7a138d7.mp3",
-      "seconds": 6.216
+      "seconds": 6.216,
+      "bytes": 37296
     },
     {
       "id": "french-line-2",
       "text": "对称兵形下，开放 e 线和轻子位置决定主动权。",
       "file": "french-line-2-58c3100f6b.mp3",
-      "seconds": 4.608
+      "seconds": 4.608,
+      "bytes": 27648
     },
     {
       "id": "french-line-3",
       "text": "马从 d2 出动，白方保留 c 兵支援中心。",
       "file": "french-line-3-51cc2abaf7.mp3",
-      "seconds": 4.176
+      "seconds": 4.176,
+      "bytes": 25056
     },
     {
       "id": "french-line-4",
       "text": "黑方改变白兵结构，白方以空间和双象寻求主动。",
       "file": "french-line-4-9c9dde3619.mp3",
-      "seconds": 4.776
+      "seconds": 4.776,
+      "bytes": 28656
     },
     {
       "id": "caro-goal",
       "text": "黑方以 c6 支持 d5，练兵形变化和白格象的发展。",
       "file": "caro-goal-021bd0806a.mp3",
-      "seconds": 5.232
+      "seconds": 5.232,
+      "bytes": 31392
     },
     {
       "id": "caro-line-1",
       "text": "黑象先走到兵链外，再用 c5 冲击白方中心。",
       "file": "caro-line-1-a971ddc79a.mp3",
-      "seconds": 4.512
+      "seconds": 4.512,
+      "bytes": 27072
     },
     {
       "id": "caro-line-2",
       "text": "黑象受到白马与 h 兵追赶，注意王翼兵格的交换。",
       "file": "caro-line-2-363b379cb8.mp3",
-      "seconds": 4.68
+      "seconds": 4.68,
+      "bytes": 28080
     },
     {
       "id": "caro-line-3",
       "text": "白方保留中心 d 兵并快速出子，黑方沿 c 线寻找空间。",
       "file": "caro-line-3-77869e2bcf.mp3",
-      "seconds": 5.304
+      "seconds": 5.304,
+      "bytes": 31824
     },
     {
       "id": "caro-line-4",
       "text": "c4 冲击黑 d 兵，考察孤后兵的活动性。",
       "file": "caro-line-4-feb552a48a.mp3",
-      "seconds": 4.176
+      "seconds": 4.176,
+      "bytes": 25056
     },
     {
       "id": "queens-goal",
       "text": "以 c 兵引走守卫中央的黑兵，观察黑方选择固守还是接受。",
       "file": "queens-goal-d7d18d3895.mp3",
-      "seconds": 5.496
+      "seconds": 5.496,
+      "bytes": 32976
     },
     {
       "id": "queens-line-1",
       "text": "黑方支撑 d5，白方尽早把黑格象出动到兵链外。",
       "file": "queens-line-1-0d1eaacee0.mp3",
-      "seconds": 4.752
+      "seconds": 4.752,
+      "bytes": 28512
     },
     {
       "id": "queens-line-2",
       "text": "白象取回 c4 兵，黑方立即用 c5 还击白中心。",
       "file": "queens-line-2-b925c5f9aa.mp3",
-      "seconds": 5.064
+      "seconds": 5.064,
+      "bytes": 30384
     },
     {
       "id": "queens-line-3",
       "text": "黑方以 c6 支持 d5，轻子可以在 e 兵出动前发展。",
       "file": "queens-line-3-b6da4bdd1d.mp3",
-      "seconds": 4.968
+      "seconds": 4.968,
+      "bytes": 29808
     },
     {
       "id": "queens-line-4",
       "text": "白方选择伦敦结构，黑方及时以 c5 挑战 d4。",
       "file": "queens-line-4-c8a9f17730.mp3",
-      "seconds": 4.728
+      "seconds": 4.728,
+      "bytes": 28368
     },
     {
       "id": "indian-goal",
       "text": "白方占据中心后，判断黑方将从何处冲击。",
       "file": "indian-goal-95dd9778c5.mp3",
-      "seconds": 4.2
+      "seconds": 4.2,
+      "bytes": 25200
     },
     {
       "id": "indian-line-1",
       "text": "白方兵在中心并排，黑方以 e5 决定中心接触点。",
       "file": "indian-line-1-01bf7c59e7.mp3",
-      "seconds": 4.92
+      "seconds": 4.92,
+      "bytes": 29520
     },
     {
       "id": "indian-line-2",
       "text": "黑象钉住 c3 马；白方比较双象、重兵与中心控制。",
       "file": "indian-line-2-3f3b8bee3f.mp3",
-      "seconds": 5.376
+      "seconds": 5.376,
+      "bytes": 32256
     },
     {
       "id": "indian-line-3",
       "text": "黑象从 a6 对 c4 施压，白方用 b3 增援。",
       "file": "indian-line-3-a227ae6523.mp3",
-      "seconds": 5.112
+      "seconds": 5.112,
+      "bytes": 30672
     },
     {
       "id": "indian-line-4",
       "text": "黑方让白方建立兵中心，随后以远射象和兵突破攻击它。",
       "file": "indian-line-4-90e7816ff5.mp3",
-      "seconds": 5.304
+      "seconds": 5.304,
+      "bytes": 31824
     },
     {
       "id": "free-thought",
       "text": "先检查双方的将军、吃子和直接威胁。需要比较续着时，可以让本机教练计算当前局面。",
       "file": "free-thought-7f44c09032.mp3",
-      "seconds": 8.328
+      "seconds": 8.328,
+      "bytes": 49968
     },
     {
       "id": "observe-and-try",
       "text": "观察对方上一步怎样改变了局面，再试走你的应法。",
       "file": "observe-and-try-b82ac8e1c7.mp3",
-      "seconds": 4.488
+      "seconds": 4.488,
+      "bytes": 26928
+    },
+    {
+      "id": "tactic-0017r-intro",
+      "text": "对手刚走 Nexc4。先数对手有几枚子同时受击，再查它能否用带将的反击抢回节奏。",
+      "file": "tactic-0017r-intro-687ff6f5d5.mp3",
+      "seconds": 8.928,
+      "bytes": 53568
+    },
+    {
+      "id": "tactic-0017r-first",
+      "text": "象从 d3 吃去马，落在 c4。从新格支援正在受攻的兵（d5）。",
+      "file": "tactic-0017r-first-5ee04b03b1.mp3",
+      "seconds": 6.36,
+      "bytes": 38160
+    },
+    {
+      "id": "tactic-0017r-goal",
+      "text": "计算并在盘上走出题解关键着。",
+      "file": "tactic-0017r-goal-7e85d3ac6c.mp3",
+      "seconds": 3.216,
+      "bytes": 19296
+    },
+    {
+      "id": "tactic-005hg-intro",
+      "text": "对手刚走 Qc2。先数对手有几枚子同时受击，再查它能否用带将的反击抢回节奏。",
+      "file": "tactic-005hg-intro-251be1f8ac.mp3",
+      "seconds": 8.496,
+      "bytes": 50976
+    },
+    {
+      "id": "tactic-005hg-first",
+      "text": "象从 d6 吃去马，落在 e5。新进入攻击范围的有象（b2）。",
+      "file": "tactic-005hg-first-a3dd377678.mp3",
+      "seconds": 5.952,
+      "bytes": 35712
+    },
+    {
+      "id": "tactic-006om-intro",
+      "text": "对手刚走 Ra4。先数对手有几枚子同时受击，再查它能否用带将的反击抢回节奏。",
+      "file": "tactic-006om-intro-4dc12c114f.mp3",
+      "seconds": 8.544,
+      "bytes": 51264
+    },
+    {
+      "id": "tactic-006om-first",
+      "text": "马从 e4 调到 c5。新进入攻击范围的有车（a4）。",
+      "file": "tactic-006om-first-7945b58c81.mp3",
+      "seconds": 5.28,
+      "bytes": 31680
+    },
+    {
+      "id": "tactic-00hzx-intro",
+      "text": "对手刚走 Rxh6。先数对手有几枚子同时受击，再查它能否用带将的反击抢回节奏。",
+      "file": "tactic-00hzx-intro-bfd519c0f2.mp3",
+      "seconds": 8.808,
+      "bytes": 52848
+    },
+    {
+      "id": "tactic-00hzx-first",
+      "text": "后从 c2 调到 c1。后（c1）正在将军，守方有 1 种合法应将。",
+      "file": "tactic-00hzx-first-2ce84928d8.mp3",
+      "seconds": 6.504,
+      "bytes": 39024
+    },
+    {
+      "id": "tactic-00knk-intro",
+      "text": "对手刚走 e4。先数对手有几枚子同时受击，再查它能否用带将的反击抢回节奏。",
+      "file": "tactic-00knk-intro-9effe87bf4.mp3",
+      "seconds": 7.896,
+      "bytes": 47376
+    },
+    {
+      "id": "tactic-00knk-first",
+      "text": "马从 h5 调到 f6。马（f6）正在将军，守方有 5 种合法应将。新进入攻击范围的有车（e8）。",
+      "file": "tactic-00knk-first-54b2df6004.mp3",
+      "seconds": 9.528,
+      "bytes": 57168
+    },
+    {
+      "id": "tactic-0018s-intro",
+      "text": "对手刚走 b6。沿直线找被牵制的子和它身后的目标。比较脱钉、换子或加攻以后的得失。",
+      "file": "tactic-0018s-intro-264cc31f52.mp3",
+      "seconds": 8.88,
+      "bytes": 53280
+    },
+    {
+      "id": "tactic-0018s-first",
+      "text": "后从 d4 调到 a1。留意它在 a6 一带的控制。",
+      "file": "tactic-0018s-first-76af152a83.mp3",
+      "seconds": 5.16,
+      "bytes": 30960
+    },
+    {
+      "id": "tactic-003wq-intro",
+      "text": "对手刚走 Rxf1。沿直线找被牵制的子和它身后的目标。比较脱钉、换子或加攻以后的得失。",
+      "file": "tactic-003wq-intro-8be90b868a.mp3",
+      "seconds": 9.648,
+      "bytes": 57888
+    },
+    {
+      "id": "tactic-003wq-first",
+      "text": "后从 f6 吃去后，落在 d6。",
+      "file": "tactic-003wq-first-6d31f76ee7.mp3",
+      "seconds": 3.312,
+      "bytes": 19872
+    },
+    {
+      "id": "tactic-006xf-intro",
+      "text": "对手刚走 Be4。沿直线找被牵制的子和它身后的目标。比较脱钉、换子或加攻以后的得失。",
+      "file": "tactic-006xf-intro-011fd33159.mp3",
+      "seconds": 9.432,
+      "bytes": 56592
+    },
+    {
+      "id": "tactic-006xf-first",
+      "text": "后从 h5 调到 f7。后（f7）正在将军，守方有 1 种合法应将。新进入攻击范围的有象（e7）。",
+      "file": "tactic-006xf-first-64603aac18.mp3",
+      "seconds": 9.624,
+      "bytes": 57744
+    },
+    {
+      "id": "tactic-00ejb-intro",
+      "text": "对手刚走 Kg2。沿直线找被牵制的子和它身后的目标。比较脱钉、换子或加攻以后的得失。",
+      "file": "tactic-00ejb-intro-18c26956e3.mp3",
+      "seconds": 9.456,
+      "bytes": 56736
+    },
+    {
+      "id": "tactic-00ejb-first",
+      "text": "车从 d1 调到 d2。留意它在 f2 一带的控制。",
+      "file": "tactic-00ejb-first-1a7011da1a.mp3",
+      "seconds": 5.112,
+      "bytes": 30672
+    },
+    {
+      "id": "tactic-00giq-intro",
+      "text": "对手刚走 b5。沿直线找被牵制的子和它身后的目标。比较脱钉、换子或加攻以后的得失。",
+      "file": "tactic-00giq-intro-373efb4b97.mp3",
+      "seconds": 8.904,
+      "bytes": 53424
+    },
+    {
+      "id": "tactic-00giq-first",
+      "text": "马从 f3 调到 g5。马（g5）正在将军，守方有 3 种合法应将。",
+      "file": "tactic-00giq-first-e2e30142f8.mp3",
+      "seconds": 6.648,
+      "bytes": 39888
+    },
+    {
+      "id": "tactic-004mt-intro",
+      "text": "对手刚走 Kc6。先逼走射线近端的高价值目标，再检查远端的子还能不能得到保护。",
+      "file": "tactic-004mt-intro-8c7b5d9a5f.mp3",
+      "seconds": 8.328,
+      "bytes": 49968
+    },
+    {
+      "id": "tactic-004mt-first",
+      "text": "后从 f8 调到 a8。后（a8）正在将军，守方有 5 种合法应将。",
+      "file": "tactic-004mt-first-a5f32a34c9.mp3",
+      "seconds": 6.624,
+      "bytes": 39744
+    },
+    {
+      "id": "tactic-008ec-intro",
+      "text": "对手刚走 Rxf7。先逼走射线近端的高价值目标，再检查远端的子还能不能得到保护。",
+      "file": "tactic-008ec-intro-c9f142a2ee.mp3",
+      "seconds": 8.568,
+      "bytes": 51408
+    },
+    {
+      "id": "tactic-008ec-first",
+      "text": "车从 e7 吃去车，落在 f7。新进入攻击范围的有车（f2）。",
+      "file": "tactic-008ec-first-1d51b0ac8e.mp3",
+      "seconds": 6.24,
+      "bytes": 37440
+    },
+    {
+      "id": "tactic-00h87-intro",
+      "text": "对手刚走 Qg3。先逼走射线近端的高价值目标，再检查远端的子还能不能得到保护。",
+      "file": "tactic-00h87-intro-4a68141f5e.mp3",
+      "seconds": 8.328,
+      "bytes": 49968
+    },
+    {
+      "id": "tactic-00h87-first",
+      "text": "后从 g4 调到 c8。后（c8）正在将军，守方有 1 种合法应将。",
+      "file": "tactic-00h87-first-41b4b329c5.mp3",
+      "seconds": 6.648,
+      "bytes": 39888
+    },
+    {
+      "id": "tactic-00olf-intro",
+      "text": "对手刚走 Nxc7+。先逼走射线近端的高价值目标，再检查远端的子还能不能得到保护。",
+      "file": "tactic-00olf-intro-1d02cb7459.mp3",
+      "seconds": 8.88,
+      "bytes": 53280
+    },
+    {
+      "id": "tactic-00olf-first",
+      "text": "车从 c8 吃去马，落在 c7。这着化解了上一步的将军。新进入攻击范围的有车（c3）。",
+      "file": "tactic-00olf-first-334f7c08b7.mp3",
+      "seconds": 8.376,
+      "bytes": 50256
+    },
+    {
+      "id": "tactic-00wjn-first",
+      "text": "后从 f8 调到 a3。后（a3）正在将军，守方有 5 种合法应将。",
+      "file": "tactic-00wjn-first-defacf9160.mp3",
+      "seconds": 6.72,
+      "bytes": 40320
+    },
+    {
+      "id": "tactic-001xa-intro",
+      "text": "对手刚走 Qc7。看挡住己方长线的棋子能带着什么威胁离开。原射线和新落点要一起算。",
+      "file": "tactic-001xa-intro-571559c92d.mp3",
+      "seconds": 9.288,
+      "bytes": 55728
+    },
+    {
+      "id": "tactic-001xa-first",
+      "text": "车从 b1 吃去象，落在 b7。新进入攻击范围的有后（c7）。",
+      "file": "tactic-001xa-first-22a21422e8.mp3",
+      "seconds": 6.144,
+      "bytes": 36864
+    },
+    {
+      "id": "tactic-00798-intro",
+      "text": "对手刚走 Kg7。看挡住己方长线的棋子能带着什么威胁离开。原射线和新落点要一起算。",
+      "file": "tactic-00798-intro-6bc17aa593.mp3",
+      "seconds": 9.312,
+      "bytes": 55872
+    },
+    {
+      "id": "tactic-00798-first",
+      "text": "兵从 g5 吃去兵，落在 h4。车（g4）正在将军，守方有 3 种合法应将。",
+      "file": "tactic-00798-first-285bb53cea.mp3",
+      "seconds": 7.584,
+      "bytes": 45504
+    },
+    {
+      "id": "tactic-00afg-intro",
+      "text": "对手刚走 Qxc5。看挡住己方长线的棋子能带着什么威胁离开。原射线和新落点要一起算。",
+      "file": "tactic-00afg-intro-bd9e98a1f4.mp3",
+      "seconds": 9.456,
+      "bytes": 56736
+    },
+    {
+      "id": "tactic-00afg-first",
+      "text": "马从 f5 调到 h6。马（h6）正在将军，守方有 2 种合法应将。新进入攻击范围的有后（c5）。",
+      "file": "tactic-00afg-first-a5fccf501c.mp3",
+      "seconds": 9.672,
+      "bytes": 58032
+    },
+    {
+      "id": "tactic-00adi-intro",
+      "text": "对手刚走 Kh3。看挡住己方长线的棋子能带着什么威胁离开。原射线和新落点要一起算。",
+      "file": "tactic-00adi-intro-f7fb5b805b.mp3",
+      "seconds": 9.36,
+      "bytes": 56160
+    },
+    {
+      "id": "tactic-00adi-first",
+      "text": "车从 d8 调到 d3。车（d3）正在将军，守方有 2 种合法应将。",
+      "file": "tactic-00adi-first-66cca3aed7.mp3",
+      "seconds": 6.48,
+      "bytes": 38880
+    },
+    {
+      "id": "tactic-00dke-intro",
+      "text": "对手刚走 Rc2。看挡住己方长线的棋子能带着什么威胁离开。原射线和新落点要一起算。",
+      "file": "tactic-00dke-intro-d4ef811a85.mp3",
+      "seconds": 9.24,
+      "bytes": 55440
+    },
+    {
+      "id": "tactic-00dke-first",
+      "text": "象从 c4 吃去兵，落在 f7。象（f7）正在将军，守方有 3 种合法应将。新进入攻击范围的有车（c2）。",
+      "file": "tactic-00dke-first-b705c56d7b.mp3",
+      "seconds": 10.584,
+      "bytes": 63504
+    },
+    {
+      "id": "tactic-001h8-intro",
+      "text": "对手刚走 Be2。找出兼顾几处要点的守子。让它离开岗位之后，再兑现原先被防住的威胁。",
+      "file": "tactic-001h8-intro-2c136dd97b.mp3",
+      "seconds": 9.072,
+      "bytes": 54432
+    },
+    {
+      "id": "tactic-001h8-first",
+      "text": "后从 h4 吃去兵，落在 h7。后（h7）正在将军，守方有 2 种合法应将。",
+      "file": "tactic-001h8-first-b9fefeb6a4.mp3",
+      "seconds": 7.776,
+      "bytes": 46656
+    },
+    {
+      "id": "tactic-004op-intro",
+      "text": "对手刚走 Qf1。找出兼顾几处要点的守子。让它离开岗位之后，再兑现原先被防住的威胁。",
+      "file": "tactic-004op-intro-68257fe70f.mp3",
+      "seconds": 9.168,
+      "bytes": 55008
+    },
+    {
+      "id": "tactic-004op-first",
+      "text": "车从 d8 调到 d1。新进入攻击范围的有后（f1）、象（b1）。",
+      "file": "tactic-004op-first-a3b13ad29d.mp3",
+      "seconds": 6.216,
+      "bytes": 37296
+    },
+    {
+      "id": "tactic-0068b-intro",
+      "text": "对手刚走 Nd7。找出兼顾几处要点的守子。让它离开岗位之后，再兑现原先被防住的威胁。",
+      "file": "tactic-0068b-intro-cd02b1e665.mp3",
+      "seconds": 9.144,
+      "bytes": 54864
+    },
+    {
+      "id": "tactic-0068b-first",
+      "text": "车从 d2 吃去马，落在 d7。新进入攻击范围的有象（e7）。",
+      "file": "tactic-0068b-first-8f34c4206f.mp3",
+      "seconds": 5.928,
+      "bytes": 35568
+    },
+    {
+      "id": "tactic-006e1-intro",
+      "text": "对手刚走 Kxe1。找出兼顾几处要点的守子。让它离开岗位之后，再兑现原先被防住的威胁。",
+      "file": "tactic-006e1-intro-f23d11bdc0.mp3",
+      "seconds": 9.216,
+      "bytes": 55296
+    },
+    {
+      "id": "tactic-006e1-first",
+      "text": "车从 f8 调到 e8。车（e8）正在将军，守方有 6 种合法应将。",
+      "file": "tactic-006e1-first-4c4d9b7e69.mp3",
+      "seconds": 6.528,
+      "bytes": 39168
+    },
+    {
+      "id": "tactic-00dcc-intro",
+      "text": "对手刚走 h6。找出兼顾几处要点的守子。让它离开岗位之后，再兑现原先被防住的威胁。",
+      "file": "tactic-00dcc-intro-8eae2be5da.mp3",
+      "seconds": 8.688,
+      "bytes": 52128
+    },
+    {
+      "id": "tactic-00dcc-first",
+      "text": "马从 c5 调到 e6。马（e6）正在将军，守方有 3 种合法应将。",
+      "file": "tactic-00dcc-first-0c74c4341e.mp3",
+      "seconds": 6.384,
+      "bytes": 38304
+    },
+    {
+      "id": "tactic-00a8h-intro",
+      "text": "对手刚走 Be5。先认出己方需要腾空的格、横线或斜线，再算对手能不能插入先手。",
+      "file": "tactic-00a8h-intro-c0b680c5bb.mp3",
+      "seconds": 8.688,
+      "bytes": 52128
+    },
+    {
+      "id": "tactic-00a8h-first",
+      "text": "车从 d1 调到 d8。车（d8）正在将军，守方有 2 种合法应将。",
+      "file": "tactic-00a8h-first-005dd80056.mp3",
+      "seconds": 6.456,
+      "bytes": 38736
+    },
+    {
+      "id": "tactic-00ar2-intro",
+      "text": "对手刚走 Ncd5。先认出己方需要腾空的格、横线或斜线，再算对手能不能插入先手。",
+      "file": "tactic-00ar2-intro-ca6dbdc908.mp3",
+      "seconds": 8.808,
+      "bytes": 52848
+    },
+    {
+      "id": "tactic-00ar2-first",
+      "text": "象从 g5 吃去象，落在 f4。新进入攻击范围的有马（e3）。",
+      "file": "tactic-00ar2-first-8d083ee9c5.mp3",
+      "seconds": 6.144,
+      "bytes": 36864
+    },
+    {
+      "id": "tactic-00huv-intro",
+      "text": "对手刚走 Qf8。先认出己方需要腾空的格、横线或斜线，再算对手能不能插入先手。",
+      "file": "tactic-00huv-intro-a1cadbf9c3.mp3",
+      "seconds": 8.688,
+      "bytes": 52128
+    },
+    {
+      "id": "tactic-00huv-first",
+      "text": "车从 h4 吃去兵，落在 h6。车（h6）正在将军，守方有 2 种合法应将。",
+      "file": "tactic-00huv-first-d6001111a0.mp3",
+      "seconds": 7.8,
+      "bytes": 46800
+    },
+    {
+      "id": "tactic-00uyq-intro",
+      "text": "对手刚走 Qxc7。先认出己方需要腾空的格、横线或斜线，再算对手能不能插入先手。",
+      "file": "tactic-00uyq-intro-af1948b872.mp3",
+      "seconds": 8.856,
+      "bytes": 53136
+    },
+    {
+      "id": "tactic-00uyq-first",
+      "text": "车从 f4 吃去车，落在 f3。从新格支援正在受攻的兵（f7）。",
+      "file": "tactic-00uyq-first-70c3fab1f8.mp3",
+      "seconds": 6.696,
+      "bytes": 40176
+    },
+    {
+      "id": "tactic-00ldc-intro",
+      "text": "对手刚走 Rd2。先认出己方需要腾空的格、横线或斜线，再算对手能不能插入先手。",
+      "file": "tactic-00ldc-intro-dd35fd82ad.mp3",
+      "seconds": 8.64,
+      "bytes": 51840
+    },
+    {
+      "id": "tactic-00ldc-first",
+      "text": "车从 f6 吃去兵，落在 g6。车（g6）正在将军，守方有 3 种合法应将。",
+      "file": "tactic-00ldc-first-944f4fc80e.mp3",
+      "seconds": 7.536,
+      "bytes": 45216
+    },
+    {
+      "id": "tactic-00761-intro",
+      "text": "对手刚走 fxg6。诱使或迫使守子落到特定格，再检查后续将军、双攻或串击。",
+      "file": "tactic-00761-intro-7bd24b94e1.mp3",
+      "seconds": 8.832,
+      "bytes": 52992
+    },
+    {
+      "id": "tactic-00761-first",
+      "text": "车从 h7 吃去象，落在 g7。车（g7）正在将军，守方有 3 种合法应将。新进入攻击范围的有象（b7）。",
+      "file": "tactic-00761-first-44afbd6787.mp3",
+      "seconds": 10.56,
+      "bytes": 63360
+    },
+    {
+      "id": "tactic-00puc-intro",
+      "text": "对手刚走 Rad1。诱使或迫使守子落到特定格，再检查后续将军、双攻或串击。",
+      "file": "tactic-00puc-intro-b1c227ebad.mp3",
+      "seconds": 8.496,
+      "bytes": 50976
+    },
+    {
+      "id": "tactic-00puc-first",
+      "text": "车从 d8 吃去象，落在 d6。新进入攻击范围的有车（d1）。",
+      "file": "tactic-00puc-first-5813a13183.mp3",
+      "seconds": 6.048,
+      "bytes": 36288
+    },
+    {
+      "id": "tactic-0128o-intro",
+      "text": "对手刚走 Bxg2。诱使或迫使守子落到特定格，再检查后续将军、双攻或串击。",
+      "file": "tactic-0128o-intro-4d76cfb52e.mp3",
+      "seconds": 8.568,
+      "bytes": 51408
+    },
+    {
+      "id": "tactic-0128o-first",
+      "text": "车从 d1 吃去兵，落在 d7。新进入攻击范围的有后（b7）。",
+      "file": "tactic-0128o-first-6b8f307168.mp3",
+      "seconds": 6.096,
+      "bytes": 36576
+    },
+    {
+      "id": "tactic-016vg-intro",
+      "text": "对手刚走 fxe5。诱使或迫使守子落到特定格，再检查后续将军、双攻或串击。",
+      "file": "tactic-016vg-intro-67ad4329df.mp3",
+      "seconds": 8.856,
+      "bytes": 53136
+    },
+    {
+      "id": "tactic-016vg-first",
+      "text": "车从 e6 吃去兵，落在 e5。新进入攻击范围的有后（e2）。",
+      "file": "tactic-016vg-first-74422d4538.mp3",
+      "seconds": 5.928,
+      "bytes": 35568
+    },
+    {
+      "id": "tactic-018em-intro",
+      "text": "对手刚走 Be7。诱使或迫使守子落到特定格，再检查后续将军、双攻或串击。",
+      "file": "tactic-018em-intro-40110c4cd8.mp3",
+      "seconds": 8.376,
+      "bytes": 50256
+    },
+    {
+      "id": "tactic-018em-first",
+      "text": "后从 e2 吃去象，落在 e7。后（e7）正在将军，守方有 1 种合法应将。新进入攻击范围的有象（d7）。",
+      "file": "tactic-018em-first-6b7aadab12.mp3",
+      "seconds": 9.984,
+      "bytes": 59904
+    },
+    {
+      "id": "tactic-002lf-intro",
+      "text": "对手刚走 Qxg4。在守方两子之间插入一子，观察哪条保护线被切断以及谁能吃回。",
+      "file": "tactic-002lf-intro-3dee2dc824.mp3",
+      "seconds": 8.472,
+      "bytes": 50832
+    },
+    {
+      "id": "tactic-002lf-first",
+      "text": "后从 e3 调到 e5。后（e5）正在将军，守方有 5 种合法应将。新进入攻击范围的有车（h2）。",
+      "file": "tactic-002lf-first-7a880fb141.mp3",
+      "seconds": 9.264,
+      "bytes": 55584
+    },
+    {
+      "id": "tactic-00yuf-intro",
+      "text": "对手刚走 Be2。在守方两子之间插入一子，观察哪条保护线被切断以及谁能吃回。",
+      "file": "tactic-00yuf-intro-5b567c1b0f.mp3",
+      "seconds": 8.232,
+      "bytes": 49392
+    },
+    {
+      "id": "tactic-00yuf-first",
+      "text": "象从 f5 调到 c2。新进入攻击范围的有马（a4）、后（d1）。",
+      "file": "tactic-00yuf-first-25bff140e9.mp3",
+      "seconds": 6.384,
+      "bytes": 38304
+    },
+    {
+      "id": "tactic-01a5w-intro",
+      "text": "对手刚走 Re2。在守方两子之间插入一子，观察哪条保护线被切断以及谁能吃回。",
+      "file": "tactic-01a5w-intro-77fd05eb85.mp3",
+      "seconds": 8.232,
+      "bytes": 49392
+    },
+    {
+      "id": "tactic-01a5w-first",
+      "text": "车从 g3 吃去兵，落在 g6。车（g6）正在将军，守方有 6 种合法应将。新进入攻击范围的有后（h6）。",
+      "file": "tactic-01a5w-first-aa8cd0d4cc.mp3",
+      "seconds": 10.392,
+      "bytes": 62352
+    },
+    {
+      "id": "tactic-01am3-intro",
+      "text": "对手刚走 axb6。在守方两子之间插入一子，观察哪条保护线被切断以及谁能吃回。",
+      "file": "tactic-01am3-intro-7712a37773.mp3",
+      "seconds": 8.592,
+      "bytes": 51552
+    },
+    {
+      "id": "tactic-01am3-first",
+      "text": "车从 d2 吃去兵，落在 f2。车（f2）正在将军，守方有 2 种合法应将。新进入攻击范围的有后（f3）。",
+      "file": "tactic-01am3-first-ba0a277093.mp3",
+      "seconds": 10.296,
+      "bytes": 61776
+    },
+    {
+      "id": "tactic-029m7-intro",
+      "text": "对手刚走 Rd1。在守方两子之间插入一子，观察哪条保护线被切断以及谁能吃回。",
+      "file": "tactic-029m7-intro-fc0435d332.mp3",
+      "seconds": 8.256,
+      "bytes": 49536
+    },
+    {
+      "id": "tactic-029m7-first",
+      "text": "后从 f2 吃去兵，落在 a7。后（a7）正在将军，守方有 1 种合法应将。",
+      "file": "tactic-029m7-first-f470afbc5d.mp3",
+      "seconds": 7.344,
+      "bytes": 44064
+    },
+    {
+      "id": "tactic-00dii-intro",
+      "text": "对手刚走 Qxd5。在看似必然的回吃前，搜一次更强的将军、威胁或抢先手的吃子。",
+      "file": "tactic-00dii-intro-4c1fad72fc.mp3",
+      "seconds": 8.472,
+      "bytes": 50832
+    },
+    {
+      "id": "tactic-00dii-first",
+      "text": "车从 e1 调到 e8。车（e8）正在将军，守方有 3 种合法应将。新进入攻击范围的有车（d8）。",
+      "file": "tactic-00dii-first-2e2f848e3d.mp3",
+      "seconds": 9.24,
+      "bytes": 55440
+    },
+    {
+      "id": "tactic-00pgk-intro",
+      "text": "对手刚走 Bxf5。在看似必然的回吃前，搜一次更强的将军、威胁或抢先手的吃子。",
+      "file": "tactic-00pgk-intro-69c46265ba.mp3",
+      "seconds": 8.592,
+      "bytes": 51552
+    },
+    {
+      "id": "tactic-00pgk-first",
+      "text": "后从 d8 调到 d4。后（d4）正在将军，守方有 2 种合法应将。新进入攻击范围的有马（c3）。",
+      "file": "tactic-00pgk-first-e36c3df045.mp3",
+      "seconds": 9.288,
+      "bytes": 55728
+    },
+    {
+      "id": "tactic-00eae-intro",
+      "text": "对手刚走 Bxg5。在看似必然的回吃前，搜一次更强的将军、威胁或抢先手的吃子。",
+      "file": "tactic-00eae-intro-202ec1545d.mp3",
+      "seconds": 8.496,
+      "bytes": 50976
+    },
+    {
+      "id": "tactic-00eae-first",
+      "text": "后从 e3 吃去兵，落在 e6。后（e6）正在将军，守方有 2 种合法应将。新进入攻击范围的有车（c8）、马（c6）。",
+      "file": "tactic-00eae-first-b76887b6c3.mp3",
+      "seconds": 10.92,
+      "bytes": 65520
+    },
+    {
+      "id": "tactic-00qik-intro",
+      "text": "对手刚走 Bxa8。在看似必然的回吃前，搜一次更强的将军、威胁或抢先手的吃子。",
+      "file": "tactic-00qik-intro-80630700a7.mp3",
+      "seconds": 8.472,
+      "bytes": 50832
+    },
+    {
+      "id": "tactic-00qik-first",
+      "text": "后从 b6 吃去车，落在 e3。后（e3）正在将军，守方有 3 种合法应将。新进入攻击范围的有马（d2）。",
+      "file": "tactic-00qik-first-a61536d272.mp3",
+      "seconds": 10.032,
+      "bytes": 60192
+    },
+    {
+      "id": "tactic-01aoh-first",
+      "text": "象从 d3 吃去兵，落在 h7。象（h7）正在将军，守方有 2 种合法应将。",
+      "file": "tactic-01aoh-first-83ca7fe72c.mp3",
+      "seconds": 7.728,
+      "bytes": 46368
+    },
+    {
+      "id": "tactic-01tr9-intro",
+      "text": "对手刚走 Rxe3。分别标出防守子与受保护的目标。先消除防守，再复核回吃次序。",
+      "file": "tactic-01tr9-intro-2b3720dba9.mp3",
+      "seconds": 8.88,
+      "bytes": 53280
+    },
+    {
+      "id": "tactic-01tr9-first",
+      "text": "马从 e4 吃去象，落在 g5。从新格支援正在受攻的兵（h3）。",
+      "file": "tactic-01tr9-first-8d3d8dc440.mp3",
+      "seconds": 6.504,
+      "bytes": 39024
+    },
+    {
+      "id": "tactic-01xk2-intro",
+      "text": "对手刚走 Kh2。分别标出防守子与受保护的目标。先消除防守，再复核回吃次序。",
+      "file": "tactic-01xk2-intro-959906dd5b.mp3",
+      "seconds": 8.808,
+      "bytes": 52848
+    },
+    {
+      "id": "tactic-01xk2-first",
+      "text": "马从 f4 吃去象，落在 e2。新进入攻击范围的有马（g3）、象（c1）。",
+      "file": "tactic-01xk2-first-e99b8227f5.mp3",
+      "seconds": 7.08,
+      "bytes": 42480
+    },
+    {
+      "id": "tactic-01j9y-intro",
+      "text": "对手刚走 Nc5。分别标出防守子与受保护的目标。先消除防守，再复核回吃次序。",
+      "file": "tactic-01j9y-intro-dbd29ad14c.mp3",
+      "seconds": 8.784,
+      "bytes": 52704
+    },
+    {
+      "id": "tactic-01j9y-first",
+      "text": "马从 f5 吃去象，落在 e7。马（e7）正在将军，守方有 4 种合法应将。",
+      "file": "tactic-01j9y-first-1d75e3b052.mp3",
+      "seconds": 7.392,
+      "bytes": 44352
+    },
+    {
+      "id": "tactic-01o3h-intro",
+      "text": "对手刚走 c5。分别标出防守子与受保护的目标。先消除防守，再复核回吃次序。",
+      "file": "tactic-01o3h-intro-317b3241ee.mp3",
+      "seconds": 8.232,
+      "bytes": 49392
+    },
+    {
+      "id": "tactic-01o3h-first",
+      "text": "车从 a8 吃去象，落在 a7。新进入攻击范围的有车（b7）。",
+      "file": "tactic-01o3h-first-86f8c361b9.mp3",
+      "seconds": 6.192,
+      "bytes": 37152
+    },
+    {
+      "id": "tactic-02yvl-intro",
+      "text": "对手刚走 Qb8。分别标出防守子与受保护的目标。先消除防守，再复核回吃次序。",
+      "file": "tactic-02yvl-intro-f942a41bbb.mp3",
+      "seconds": 8.712,
+      "bytes": 52272
+    },
+    {
+      "id": "tactic-02yvl-first",
+      "text": "车从 b1 吃去车，落在 b6。新进入攻击范围的有后（b8）。",
+      "file": "tactic-02yvl-first-6e587c8cb1.mp3",
+      "seconds": 6.072,
+      "bytes": 36432
+    },
+    {
+      "id": "tactic-009fp-intro",
+      "text": "对手刚走 e5。列出受困棋子的安全退格，再找能同时封路或带先手驱赶的着法。",
+      "file": "tactic-009fp-intro-56ecdbcae8.mp3",
+      "seconds": 7.752,
+      "bytes": 46512
+    },
+    {
+      "id": "tactic-009fp-first",
+      "text": "象从 c1 调到 g5。新进入攻击范围的有后（f6）。",
+      "file": "tactic-009fp-first-5a849bc6f6.mp3",
+      "seconds": 5.424,
+      "bytes": 32544
+    },
+    {
+      "id": "tactic-00zwf-intro",
+      "text": "对手刚走 c3。列出受困棋子的安全退格，再找能同时封路或带先手驱赶的着法。",
+      "file": "tactic-00zwf-intro-a2aee6efa4.mp3",
+      "seconds": 7.8,
+      "bytes": 46800
+    },
+    {
+      "id": "tactic-00zwf-first",
+      "text": "象从 f8 调到 d6。新进入攻击范围的有后（c7）。",
+      "file": "tactic-00zwf-first-8d2a256d37.mp3",
+      "seconds": 5.496,
+      "bytes": 32976
+    },
+    {
+      "id": "tactic-01g5k-intro",
+      "text": "对手刚走 Ke5。列出受困棋子的安全退格，再找能同时封路或带先手驱赶的着法。",
+      "file": "tactic-01g5k-intro-5ddd186b62.mp3",
+      "seconds": 8.376,
+      "bytes": 50256
+    },
+    {
+      "id": "tactic-01g5k-first",
+      "text": "王从 c6 调到 b7。新进入攻击范围的有象（a7）。",
+      "file": "tactic-01g5k-first-2c61b52f87.mp3",
+      "seconds": 5.304,
+      "bytes": 31824
+    },
+    {
+      "id": "tactic-01hgh-intro",
+      "text": "对手刚走 a4。列出受困棋子的安全退格，再找能同时封路或带先手驱赶的着法。",
+      "file": "tactic-01hgh-intro-d903474dab.mp3",
+      "seconds": 7.824,
+      "bytes": 46944
+    },
+    {
+      "id": "tactic-01hgh-first",
+      "text": "象从 e6 调到 g4。新进入攻击范围的有后（h5）。",
+      "file": "tactic-01hgh-first-e1df0187c6.mp3",
+      "seconds": 5.4,
+      "bytes": 32400
+    },
+    {
+      "id": "tactic-01ctt-intro",
+      "text": "对手刚走 Ng6。列出受困棋子的安全退格，再找能同时封路或带先手驱赶的着法。",
+      "file": "tactic-01ctt-intro-2e986b19e0.mp3",
+      "seconds": 8.352,
+      "bytes": 50112
+    },
+    {
+      "id": "tactic-01ctt-first",
+      "text": "象从 f4 吃去象，落在 d6。象（d6）正在将军，守方有 7 种合法应将。",
+      "file": "tactic-01ctt-first-c0bb39de97.mp3",
+      "seconds": 7.512,
+      "bytes": 45072
+    },
+    {
+      "id": "tactic-002e5-intro",
+      "text": "对手刚走 Kg8。接受弃子和拒绝弃子时，防守方的节奏可能不同。沿实战题解核算后续补偿。",
+      "file": "tactic-002e5-intro-5452b92be5.mp3",
+      "seconds": 9.672,
+      "bytes": 58032
+    },
+    {
+      "id": "tactic-002e5-first",
+      "text": "后从 g4 调到 c4。后（c4）正在将军，守方有 3 种合法应将。",
+      "file": "tactic-002e5-first-7917348dde.mp3",
+      "seconds": 6.816,
+      "bytes": 40896
+    },
+    {
+      "id": "tactic-00fgc-intro",
+      "text": "对手刚走 Ka2。接受弃子和拒绝弃子时，防守方的节奏可能不同。沿实战题解核算后续补偿。",
+      "file": "tactic-00fgc-intro-b4612448c5.mp3",
+      "seconds": 9.648,
+      "bytes": 57888
+    },
+    {
+      "id": "tactic-00fgc-first",
+      "text": "车从 c4 吃去马，落在 c3。",
+      "file": "tactic-00fgc-first-a2199298d2.mp3",
+      "seconds": 3.288,
+      "bytes": 19728
+    },
+    {
+      "id": "tactic-00gvf-intro",
+      "text": "对手刚走 Bd7。接受弃子和拒绝弃子时，防守方的节奏可能不同。沿实战题解核算后续补偿。",
+      "file": "tactic-00gvf-intro-2726868232.mp3",
+      "seconds": 9.696,
+      "bytes": 58176
+    },
+    {
+      "id": "tactic-00gvf-first",
+      "text": "车从 h1 调到 h8。车（h8）正在将军，守方有 3 种合法应将。",
+      "file": "tactic-00gvf-first-c90ed81a5f.mp3",
+      "seconds": 6.912,
+      "bytes": 41472
+    },
+    {
+      "id": "tactic-00ikw-intro",
+      "text": "对手刚走 Qd2。接受弃子和拒绝弃子时，防守方的节奏可能不同。沿实战题解核算后续补偿。",
+      "file": "tactic-00ikw-intro-e19f463790.mp3",
+      "seconds": 9.672,
+      "bytes": 58032
+    },
+    {
+      "id": "tactic-00ikw-first",
+      "text": "车从 d8 吃去兵，落在 d7。新进入攻击范围的有后（d2）。",
+      "file": "tactic-00ikw-first-dfa7fd2b76.mp3",
+      "seconds": 6.024,
+      "bytes": 36144
+    },
+    {
+      "id": "tactic-00mwu-intro",
+      "text": "对手刚走 a6。接受弃子和拒绝弃子时，防守方的节奏可能不同。沿实战题解核算后续补偿。",
+      "file": "tactic-00mwu-intro-dde787f6b8.mp3",
+      "seconds": 9.144,
+      "bytes": 54864
+    },
+    {
+      "id": "tactic-00mwu-first",
+      "text": "车从 h8 吃去象，落在 f8。新进入攻击范围的有车（d8）。",
+      "file": "tactic-00mwu-first-008629dae8.mp3",
+      "seconds": 6.312,
+      "bytes": 37872
+    },
+    {
+      "id": "mate-01wqv-intro",
+      "text": "对手刚走 Rxf7。用长线子夺取底线，守王被己方子兵挡住前进格。",
+      "file": "mate-01wqv-intro-d9818a5389.mp3",
+      "seconds": 7.344,
+      "bytes": 44064
+    },
+    {
+      "id": "mate-01wqv-first",
+      "text": "车从 d1 调到 d8。车（d8）正在将军，守方有 1 种合法应将。",
+      "file": "mate-01wqv-first-6abfbfe7c1.mp3",
+      "seconds": 6.36,
+      "bytes": 38160
+    },
+    {
+      "id": "mate-01wqv-goal",
+      "text": "白方在 2 着内强制将死对手。",
+      "file": "mate-01wqv-goal-d9dff39c42.mp3",
+      "seconds": 3.12,
+      "bytes": 18720
+    },
+    {
+      "id": "mate-08sqc-intro",
+      "text": "对手刚走 e5。用长线子夺取底线，守王被己方子兵挡住前进格。",
+      "file": "mate-08sqc-intro-7d5218c4b0.mp3",
+      "seconds": 6.504,
+      "bytes": 39024
+    },
+    {
+      "id": "mate-08sqc-first",
+      "text": "后从 d3 调到 d1。后（d1）正在将军，守方有 1 种合法应将。",
+      "file": "mate-08sqc-first-79dace2dd4.mp3",
+      "seconds": 6.36,
+      "bytes": 38160
+    },
+    {
+      "id": "mate-08sqc-goal",
+      "text": "黑方在 2 着内强制将死对手。",
+      "file": "mate-08sqc-goal-0e130171b3.mp3",
+      "seconds": 3.096,
+      "bytes": 18576
+    },
+    {
+      "id": "mate-01xia-intro",
+      "text": "对手刚走 Rc2。用长线子夺取底线，守王被己方子兵挡住前进格。",
+      "file": "mate-01xia-intro-0cad378a7c.mp3",
+      "seconds": 7.08,
+      "bytes": 42480
+    },
+    {
+      "id": "mate-01xia-first",
+      "text": "后从 d5 调到 d8。后（d8）正在将军，守方有 2 种合法应将。新进入攻击范围的有车（c8）。",
+      "file": "mate-01xia-first-e41db9fb5d.mp3",
+      "seconds": 9.312,
+      "bytes": 55872
+    },
+    {
+      "id": "mate-01xia-goal",
+      "text": "白方在 3 着内强制将死对手。",
+      "file": "mate-01xia-goal-6911f8c60a.mp3",
+      "seconds": 3.096,
+      "bytes": 18576
+    },
+    {
+      "id": "mate-06tso-intro",
+      "text": "对手刚走 Kxh7。马辐射边线附近的逃格，重子沿边线将军。先找守方自堵的格。",
+      "file": "mate-06tso-intro-1cd4fb009f.mp3",
+      "seconds": 8.808,
+      "bytes": 52848
+    },
+    {
+      "id": "mate-06tso-first",
+      "text": "车从 a1 调到 h1。车（h1）正在将军，守方有 1 种合法应将。",
+      "file": "mate-06tso-first-17104f2a5a.mp3",
+      "seconds": 6.744,
+      "bytes": 40464
+    },
+    {
+      "id": "mate-02o2h-intro",
+      "text": "对手刚走 Qxb7。马辐射边线附近的逃格，重子沿边线将军。先找守方自堵的格。",
+      "file": "mate-02o2h-intro-100da70bea.mp3",
+      "seconds": 8.736,
+      "bytes": 52416
+    },
+    {
+      "id": "mate-02o2h-first",
+      "text": "车从 h4 吃去兵，落在 h2。车（h2）正在将军，守方有 1 种合法应将。",
+      "file": "mate-02o2h-first-e33e0b4847.mp3",
+      "seconds": 7.608,
+      "bytes": 45648
+    },
+    {
+      "id": "mate-04neh-intro",
+      "text": "对手刚走 f5。马辐射边线附近的逃格，重子沿边线将军。先找守方自堵的格。",
+      "file": "mate-04neh-intro-49f89eef07.mp3",
+      "seconds": 8.088,
+      "bytes": 48528
+    },
+    {
+      "id": "mate-04neh-first",
+      "text": "车从 h2 吃去兵，落在 h7。车（h7）正在将军，守方有 1 种合法应将。",
+      "file": "mate-04neh-first-4f749a0164.mp3",
+      "seconds": 7.68,
+      "bytes": 46080
+    },
+    {
+      "id": "mate-04qkq-intro",
+      "text": "对手刚走 bxc3。马在角区限制王并支援车，车近身将军。",
+      "file": "mate-04qkq-intro-bf44ec68a7.mp3",
+      "seconds": 6.72,
+      "bytes": 40320
+    },
+    {
+      "id": "mate-04qkq-first",
+      "text": "后从 e2 调到 h5。后（h5）正在将军，守方有 3 种合法应将。",
+      "file": "mate-04qkq-first-4741a460ed.mp3",
+      "seconds": 6.816,
+      "bytes": 40896
+    },
+    {
+      "id": "mate-06kvp-intro",
+      "text": "对手刚走 Kg1。马在角区限制王并支援车，车近身将军。",
+      "file": "mate-06kvp-intro-3dd88c4446.mp3",
+      "seconds": 6.264,
+      "bytes": 37584
+    },
+    {
+      "id": "mate-06kvp-first",
+      "text": "马从 e5 调到 f3。马（f3）正在将军，守方有 1 种合法应将。",
+      "file": "mate-06kvp-first-c9191e6939.mp3",
+      "seconds": 6.456,
+      "bytes": 38736
+    },
+    {
+      "id": "mate-0mkmh-intro",
+      "text": "对手刚走 Rxg8。马在角区限制王并支援车，车近身将军。",
+      "file": "mate-0mkmh-intro-8ac371c2ec.mp3",
+      "seconds": 6.456,
+      "bytes": 38736
+    },
+    {
+      "id": "mate-0mkmh-first",
+      "text": "后从 d3 吃去后，落在 h7。后（h7）正在将军，守方有 1 种合法应将。",
+      "file": "mate-0mkmh-first-7ae02177b2.mp3",
+      "seconds": 7.464,
+      "bytes": 44784
+    },
+    {
+      "id": "mate-0wouq-intro",
+      "text": "对手刚走 Nxf3。后先限制王的活动区，象从斜线完成将死。",
+      "file": "mate-0wouq-intro-6c4e783083.mp3",
+      "seconds": 6.672,
+      "bytes": 40032
+    },
+    {
+      "id": "mate-0wouq-first",
+      "text": "后从 b4 调到 d6。后（d6）正在将军，守方有 1 种合法应将。",
+      "file": "mate-0wouq-first-84508b27a3.mp3",
+      "seconds": 6.432,
+      "bytes": 38592
+    },
+    {
+      "id": "mate-00rwh-intro",
+      "text": "对手刚走 Nxa6。后先限制王的活动区，象从斜线完成将死。",
+      "file": "mate-00rwh-intro-cf71eefb2d.mp3",
+      "seconds": 6.624,
+      "bytes": 39744
+    },
+    {
+      "id": "mate-00rwh-first",
+      "text": "车从 a3 吃去兵，落在 g3。车（g3）正在将军，守方有 1 种合法应将。",
+      "file": "mate-00rwh-first-3510f689e4.mp3",
+      "seconds": 7.44,
+      "bytes": 44640
+    },
+    {
+      "id": "mate-0rsnc-intro",
+      "text": "对手刚走 Kxh7。后先限制王的活动区，象从斜线完成将死。",
+      "file": "mate-0rsnc-intro-c7bf99ae8b.mp3",
+      "seconds": 6.744,
+      "bytes": 40464
+    },
+    {
+      "id": "mate-0rsnc-first",
+      "text": "后从 g3 吃去兵，落在 g6。后（g6）正在将军，守方有 1 种合法应将。",
+      "file": "mate-0rsnc-first-32d6939cd4.mp3",
+      "seconds": 7.392,
+      "bytes": 44352
+    },
+    {
+      "id": "mate-0ah5m-intro",
+      "text": "对手刚走 Rxe3。双车分工，把守王局限在角部很小的一片区域。",
+      "file": "mate-0ah5m-intro-3024c1dcac.mp3",
+      "seconds": 6.816,
+      "bytes": 40896
+    },
+    {
+      "id": "mate-0ah5m-first",
+      "text": "车从 e1 调到 h1。车（h1）正在将军，守方有 1 种合法应将。",
+      "file": "mate-0ah5m-first-b72cd0079e.mp3",
+      "seconds": 6.672,
+      "bytes": 40032
+    },
+    {
+      "id": "mate-02mpu-intro",
+      "text": "对手刚走 Qxe4。双车分工，把守王局限在角部很小的一片区域。",
+      "file": "mate-02mpu-intro-db90953c53.mp3",
+      "seconds": 6.816,
+      "bytes": 40896
+    },
+    {
+      "id": "mate-02mpu-first",
+      "text": "后从 f6 调到 f2。后（f2）正在将军，守方有 1 种合法应将。新进入攻击范围的有车（e2）。",
+      "file": "mate-02mpu-first-f80adaf4a7.mp3",
+      "seconds": 9.528,
+      "bytes": 57168
+    },
+    {
+      "id": "mate-0kgdn-intro",
+      "text": "对手刚走 Rxe2。双车分工，把守王局限在角部很小的一片区域。",
+      "file": "mate-0kgdn-intro-5890d2c487.mp3",
+      "seconds": 6.816,
+      "bytes": 40896
+    },
+    {
+      "id": "mate-0kgdn-first",
+      "text": "后从 h5 吃去马，落在 h7。后（h7）正在将军，守方有 1 种合法应将。新进入攻击范围的有车（g8）。",
+      "file": "mate-0kgdn-first-1f2986a0dc.mp3",
+      "seconds": 10.464,
+      "bytes": 62784
+    },
+    {
+      "id": "mate-0yw37-intro",
+      "text": "对手刚走 Rxe1。双象沿交叉斜线协作，守方自己的棋子也占住了逃格。",
+      "file": "mate-0yw37-intro-a45c6aae8b.mp3",
+      "seconds": 7.512,
+      "bytes": 45072
+    },
+    {
+      "id": "mate-0yw37-first",
+      "text": "后从 c3 吃去兵，落在 c6。后（c6）正在将军，守方有 1 种合法应将。新进入攻击范围的有马（d7）、马（f6）。",
+      "file": "mate-0yw37-first-9b5edde4eb.mp3",
+      "seconds": 11.208,
+      "bytes": 67248
+    },
+    {
+      "id": "mate-05kk4-intro",
+      "text": "对手刚走 Nbd2。双象沿交叉斜线协作，守方自己的棋子也占住了逃格。",
+      "file": "mate-05kk4-intro-898446d3dd.mp3",
+      "seconds": 7.464,
+      "bytes": 44784
+    },
+    {
+      "id": "mate-05kk4-first",
+      "text": "后从 a5 吃去兵，落在 c3。后（c3）正在将军，守方有 2 种合法应将。新进入攻击范围的有象（e3）、象（b3）。",
+      "file": "mate-05kk4-first-525a1b0f48.mp3",
+      "seconds": 11.208,
+      "bytes": 67248
+    },
+    {
+      "id": "mate-2hga5-intro",
+      "text": "对手刚走 Nd7。双象沿交叉斜线协作，守方自己的棋子也占住了逃格。",
+      "file": "mate-2hga5-intro-3e5049fb58.mp3",
+      "seconds": 7.392,
+      "bytes": 44352
+    },
+    {
+      "id": "mate-2hga5-first",
+      "text": "车从 e3 吃去兵，落在 e6。车（e6）正在将军，守方有 2 种合法应将。",
+      "file": "mate-2hga5-first-061920bca4.mp3",
+      "seconds": 7.176,
+      "bytes": 43056
+    },
+    {
+      "id": "mate-00rqm-intro",
+      "text": "对手刚走 Bf5。重子先限制王的角区活动，马从不能直接被阻挡的方向将军。",
+      "file": "mate-00rqm-intro-dea74e58be.mp3",
+      "seconds": 7.728,
+      "bytes": 46368
+    },
+    {
+      "id": "mate-00rqm-first",
+      "text": "后从 g3 调到 g8。后（g8）正在将军，守方有 1 种合法应将。新进入攻击范围的有车（f8）、马（h7）。",
+      "file": "mate-00rqm-first-6d58388248.mp3",
+      "seconds": 10.512,
+      "bytes": 63072
+    },
+    {
+      "id": "mate-06yfn-intro",
+      "text": "对手刚走 bxc3。重子先限制王的角区活动，马从不能直接被阻挡的方向将军。",
+      "file": "mate-06yfn-intro-bc1bcb1526.mp3",
+      "seconds": 8.016,
+      "bytes": 48096
+    },
+    {
+      "id": "mate-06yfn-first",
+      "text": "后从 d4 调到 f2。后（f2）正在将军，守方有 1 种合法应将。新进入攻击范围的有象（f1）。",
+      "file": "mate-06yfn-first-13314c1922.mp3",
+      "seconds": 9.528,
+      "bytes": 57168
+    },
+    {
+      "id": "mate-03p5a-intro",
+      "text": "对手刚走 Kd8。重子先限制王的角区活动，马从不能直接被阻挡的方向将军。",
+      "file": "mate-03p5a-intro-13fcd4e7be.mp3",
+      "seconds": 7.536,
+      "bytes": 45216
+    },
+    {
+      "id": "mate-03p5a-first",
+      "text": "象从 b4 调到 a5。象（a5）正在将军，守方有 2 种合法应将。",
+      "file": "mate-03p5a-first-5ee386c9fa.mp3",
+      "seconds": 6.696,
+      "bytes": 40176
+    },
+    {
+      "id": "mate-02dgl-intro",
+      "text": "对手刚走 Qa5。两象各管一种颜色，结合守王周围的阻挡封死逃路。",
+      "file": "mate-02dgl-intro-f3d10a2a21.mp3",
+      "seconds": 7.128,
+      "bytes": 42768
+    },
+    {
+      "id": "mate-02dgl-first",
+      "text": "后从 h6 吃去车，落在 f8。后（f8）正在将军，守方有 1 种合法应将。新进入攻击范围的有象（c8）。",
+      "file": "mate-02dgl-first-aac24f067a.mp3",
+      "seconds": 10.416,
+      "bytes": 62496
+    },
+    {
+      "id": "mate-0efoe-intro",
+      "text": "对手刚走 Nxe8。两象各管一种颜色，结合守王周围的阻挡封死逃路。",
+      "file": "mate-0efoe-intro-09b3cb50d8.mp3",
+      "seconds": 7.248,
+      "bytes": 43488
+    },
+    {
+      "id": "mate-0efoe-first",
+      "text": "兵从 d5 吃去兵，落在 c4。象（b7）正在将军，守方有 1 种合法应将。新进入攻击范围的有象（b3）。",
+      "file": "mate-0efoe-first-1549b4051a.mp3",
+      "seconds": 10.176,
+      "bytes": 61056
+    },
+    {
+      "id": "mate-0rkif-intro",
+      "text": "对手刚走 h6。两象各管一种颜色，结合守王周围的阻挡封死逃路。",
+      "file": "mate-0rkif-intro-789069a84e.mp3",
+      "seconds": 6.72,
+      "bytes": 40320
+    },
+    {
+      "id": "mate-0rkif-first",
+      "text": "后从 b3 吃去兵，落在 e6。后（e6）正在将军，守方有 2 种合法应将。新进入攻击范围的有马（d7）。",
+      "file": "mate-0rkif-first-1addbabd7b.mp3",
+      "seconds": 9.96,
+      "bytes": 59760
+    },
+    {
+      "id": "mate-01qgq-intro",
+      "text": "对手刚走 c5。后贴近守王将军，守方自己的两枚子堵住原本可以逃出的格。",
+      "file": "mate-01qgq-intro-4b5e9ff057.mp3",
+      "seconds": 7.248,
+      "bytes": 43488
+    },
+    {
+      "id": "mate-01qgq-first",
+      "text": "后从 g7 调到 f8。后（f8）正在将军，守方有 2 种合法应将。",
+      "file": "mate-01qgq-first-09f3fb888c.mp3",
+      "seconds": 6.696,
+      "bytes": 40176
+    },
+    {
+      "id": "mate-0mey0-intro",
+      "text": "对手刚走 Qxg8。后贴近守王将军，守方自己的两枚子堵住原本可以逃出的格。",
+      "file": "mate-0mey0-intro-01f7b91503.mp3",
+      "seconds": 7.92,
+      "bytes": 47520
+    },
+    {
+      "id": "mate-0mey0-first",
+      "text": "后从 h6 吃去兵，落在 h4。后（h4）正在将军，守方有 1 种合法应将。新进入攻击范围的有车（f2）。",
+      "file": "mate-0mey0-first-6da4dd2052.mp3",
+      "seconds": 10.512,
+      "bytes": 63072
+    },
+    {
+      "id": "mate-0lpri-intro",
+      "text": "对手刚走 Rxf7。后贴近守王将军，守方自己的两枚子堵住原本可以逃出的格。",
+      "file": "mate-0lpri-intro-21202ca4a7.mp3",
+      "seconds": 8.016,
+      "bytes": 48096
+    },
+    {
+      "id": "mate-0lpri-first",
+      "text": "后从 g4 吃去兵，落在 g6。后（g6）正在将军，守方有 2 种合法应将。新进入攻击范围的有车（f7）、象（b6）。",
+      "file": "mate-0lpri-first-78e25e3274.mp3",
+      "seconds": 11.472,
+      "bytes": 68832
+    },
+    {
+      "id": "mate-06pgy-intro",
+      "text": "对手刚走 Ng4。先找守王两侧被占住的格，再选择可以沿空线给将的一子。",
+      "file": "mate-06pgy-intro-0b1d3bf67e.mp3",
+      "seconds": 7.56,
+      "bytes": 45360
+    },
+    {
+      "id": "mate-06pgy-first",
+      "text": "车从 h3 调到 h8。车（h8）正在将军，守方有 1 种合法应将。",
+      "file": "mate-06pgy-first-5f0af234f4.mp3",
+      "seconds": 6.888,
+      "bytes": 41328
+    },
+    {
+      "id": "mate-02yzg-intro",
+      "text": "对手刚走 Be7。先找守王两侧被占住的格，再选择可以沿空线给将的一子。",
+      "file": "mate-02yzg-intro-9b42fea07d.mp3",
+      "seconds": 7.512,
+      "bytes": 45072
+    },
+    {
+      "id": "mate-02yzg-first",
+      "text": "后从 e8 调到 d7。后（d7）正在将军，守方有 1 种合法应将。",
+      "file": "mate-02yzg-first-1186f298c4.mp3",
+      "seconds": 6.36,
+      "bytes": 38160
+    },
+    {
+      "id": "mate-02dim-intro",
+      "text": "对手刚走 Rb8。先找守王两侧被占住的格，再选择可以沿空线给将的一子。",
+      "file": "mate-02dim-intro-387400b076.mp3",
+      "seconds": 7.536,
+      "bytes": 45216
+    },
+    {
+      "id": "mate-02dim-first",
+      "text": "后从 h8 调到 g7。后（g7）正在将军，守方有 1 种合法应将。",
+      "file": "mate-02dim-first-a7525123a3.mp3",
+      "seconds": 6.816,
+      "bytes": 40896
+    },
+    {
+      "id": "mate-023e4-intro",
+      "text": "对手刚走 Kd6。车、马、兵形成钩形控制网；守方的兵也可能成为王的障碍。",
+      "file": "mate-023e4-intro-6ad6d0ad3b.mp3",
+      "seconds": 7.92,
+      "bytes": 47520
+    },
+    {
+      "id": "mate-023e4-first",
+      "text": "马从 h8 调到 f7。马（f7）正在将军，守方有 1 种合法应将。",
+      "file": "mate-023e4-first-f176a3f3d8.mp3",
+      "seconds": 6.768,
+      "bytes": 40608
+    },
+    {
+      "id": "mate-0lznx-intro",
+      "text": "对手刚走 f3。车、马、兵形成钩形控制网；守方的兵也可能成为王的障碍。",
+      "file": "mate-0lznx-intro-927be7bc42.mp3",
+      "seconds": 7.392,
+      "bytes": 44352
+    },
+    {
+      "id": "mate-0lznx-first",
+      "text": "马从 e4 调到 c3。马（c3）正在将军，守方有 1 种合法应将。",
+      "file": "mate-0lznx-first-3b102ff638.mp3",
+      "seconds": 6.48,
+      "bytes": 38880
+    },
+    {
+      "id": "mate-02uju-intro",
+      "text": "对手刚走 Raxc3。车、马、兵形成钩形控制网；守方的兵也可能成为王的障碍。",
+      "file": "mate-02uju-intro-85116d9198.mp3",
+      "seconds": 8.256,
+      "bytes": 49536
+    },
+    {
+      "id": "mate-02uju-first",
+      "text": "车从 h3 调到 h7。车（h7）正在将军，守方有 1 种合法应将。",
+      "file": "mate-02uju-first-714cf509d0.mp3",
+      "seconds": 6.984,
+      "bytes": 41904
+    },
+    {
+      "id": "mate-06dt8-intro",
+      "text": "对手刚走 Kf6。车贴住守王，后保护车并封线，使王无法从狭小方框中逃出。",
+      "file": "mate-06dt8-intro-75ea2f7df2.mp3",
+      "seconds": 8.064,
+      "bytes": 48384
+    },
+    {
+      "id": "mate-06dt8-first",
+      "text": "车从 f3 吃去兵，落在 f5。车（f5）正在将军，守方有 1 种合法应将。",
+      "file": "mate-06dt8-first-1fb5d5c0a1.mp3",
+      "seconds": 7.584,
+      "bytes": 45504
+    },
+    {
+      "id": "mate-0ys1z-intro",
+      "text": "对手刚走 Kd2。车贴住守王，后保护车并封线，使王无法从狭小方框中逃出。",
+      "file": "mate-0ys1z-intro-5f6bebe822.mp3",
+      "seconds": 7.968,
+      "bytes": 47808
+    },
+    {
+      "id": "mate-0ys1z-first",
+      "text": "后从 f6 调到 c3。后（c3）正在将军，守方有 1 种合法应将。新进入攻击范围的有象（c5）、象（b3）。",
+      "file": "mate-0ys1z-first-9360473d46.mp3",
+      "seconds": 10.584,
+      "bytes": 63504
+    },
+    {
+      "id": "mate-01dhl-intro",
+      "text": "对手刚走 Rxb2。车贴住守王，后保护车并封线，使王无法从狭小方框中逃出。",
+      "file": "mate-01dhl-intro-7a69beb13e.mp3",
+      "seconds": 8.136,
+      "bytes": 48816
+    },
+    {
+      "id": "mate-01dhl-first",
+      "text": "车从 e6 调到 e8。车（e8）正在将军，守方有 2 种合法应将。新进入攻击范围的有车（b8）。",
+      "file": "mate-01dhl-first-00682255f0.mp3",
+      "seconds": 9.192,
+      "bytes": 55152
+    },
+    {
+      "id": "mate-01emd-intro",
+      "text": "对手刚走 Nbd7。象先封住逃出的斜线，车从直线将死。",
+      "file": "mate-01emd-intro-ddd6177560.mp3",
+      "seconds": 6.384,
+      "bytes": 38304
+    },
+    {
+      "id": "mate-01emd-first",
+      "text": "后从 h4 吃去兵，落在 h7。后（h7）正在将军，守方有 1 种合法应将。",
+      "file": "mate-01emd-first-fdebaa8a95.mp3",
+      "seconds": 7.704,
+      "bytes": 46224
+    },
+    {
+      "id": "mate-00zqz-intro",
+      "text": "对手刚走 Rxe1。象先封住逃出的斜线，车从直线将死。",
+      "file": "mate-00zqz-intro-59285fb9ab.mp3",
+      "seconds": 6.384,
+      "bytes": 38304
+    },
+    {
+      "id": "mate-00zqz-first",
+      "text": "象从 g4 调到 h3。象（h3）正在将军，守方有 1 种合法应将。",
+      "file": "mate-00zqz-first-6b0f60f866.mp3",
+      "seconds": 6.912,
+      "bytes": 41472
+    },
+    {
+      "id": "mate-01h56-intro",
+      "text": "对手刚走 Kh8。象先封住逃出的斜线，车从直线将死。",
+      "file": "mate-01h56-intro-c9b51f58e7.mp3",
+      "seconds": 6.336,
+      "bytes": 38016
+    },
+    {
+      "id": "mate-01h56-first",
+      "text": "车从 h1 吃去兵，落在 h7。车（h7）正在将军，守方有 1 种合法应将。",
+      "file": "mate-01h56-first-eb22f658ec.mp3",
+      "seconds": 7.752,
+      "bytes": 46512
+    },
+    {
+      "id": "mate-0cfpo-intro",
+      "text": "对手刚走 Bxc6。车控制逃线，象在斜线上送上最后一将。",
+      "file": "mate-0cfpo-intro-b785b567bf.mp3",
+      "seconds": 6.48,
+      "bytes": 38880
+    },
+    {
+      "id": "mate-0cfpo-first",
+      "text": "马从 b5 调到 c7。马（c7）正在将军，守方有 1 种合法应将。新进入攻击范围的有车（a8）。",
+      "file": "mate-0cfpo-first-a57b26e12e.mp3",
+      "seconds": 9.288,
+      "bytes": 55728
+    },
+    {
+      "id": "mate-00vdx-intro",
+      "text": "对手刚走 Bxh8。车控制逃线，象在斜线上送上最后一将。",
+      "file": "mate-00vdx-intro-aa62507cc1.mp3",
+      "seconds": 6.576,
+      "bytes": 39456
+    },
+    {
+      "id": "mate-00vdx-first",
+      "text": "车从 g8 吃去兵，落在 g2。车（g2）正在将军，守方有 1 种合法应将。",
+      "file": "mate-00vdx-first-6ff29a0dfa.mp3",
+      "seconds": 7.296,
+      "bytes": 43776
+    },
+    {
+      "id": "mate-0mzdu-intro",
+      "text": "对手刚走 Kh8。车控制逃线，象在斜线上送上最后一将。",
+      "file": "mate-0mzdu-intro-0c6d115675.mp3",
+      "seconds": 6.408,
+      "bytes": 38448
+    },
+    {
+      "id": "mate-0mzdu-first",
+      "text": "后从 g4 吃去象，落在 g7。后（g7）正在将军，守方有 1 种合法应将。新进入攻击范围的有车（f8）。",
+      "file": "mate-0mzdu-first-ffae0f4060.mp3",
+      "seconds": 10.392,
+      "bytes": 62352
+    },
+    {
+      "id": "mate-01m0o-intro",
+      "text": "对手刚走 hxg2。车最后将军，象沿斜线保护这辆车。检查看似能吃车的王为什么不能吃。",
+      "file": "mate-01m0o-intro-880f64f682.mp3",
+      "seconds": 9.456,
+      "bytes": 56736
+    },
+    {
+      "id": "mate-01m0o-first",
+      "text": "车从 a1 吃去兵，落在 a6。车（a6）正在将军，守方有 1 种合法应将。",
+      "file": "mate-01m0o-first-0b1c80a4c7.mp3",
+      "seconds": 7.368,
+      "bytes": 44208
+    },
+    {
+      "id": "mate-000zo-intro",
+      "text": "对手刚走 exf6。车最后将军，象沿斜线保护这辆车。检查看似能吃车的王为什么不能吃。",
+      "file": "mate-000zo-intro-0a070e4db4.mp3",
+      "seconds": 9.528,
+      "bytes": 57168
+    },
+    {
+      "id": "mate-000zo-first",
+      "text": "车从 e8 调到 e1。车（e1）正在将军，守方有 1 种合法应将。",
+      "file": "mate-000zo-first-ed1cca8308.mp3",
+      "seconds": 6.336,
+      "bytes": 38016
+    },
+    {
+      "id": "mate-00noa-intro",
+      "text": "对手刚走 Ke3。车最后将军，象沿斜线保护这辆车。检查看似能吃车的王为什么不能吃。",
+      "file": "mate-00noa-intro-9f6bcdbb56.mp3",
+      "seconds": 9.048,
+      "bytes": 54288
+    },
+    {
+      "id": "mate-00noa-first",
+      "text": "车从 f1 调到 f3。车（f3）正在将军，守方有 1 种合法应将。",
+      "file": "mate-00noa-first-e0a8bb6990.mp3",
+      "seconds": 6.744,
+      "bytes": 40464
+    },
+    {
+      "id": "mate-01cab-intro",
+      "text": "对手刚走 Kxf4。把守王附近的阻挡和后的控制格连起来看，找出呈 V 形的封锁关系。",
+      "file": "mate-01cab-intro-4ce395d5b7.mp3",
+      "seconds": 8.376,
+      "bytes": 50256
+    },
+    {
+      "id": "mate-01cab-first",
+      "text": "后从 d7 调到 f5。后（f5）正在将军，守方有 1 种合法应将。新进入攻击范围的有象（c5）。",
+      "file": "mate-01cab-first-5df763cedb.mp3",
+      "seconds": 9.576,
+      "bytes": 57456
+    },
+    {
+      "id": "mate-0dd0a-intro",
+      "text": "对手刚走 Kxb3。把守王附近的阻挡和后的控制格连起来看，找出呈 V 形的封锁关系。",
+      "file": "mate-0dd0a-intro-54d086e84c.mp3",
+      "seconds": 8.328,
+      "bytes": 49968
+    },
+    {
+      "id": "mate-0dd0a-first",
+      "text": "车从 a4 调到 b4。车（b4）正在将军，守方有 2 种合法应将。",
+      "file": "mate-0dd0a-first-5f53fb8be3.mp3",
+      "seconds": 6.768,
+      "bytes": 40608
+    },
+    {
+      "id": "mate-0hjb8-intro",
+      "text": "对手刚走 Kxh5。把守王附近的阻挡和后的控制格连起来看，找出呈 V 形的封锁关系。",
+      "file": "mate-0hjb8-intro-155adcbd7c.mp3",
+      "seconds": 8.496,
+      "bytes": 50976
+    },
+    {
+      "id": "mate-0hjb8-first",
+      "text": "后从 g7 吃去兵，落在 h7。后（h7）正在将军，守方有 2 种合法应将。",
+      "file": "mate-0hjb8-first-a7987d10ac.mp3",
+      "seconds": 7.632,
+      "bytes": 45792
+    },
+    {
+      "id": "mate-0cmzp-intro",
+      "text": "对手刚走 Nxf6。后车分据一条线，以三角形关系限制近处的王。",
+      "file": "mate-0cmzp-intro-815748d3fa.mp3",
+      "seconds": 6.984,
+      "bytes": 41904
+    },
+    {
+      "id": "mate-0cmzp-first",
+      "text": "车从 h6 调到 h8。车（h8）正在将军，守方有 1 种合法应将。",
+      "file": "mate-0cmzp-first-c5a777af2a.mp3",
+      "seconds": 6.84,
+      "bytes": 41040
+    },
+    {
+      "id": "mate-0pjot-intro",
+      "text": "对手刚走 fxg3。后车分据一条线，以三角形关系限制近处的王。",
+      "file": "mate-0pjot-intro-cdc1454951.mp3",
+      "seconds": 7.2,
+      "bytes": 43200
+    },
+    {
+      "id": "mate-0pjot-first",
+      "text": "后从 c7 吃去兵，落在 g3。后（g3）正在将军，守方有 2 种合法应将。新进入攻击范围的有马（g5）。",
+      "file": "mate-0pjot-first-ff2bb27b5c.mp3",
+      "seconds": 10.344,
+      "bytes": 62064
+    },
+    {
+      "id": "mate-01yv3-intro",
+      "text": "对手刚走 Rxf2。后车分据一条线，以三角形关系限制近处的王。",
+      "file": "mate-01yv3-intro-afa8a2da57.mp3",
+      "seconds": 6.936,
+      "bytes": 41616
+    },
+    {
+      "id": "mate-01yv3-first",
+      "text": "后从 h6 吃去兵，落在 h7。后（h7）正在将军，守方有 1 种合法应将。",
+      "file": "mate-01yv3-first-546d510090.mp3",
+      "seconds": 7.656,
+      "bytes": 45936
+    },
+    {
+      "id": "mate-00yzf-intro",
+      "text": "对手刚走 g2。车贴近将军并有支援，马负责控制王的逃路。",
+      "file": "mate-00yzf-intro-8c0fd2b0f2.mp3",
+      "seconds": 5.856,
+      "bytes": 35136
+    },
+    {
+      "id": "mate-00yzf-first",
+      "text": "马从 d7 调到 f6。马（f6）正在将军，守方有 1 种合法应将。",
+      "file": "mate-00yzf-first-4d7f67e31f.mp3",
+      "seconds": 6.6,
+      "bytes": 39600
+    },
+    {
+      "id": "mate-06l4b-intro",
+      "text": "对手刚走 Kd3。车贴近将军并有支援，马负责控制王的逃路。",
+      "file": "mate-06l4b-intro-af525b37ab.mp3",
+      "seconds": 6.408,
+      "bytes": 38448
+    },
+    {
+      "id": "mate-06l4b-first",
+      "text": "马从 c6 调到 b4。马（b4）正在将军，守方有 1 种合法应将。",
+      "file": "mate-06l4b-first-372d7cb454.mp3",
+      "seconds": 6.48,
+      "bytes": 38880
+    },
+    {
+      "id": "mate-1lebf-intro",
+      "text": "对手刚走 Rxc6。车贴近将军并有支援，马负责控制王的逃路。",
+      "file": "mate-1lebf-intro-ce56f1c83a.mp3",
+      "seconds": 6.6,
+      "bytes": 39600
+    },
+    {
+      "id": "mate-1lebf-first",
+      "text": "车从 b5 调到 b8。车（b8）正在将军，守方有 2 种合法应将。新进入攻击范围的有车（h8）。",
+      "file": "mate-1lebf-first-1a0aff56e9.mp3",
+      "seconds": 9.504,
+      "bytes": 57024
+    },
+    {
+      "id": "mate-00per-intro",
+      "text": "对手刚走 Kh8。马直接将死，守王周围的己子封住所有退路。",
+      "file": "mate-00per-intro-ebf4a69f8e.mp3",
+      "seconds": 6.768,
+      "bytes": 40608
+    },
+    {
+      "id": "mate-00per-first",
+      "text": "后从 b3 调到 g8。后（g8）正在将军，守方有 1 种合法应将。新进入攻击范围的有车（f8）、象（g7）。",
+      "file": "mate-00per-first-fa0fb11175.mp3",
+      "seconds": 10.512,
+      "bytes": 63072
+    },
+    {
+      "id": "mate-00wpz-intro",
+      "text": "对手刚走 Nf3。马直接将死，守王周围的己子封住所有退路。",
+      "file": "mate-00wpz-intro-7f59074d37.mp3",
+      "seconds": 6.72,
+      "bytes": 40320
+    },
+    {
+      "id": "mate-00wpz-first",
+      "text": "后从 f2 调到 g1。后（g1）正在将军，守方有 2 种合法应将。",
+      "file": "mate-00wpz-first-83d3d5d221.mp3",
+      "seconds": 6.72,
+      "bytes": 40320
+    },
+    {
+      "id": "mate-01oma-intro",
+      "text": "对手刚走 dxe2。马直接将死，守王周围的己子封住所有退路。",
+      "file": "mate-01oma-intro-6a39c2c0cd.mp3",
+      "seconds": 7.008,
+      "bytes": 42048
+    },
+    {
+      "id": "mate-01oma-first",
+      "text": "车从 f1 吃去后，落在 f8。车（f8）正在将军，守方有 2 种合法应将。新进入攻击范围的有车（a8）。",
+      "file": "mate-01oma-first-78088f931b.mp3",
+      "seconds": 10.368,
+      "bytes": 62208
+    },
+    {
+      "id": "mate-01y67-intro",
+      "text": "对手刚走 b5。一车在临近线切断退路，另一车从平行线将死边王。",
+      "file": "mate-01y67-intro-bdb6e01e77.mp3",
+      "seconds": 6.816,
+      "bytes": 40896
+    },
+    {
+      "id": "mate-01y67-first",
+      "text": "后从 h5 吃去兵，落在 h6。后（h6）正在将军，守方有 1 种合法应将。新进入攻击范围的有象（f6）。",
+      "file": "mate-01y67-first-7921df63d1.mp3",
+      "seconds": 10.512,
+      "bytes": 63072
+    },
+    {
+      "id": "mate-01mor-intro",
+      "text": "对手刚走 Nc5。一车在临近线切断退路，另一车从平行线将死边王。",
+      "file": "mate-01mor-intro-13089be6a4.mp3",
+      "seconds": 7.392,
+      "bytes": 44352
+    },
+    {
+      "id": "mate-01mor-first",
+      "text": "车从 f4 调到 h4。车（h4）正在将军，守方有 1 种合法应将。",
+      "file": "mate-01mor-first-5a91473b5c.mp3",
+      "seconds": 6.888,
+      "bytes": 41328
+    },
+    {
+      "id": "mate-03dix-intro",
+      "text": "对手刚走 g5。一车在临近线切断退路，另一车从平行线将死边王。",
+      "file": "mate-03dix-intro-3e11f82994.mp3",
+      "seconds": 6.84,
+      "bytes": 41040
+    },
+    {
+      "id": "mate-03dix-first",
+      "text": "后从 e3 吃去兵，落在 g5。后（g5）正在将军，守方有 3 种合法应将。",
+      "file": "mate-03dix-first-6bd736985f.mp3",
+      "seconds": 7.416,
+      "bytes": 44496
+    },
+    {
+      "id": "ending-basic-mates-1-intro",
+      "text": "寻找给将且能封尽逃格的一着。后走到 b6 虽能锁王，却会立即逼和。",
+      "file": "ending-basic-mates-1-intro-1f85bfa703.mp3",
+      "seconds": 6.936,
+      "bytes": 41616
+    },
+    {
+      "id": "ending-basic-mates-1-first",
+      "text": "后（b7）落定后将死。守王在 a8。a7由后（b7）控制；b7由王（c6）控制；b8由后（b7）控制。",
+      "file": "ending-basic-mates-1-first-b52797ece0.mp3",
+      "seconds": 11.04,
+      "bytes": 66240
+    },
+    {
+      "id": "ending-basic-mates-1-goal",
+      "text": "选择一着保留理论胜势的应法。",
+      "file": "ending-basic-mates-1-goal-8ca4a9d8d7.mp3",
+      "seconds": 3.12,
+      "bytes": 18720
+    },
+    {
+      "id": "ending-basic-mates-2-intro",
+      "text": "白王控制 a7 与 b7，车可以沿第八横线完成最后的封锁。",
+      "file": "ending-basic-mates-2-intro-e7719b2f9e.mp3",
+      "seconds": 5.568,
+      "bytes": 33408
+    },
+    {
+      "id": "ending-basic-mates-2-first",
+      "text": "车（h8）落定后将死。守王在 a8。a7由王（b6）控制；b7由王（b6）控制；b8由车（h8）控制。",
+      "file": "ending-basic-mates-2-first-1337dbfd12.mp3",
+      "seconds": 11.04,
+      "bytes": 66240
+    },
+    {
+      "id": "ending-kp-1-intro",
+      "text": "白王已经进入第六横线。借助王对升变格邻格的控制，为兵开路。",
+      "file": "ending-kp-1-intro-9587c2f1ee.mp3",
+      "seconds": 6.168,
+      "bytes": 37008
+    },
+    {
+      "id": "ending-kp-1-first",
+      "text": "王从 e6 调到 d7。留意它在 e7 一带的控制。 表库判行棋后的对方例负。",
+      "file": "ending-kp-1-first-d1f02a9936.mp3",
+      "seconds": 7.656,
+      "bytes": 45936
+    },
+    {
+      "id": "ending-kp-2-intro",
+      "text": "边兵只有一侧可供己王绕行，观察黑王留在兵的升变角后如何守住。",
+      "file": "ending-kp-2-intro-46b09653ac.mp3",
+      "seconds": 6.192,
+      "bytes": 37152
+    },
+    {
+      "id": "ending-kp-2-first",
+      "text": "守方没有合法着，王并未受将，局面逼和。",
+      "file": "ending-kp-2-first-086d7202f2.mp3",
+      "seconds": 4.272,
+      "bytes": 25632
+    },
+    {
+      "id": "ending-kp-2-goal",
+      "text": "找出维持理论和棋的应法。",
+      "file": "ending-kp-2-goal-c515b7ffe0.mp3",
+      "seconds": 2.616,
+      "bytes": 15696
+    },
+    {
+      "id": "ending-opposition-1-intro",
+      "text": "两王隔一格相对。白先走时，查哪些绕行仍能被黑王挡住。",
+      "file": "ending-opposition-1-intro-1238b4660a.mp3",
+      "seconds": 6,
+      "bytes": 36000
+    },
+    {
+      "id": "ending-opposition-1-first",
+      "text": "王从 e5 调到 d4。留意它在 c5 一带的控制。 表库在这一节点判和。",
+      "file": "ending-opposition-1-first-0ae24be532.mp3",
+      "seconds": 7.272,
+      "bytes": 43632
+    },
+    {
+      "id": "ending-opposition-2-intro",
+      "text": "子力位置完全相同，黑方先行。比较谁先让出横向通路，注意界面胜负总注明执子颜色。",
+      "file": "ending-opposition-2-intro-fbb96a74b3.mp3",
+      "seconds": 8.448,
+      "bytes": 50688
+    },
+    {
+      "id": "ending-opposition-2-first",
+      "text": "王从 e7 调到 d7。留意它在 d6 一带的控制。 表库判行棋后的对方例胜。",
+      "file": "ending-opposition-2-first-b15cbfb650.mp3",
+      "seconds": 7.728,
+      "bytes": 46368
+    },
+    {
+      "id": "ending-opposition-2-goal",
+      "text": "从防守方试走，观察对手怎样兑现理论胜势。",
+      "file": "ending-opposition-2-goal-1d6054995e.mp3",
+      "seconds": 4.44,
+      "bytes": 26640
+    },
+    {
+      "id": "ending-pawn-race-1-intro",
+      "text": "每个兵离底线都只有两步；升变时能否带将，决定另一兵是否有空跟着升变。",
+      "file": "ending-pawn-race-1-intro-faee7ad342.mp3",
+      "seconds": 6.912,
+      "bytes": 41472
+    },
+    {
+      "id": "ending-pawn-race-1-first",
+      "text": "兵从 c6 调到 c7。留意它在 d8 一带的控制。 表库判行棋后的对方例负。",
+      "file": "ending-pawn-race-1-first-57f7fdedf4.mp3",
+      "seconds": 7.752,
+      "bytes": 46512
+    },
+    {
+      "id": "ending-pawn-race-2-intro",
+      "text": "双方的王同在对方升变后可攻击的横线上。把先行权交给黑棋，再逐步计算。",
+      "file": "ending-pawn-race-2-intro-14a6b6863c.mp3",
+      "seconds": 7.248,
+      "bytes": 43488
+    },
+    {
+      "id": "ending-pawn-race-2-first",
+      "text": "兵从 f3 调到 f2。留意它在 e1 一带的控制。 表库判行棋后的对方例负。",
+      "file": "ending-pawn-race-2-first-a1870af87a.mp3",
+      "seconds": 7.92,
+      "bytes": 47520
+    },
+    {
+      "id": "ending-rook-activity-1-intro",
+      "text": "白车在通路兵后方，但白王很远。先判断牺牲车换兵的保和可能。",
+      "file": "ending-rook-activity-1-intro-d2a984f9ef.mp3",
+      "seconds": 6.336,
+      "bytes": 38016
+    },
+    {
+      "id": "ending-rook-activity-1-first",
+      "text": "车从 a8 吃去兵，落在 a2。 表库在这一节点判和。",
+      "file": "ending-rook-activity-1-first-2ba28b1f75.mp3",
+      "seconds": 5.472,
+      "bytes": 32832
+    },
+    {
+      "id": "ending-rook-activity-2-intro",
+      "text": "只把白王从 h1 移到 c1，黑王仍在 b3，兵仍在 a2。白车是否必须马上吃兵，还是能留在 a 线，用王控制升变后的退路？",
+      "file": "ending-rook-activity-2-intro-32f84df647.mp3",
+      "seconds": 11.592,
+      "bytes": 69552
+    },
+    {
+      "id": "ending-rook-activity-2-first",
+      "text": "车从 a8 调到 a5。留意它在 a2 一带的控制。 表库判行棋后的对方例负。",
+      "file": "ending-rook-activity-2-first-dbe120a348.mp3",
+      "seconds": 7.848,
+      "bytes": 47088
+    },
+    {
+      "id": "ending-lucena-1-intro",
+      "text": "白王占着本兵的升变格，车将黑王隔开。研究车如何在王出掩体时遮住侧将。",
+      "file": "ending-lucena-1-intro-2c2840bd8d.mp3",
+      "seconds": 7.44,
+      "bytes": 44640
+    },
+    {
+      "id": "ending-lucena-1-first",
+      "text": "车从 c1 调到 d1。车（d1）正在将军，守方有 5 种合法应将。 表库判行棋后的对方例负。",
+      "file": "ending-lucena-1-first-ca49b08516.mp3",
+      "seconds": 9.072,
+      "bytes": 54432
+    },
+    {
+      "id": "ending-lucena-2-intro",
+      "text": "和前盘对照，白王从角落出来少了一侧路线。先看侧将再决定能否重复搭桥。",
+      "file": "ending-lucena-2-intro-652fda44dc.mp3",
+      "seconds": 7.728,
+      "bytes": 46368
+    },
+    {
+      "id": "ending-lucena-2-first",
+      "text": "车从 b1 调到 c1。车（c1）正在将军，守方有 5 种合法应将。 表库在这一节点判和。",
+      "file": "ending-lucena-2-first-89680f751a.mp3",
+      "seconds": 8.76,
+      "bytes": 52560
+    },
+    {
+      "id": "ending-philidor-1-intro",
+      "text": "黑王守住升变区域，黑车在第六横线阻挡白王。白兵推进后，再判断从背后将军的时机。",
+      "file": "ending-philidor-1-intro-c183989c86.mp3",
+      "seconds": 8.424,
+      "bytes": 50544
+    },
+    {
+      "id": "ending-philidor-1-first",
+      "text": "车从 a6 调到 b6。留意它在 d6 一带的控制。 表库在这一节点判和。 保持第六横线的封锁，阻止白王提前越过。",
+      "file": "ending-philidor-1-first-f47c9b83af.mp3",
+      "seconds": 11.256,
+      "bytes": 67536
+    },
+    {
+      "id": "ending-philidor-2-intro",
+      "text": "白王已经抵达 e6，黑车处在第二横线。以具体续着复查这些后方将是否还来得及。",
+      "file": "ending-philidor-2-intro-2a6d26979a.mp3",
+      "seconds": 7.584,
+      "bytes": 45504
+    },
+    {
+      "id": "ending-philidor-2-first",
+      "text": "车从 a2 调到 a6。车（a6）正在将军，守方有 2 种合法应将。 表库在这一节点判和。",
+      "file": "ending-philidor-2-first-05952650a1.mp3",
+      "seconds": 8.856,
+      "bytes": 53136
+    },
+    {
+      "id": "ending-minor-ending-1-intro",
+      "text": "白象从 c1 出发，只走黑格，不能控制 a8。观察守王留在角区的办法。",
+      "file": "ending-minor-ending-1-intro-d5a7fabfce.mp3",
+      "seconds": 7.032,
+      "bytes": 42192
+    },
+    {
+      "id": "ending-minor-ending-2-intro",
+      "text": "白象改在 f1，和 a8 是同一种色格。现在可以把角落的守王从升变格上赶开。",
+      "file": "ending-minor-ending-2-intro-6ef2707191.mp3",
+      "seconds": 7.656,
+      "bytes": 45936
+    },
+    {
+      "id": "ending-minor-ending-2-first",
+      "text": "象从 f1 调到 h3。留意它在 c8 一带的控制。 表库判行棋后的对方例负。",
+      "file": "ending-minor-ending-2-first-d9a8232c48.mp3",
+      "seconds": 8.016,
+      "bytes": 48096
+    },
+    {
+      "id": "strategy-center-1-intro",
+      "text": "白方 e5 兵由 d4 兵支撑。黑方要先决定何时攻击兵链的根，再安排王翼子力。",
+      "file": "strategy-center-1-intro-99320a0722.mp3",
+      "seconds": 7.872,
+      "bytes": 47232
+    },
+    {
+      "id": "strategy-center-1-first",
+      "text": "c 兵攻击 d4，白方须决定维持兵链还是交换。 兵从 c7 调到 c5。留意它在 b4 一带的控制。 在给定分支的此处，Stockfish 19 深度16，从黑方看评分 -0.22。",
+      "file": "strategy-center-1-first-711e3f1276.mp3",
+      "seconds": 16.032,
+      "bytes": 96192
+    },
+    {
+      "id": "strategy-center-1-goal",
+      "text": "试演两种方案，比较最先变化的攻防关系。",
+      "file": "strategy-center-1-goal-3c9496cbaa.mp3",
+      "seconds": 3.936,
+      "bytes": 23616
+    },
+    {
+      "id": "strategy-center-2-intro",
+      "text": "加速龙式保留了 d7 兵的一次双步选择。突破是否成立，要连同白方在 d5 的交换次序计算。",
+      "file": "strategy-center-2-intro-b8db6c7cd7.mp3",
+      "seconds": 8.832,
+      "bytes": 52992
+    },
+    {
+      "id": "strategy-center-2-first",
+      "text": "黑 d 兵正面争夺中心，比较双方在 d5 一带的交换。 兵从 d7 调到 d5。留意它在 c4 一带的控制。 在给定分支的此处，Stockfish 19 深度16，从黑方看评分 -0.35。",
+      "file": "strategy-center-2-first-91caf533b7.mp3",
+      "seconds": 16.392,
+      "bytes": 98352
+    },
+    {
+      "id": "strategy-development-1-intro",
+      "text": "白方为发展牺牲两个兵。b2 象指着 g7，c4 象瞄准 f7；要在黑方协调子力前决定怎样继续。",
+      "file": "strategy-development-1-intro-58b7384b3e.mp3",
+      "seconds": 10.296,
+      "bytes": 61776
+    },
+    {
+      "id": "strategy-development-1-first",
+      "text": "让王马进入战场并准备短易位。 马从 g1 调到 f3。留意它在 e5 一带的控制。 在给定分支的此处，Stockfish 19 深度16，从白方看评分 +0.00。",
+      "file": "strategy-development-1-first-1d0d7c9a61.mp3",
+      "seconds": 14.616,
+      "bytes": 87696
+    },
+    {
+      "id": "strategy-development-2-intro",
+      "text": "白方的已发展马已被交换。黑方 f6 马在场上，两个象的通道也已打开，要把这个时间窗口用于争先。",
+      "file": "strategy-development-2-intro-83ebf75eb5.mp3",
+      "seconds": 9.264,
+      "bytes": 55584
+    },
+    {
+      "id": "strategy-development-2-first",
+      "text": "象与白王同侧形成压力，留下迅速易位的可能。 象从 f8 调到 c5。留意它在 f2 一带的控制。 在给定分支的此处，Stockfish 19 深度16，从黑方看评分 -2.05。",
+      "file": "strategy-development-2-first-9142ba3937.mp3",
+      "seconds": 15.816,
+      "bytes": 94896
+    },
+    {
+      "id": "strategy-king-safety-1-intro",
+      "text": "白王仍在 e1。比较立即易位与先出后马，在中心被打开前的先后次序。",
+      "file": "strategy-king-safety-1-intro-da49f2283a.mp3",
+      "seconds": 6.912,
+      "bytes": 41472
+    },
+    {
+      "id": "strategy-king-safety-1-first",
+      "text": "王车同时完成调动，f 车可较快投入中心。 王完成易位，车同时进入 f1。从新格支援正在受攻的兵（f2）。 在给定分支的此处，Stockfish 19 深度16，从白方看评分 +0.18。",
+      "file": "strategy-king-safety-1-first-2aa8fab9c4.mp3",
+      "seconds": 17.064,
+      "bytes": 102384
+    },
+    {
+      "id": "strategy-king-safety-2-intro",
+      "text": "双王分居两翼。黑车已在 c 线，白方要比较推进王翼兵所花的时间与后翼子力的安全。",
+      "file": "strategy-king-safety-2-intro-8449ef8f99.mp3",
+      "seconds": 8.112,
+      "bytes": 48672
+    },
+    {
+      "id": "strategy-king-safety-2-first",
+      "text": "h 兵提供打开 h 线的可能，检查黑方在 c 线的反击。 兵从 h2 调到 h4。留意它在 g5 一带的控制。 在给定分支的此处，Stockfish 19 深度16，从白方看评分 -5.00。 此处 h4 代价很大：检查 …Nxd4 对白方中路的打击，比兵攻快了一拍。",
+      "file": "strategy-king-safety-2-first-ce3bf7322e.mp3",
+      "seconds": 24.192,
+      "bytes": 145152
+    },
+    {
+      "id": "strategy-files-1-intro",
+      "text": "黑 c 兵已经交换，白 c 兵仍在 c2。c6 马目前挡着垂直射线，车可以提前部署在其后。",
+      "file": "strategy-files-1-intro-567dbe9f3f.mp3",
+      "seconds": 8.856,
+      "bytes": 53136
+    },
+    {
+      "id": "strategy-files-1-first",
+      "text": "a8 车沿底线调到 c8，c6 马腾开后才能形成直线压力。 车从 a8 调到 c8。从新格支援正在受攻的马（c6）。 在给定分支的此处，Stockfish 19 深度16，从黑方看评分 -0.65。",
+      "file": "strategy-files-1-first-701cda876d.mp3",
+      "seconds": 18.024,
+      "bytes": 108144
+    },
+    {
+      "id": "strategy-files-2-intro",
+      "text": "双方 e 兵都已离开 e 线，白方有 d4 孤兵。比较让车占领开放线和先发展后马。",
+      "file": "strategy-files-2-intro-e3ff3126bc.mp3",
+      "seconds": 7.656,
+      "bytes": 45936
+    },
+    {
+      "id": "strategy-files-2-first",
+      "text": "白车直接作用于 e 线的 e7 象，注意黑方的防守与反调。 车从 f1 调到 e1。新进入攻击范围的有象（e7）。 在给定分支的此处，Stockfish 19 深度16，从白方看评分 +0.53。",
+      "file": "strategy-files-2-first-d8aae845b4.mp3",
+      "seconds": 17.064,
+      "bytes": 102384
+    },
+    {
+      "id": "strategy-weak-squares-1-intro",
+      "text": "黑方 c 兵已被交换、e 兵走过 e6，难以用这两个兵驱赶 d5 的白马。弱格仍可由黑方棋子争夺。",
+      "file": "strategy-weak-squares-1-intro-9cd1c79029.mp3",
+      "seconds": 9.096,
+      "bytes": 54576
+    },
+    {
+      "id": "strategy-weak-squares-1-first",
+      "text": "从 c3 跳入 d5，核查黑方能否换掉这匹马。 马从 c3 调到 d5。新进入攻击范围的有象（e7）、马（f6）。 在给定分支的此处，Stockfish 19 深度16，从白方看评分 -0.25。",
+      "file": "strategy-weak-squares-1-first-1fa1c5ac07.mp3",
+      "seconds": 16.944,
+      "bytes": 101664
+    },
+    {
+      "id": "strategy-weak-squares-2-intro",
+      "text": "黑兵 d5、f5 都已越过能驱赶 e5 入侵子的格子。要分清兵的弱格和可以用子防守的格。",
+      "file": "strategy-weak-squares-2-intro-a9ab7c81bf.mp3",
+      "seconds": 8.52,
+      "bytes": 51120
+    },
+    {
+      "id": "strategy-weak-squares-2-first",
+      "text": "马在 e5 获得 d4 兵保护，同时必须算清黑方轻子的交换。 马从 f3 调到 e5。从新格支援正在受攻的兵（c4）。 在给定分支的此处，Stockfish 19 深度16，从白方看评分 +0.43。",
+      "file": "strategy-weak-squares-2-first-5fdf6fd1c4.mp3",
+      "seconds": 18.144,
+      "bytes": 108864
+    },
+    {
+      "id": "strategy-bishops-1-intro",
+      "text": "黑方浅格象被 e6 与 d5 兵链限制。b 兵已经移开，c8 象现在有机会从 a6 交换白象。",
+      "file": "strategy-bishops-1-intro-0d0a0ef760.mp3",
+      "seconds": 9.408,
+      "bytes": 56448
+    },
+    {
+      "id": "strategy-bishops-1-first",
+      "text": "a6 象沿长斜线瞄准 f1 象，检查白方是否愿意换。 象从 c8 调到 a6。新进入攻击范围的有象（f1）。 在给定分支的此处，Stockfish 19 深度16，从黑方看评分 -0.88。",
+      "file": "strategy-bishops-1-first-e1d6548af1.mp3",
+      "seconds": 17.16,
+      "bytes": 102960
+    },
+    {
+      "id": "strategy-bishops-2-intro",
+      "text": "黑方 d6 象越过己兵朝向 h2。白 b 兵已到 b3，给 c1 象打开了两条不同的道路。",
+      "file": "strategy-bishops-2-intro-a59869278f.mp3",
+      "seconds": 8.112,
+      "bytes": 48672
+    },
+    {
+      "id": "strategy-bishops-2-first",
+      "text": "白象沿 a3–f8 的斜线直接攻击 d6 象。 象从 c1 调到 a3。新进入攻击范围的有象（d6）。 在给定分支的此处，Stockfish 19 深度16，从白方看评分 +0.38。",
+      "file": "strategy-bishops-2-first-e4f99125aa.mp3",
+      "seconds": 16.704,
+      "bytes": 100224
+    },
+    {
+      "id": "strategy-pawn-structure-1-intro",
+      "text": "白方交换 d5 兵后，黑方可用 c 兵或 e 兵回吃。两条支线从相同的白方首着出发，比较 c 线与 e 线各留给了谁。",
+      "file": "strategy-pawn-structure-1-intro-b4186dba94.mp3",
+      "seconds": 10.8,
+      "bytes": 64800
+    },
+    {
+      "id": "strategy-pawn-structure-1-first",
+      "text": "走完固定两着后，比较黑方后翼兵多数与白方 c 线的压力。 兵从 c4 吃去兵，落在 d5。",
+      "file": "strategy-pawn-structure-1-first-166a9780a4.mp3",
+      "seconds": 8.256,
+      "bytes": 49536
+    },
+    {
+      "id": "strategy-pawn-structure-2-intro",
+      "text": "白方 a 兵追象。黑方可以主动改变白方兵形，代价是把双象优势让给白方。",
+      "file": "strategy-pawn-structure-2-intro-22016c5431.mp3",
+      "seconds": 7.488,
+      "bytes": 44928
+    },
+    {
+      "id": "strategy-pawn-structure-2-first",
+      "text": "白 b 兵回吃后与 c4 兵叠在 c 线，但白方保留双象。 象从 b4 吃去马，落在 c3。象（c3）正在将军，守方有 3 种合法应将。",
+      "file": "strategy-pawn-structure-2-first-4e736d9693.mp3",
+      "seconds": 12.792,
+      "bytes": 76752
+    },
+    {
+      "id": "strategy-exchanges-1-intro",
+      "text": "白方要决定是否沿 d 线换后。换后会使黑王失去易位权，局面价值还取决于双象、兵形与白 e 兵。",
+      "file": "strategy-exchanges-1-intro-1b1815634c.mp3",
+      "seconds": 9.36,
+      "bytes": 56160
+    },
+    {
+      "id": "strategy-exchanges-1-first",
+      "text": "黑王被迫回吃，今后不能易位；白方仍要安排剩余子力。 后从 d1 吃去后，落在 d8。后（d8）正在将军，守方有 1 种合法应将。新进入攻击范围的有象（c8）。",
+      "file": "strategy-exchanges-1-first-0fa1508a43.mp3",
+      "seconds": 15.096,
+      "bytes": 90576
+    },
+    {
+      "id": "strategy-exchanges-2-intro",
+      "text": "白方已在 b5 投入一着。比较立即交换带来的黑方叠兵与保留象、继续施压的机会。",
+      "file": "strategy-exchanges-2-intro-4ec86c14fb.mp3",
+      "seconds": 7.776,
+      "bytes": 46656
+    },
+    {
+      "id": "strategy-exchanges-2-first",
+      "text": "这条支线黑 d 兵回吃，给双象开线，同时留下 c 线叠兵。 象从 b5 吃去马，落在 c6。",
+      "file": "strategy-exchanges-2-first-712c5acc4c.mp3",
+      "seconds": 8.616,
+      "bytes": 51696
+    },
+    {
+      "id": "tactic-00bou-intro",
+      "text": "对手刚走 f6。黑兵进 f6 后，黑王仍在 e8。找一着出象，同时让白车能够直接接触黑王。",
+      "file": "tactic-00bou-intro-bc3aa579a2.mp3",
+      "seconds": 9.48,
+      "bytes": 56880
+    },
+    {
+      "id": "tactic-00bou-first",
+      "text": "e2 象到 h5，一面沿 h5–g6–f7–e8 将军，一面让出 e 线。e1 车也同时将军。",
+      "file": "tactic-00bou-first-a70f243b7d.mp3",
+      "seconds": 9.216,
+      "bytes": 55296
+    },
+    {
+      "id": "tactic-00bou-goal",
+      "text": "主线中找到双将，并在不同应对下于2着内将死。",
+      "file": "tactic-00bou-goal-051da853d2.mp3",
+      "seconds": 4.656,
+      "bytes": 27936
+    },
+    {
+      "id": "tactic-00tjn-intro",
+      "text": "对手刚走 Bxb1。黑王在 g8，白车占 d5，白象在 a2。先算如何改变王的位置，再寻找同时亮出的两条攻击线。",
+      "file": "tactic-00tjn-intro-bd06112d59.mp3",
+      "seconds": 11.472,
+      "bytes": 68832
+    },
+    {
+      "id": "tactic-00tjn-first",
+      "text": "白后在 f7 吃兵将军。将黑王引到 f7，a2 象与 d5 车才有共同目标。",
+      "file": "tactic-00tjn-first-e1fc82dee9.mp3",
+      "seconds": 7.824,
+      "bytes": 46944
+    },
+    {
+      "id": "tactic-02zcv-intro",
+      "text": "对手刚走 Ne4。白王停在 h1。黑 h3 兵挡住了 h8 车的路线，怎样借白棋的回吃把这枚兵带离 h 线？",
+      "file": "tactic-02zcv-intro-cebc6158f8.mp3",
+      "seconds": 11.112,
+      "bytes": 66672
+    },
+    {
+      "id": "tactic-02zcv-first",
+      "text": "黑后走入 g2 将军。g2 紧邻白王，也是 h3 兵能够斜吃的格子。",
+      "file": "tactic-02zcv-first-87d3325ca7.mp3",
+      "seconds": 7.152,
+      "bytes": 42912
+    },
+    {
+      "id": "tactic-02zcv-goal",
+      "text": "主线中找到双将，并在不同应对下于3着内将死。",
+      "file": "tactic-02zcv-goal-06d4236661.mp3",
+      "seconds": 4.68,
+      "bytes": 28080
+    },
+    {
+      "id": "tactic-05bmj-intro",
+      "text": "对手刚走 b1=Q。黑方刚刚升后，白方也有一枚兵接近底线。比较各升变子的攻击方向，并检查 g 线会发生什么变化。",
+      "file": "tactic-05bmj-intro-c48e0cbd25.mp3",
+      "seconds": 11.184,
+      "bytes": 67104
+    },
+    {
+      "id": "tactic-05bmj-first",
+      "text": "g7 兵在 f8 吃象升后，新后沿第八横线将军。g7 腾空，g6 白车也沿 g 线将军。",
+      "file": "tactic-05bmj-first-df16af15f2.mp3",
+      "seconds": 9.336,
+      "bytes": 56016
+    },
+    {
+      "id": "tactic-038rm-intro",
+      "text": "对手刚走 f3+。白方 f3+ 正将黑王。能否在解将的同一着取得先手，并让白方来不及照看 f4 马？",
+      "file": "tactic-038rm-intro-8164a4fb37.mp3",
+      "seconds": 10.32,
+      "bytes": 61920
+    },
+    {
+      "id": "tactic-038rm-first",
+      "text": "d4 马吃掉 f3 的将军兵，从 f3 攻击 g1 白王；d4 腾空，b6 象也沿长斜线将军。",
+      "file": "tactic-038rm-first-714c0961bd.mp3",
+      "seconds": 9.888,
+      "bytes": 59328
+    },
+    {
+      "id": "tactic-038rm-goal",
+      "text": "先摆脱被将，再以双将抢先手，算到换后后净得的子力。",
+      "file": "tactic-038rm-goal-04a1d23392.mp3",
+      "seconds": 5.304,
+      "bytes": 31824
+    },
+    {
+      "id": "tactic-00ram-intro",
+      "text": "对手刚走 b4。白方刚推 b4。比较 d 线上的白象与 a1 白车，找出谁同时担负两个方向的防守。",
+      "file": "tactic-00ram-intro-f55b64c288.mp3",
+      "seconds": 9.696,
+      "bytes": 58176
+    },
+    {
+      "id": "tactic-00ram-first",
+      "text": "黑车在 d3 吃象，向 d1 白车提出第一道难题。它在原位既护 d3 象，也沿底线护 a1 车。",
+      "file": "tactic-00ram-first-bf2d85ee18.mp3",
+      "seconds": 9.504,
+      "bytes": 57024
+    },
+    {
+      "id": "tactic-00ram-goal",
+      "text": "利用同一守子兼顾两项职责的局面，算到第二个目标被兑现。",
+      "file": "tactic-00ram-goal-913726ca0d.mp3",
+      "seconds": 5.352,
+      "bytes": 32112
+    },
+    {
+      "id": "tactic-0clcp-intro",
+      "text": "对手刚走 Bc5。白后在 c6，白王却在 g1。观察哪两枚白象接受这位守子的保护，计算带将的第一击。",
+      "file": "tactic-0clcp-intro-1facaf5a78.mp3",
+      "seconds": 10.656,
+      "bytes": 63936
+    },
+    {
+      "id": "tactic-0clcp-first",
+      "text": "黑车从 h2 吃 g2 象并将军。c6 白后既斜护 g2，也沿 c 线护 c5 象。",
+      "file": "tactic-0clcp-first-5140bd9375.mp3",
+      "seconds": 8.328,
+      "bytes": 49968
+    },
+    {
+      "id": "tactic-0meye-intro",
+      "text": "对手刚走 Nxc3。黑方的车占据 a8、a3。若直接碰 a8，哪枚车能回防？算一条能够改变这项防守关系的中间着。",
+      "file": "tactic-0meye-intro-cbfe0f59a5.mp3",
+      "seconds": 12.144,
+      "bytes": 72864
+    },
+    {
+      "id": "tactic-0meye-first",
+      "text": "白后吃掉 c3 马，暂时把后放到 a3 车的攻击范围。a3 车同时还是 a8 黑车的保护子。",
+      "file": "tactic-0meye-first-2613a8811d.mp3",
+      "seconds": 9.504,
+      "bytes": 57024
+    },
+    {
+      "id": "tactic-0uq8t-intro",
+      "text": "对手刚走 g3。黑后在 g5，既联系 f5 象，也沿斜线联系 d8 车。算清白方若先弃后，究竟应先取哪枚子。",
+      "file": "tactic-0uq8t-intro-025e22d826.mp3",
+      "seconds": 11.328,
+      "bytes": 67968
+    },
+    {
+      "id": "tactic-0uq8t-first",
+      "text": "白后在 f5 吃象将军。黑后若由 g5 收下它，就要放弃对 d8 车的远程保护。",
+      "file": "tactic-0uq8t-first-2fcea4f2e1.mp3",
+      "seconds": 7.944,
+      "bytes": 47664
+    },
+    {
+      "id": "tactic-0mxx5-intro",
+      "text": "对手刚走 Ne3。白方 c2 后在两枚象之间来回照应。找出哪一枚象一旦失去后援，黑马会落在将军兼攻后的格子。",
+      "file": "tactic-0mxx5-intro-ae9a35481a.mp3",
+      "seconds": 11.568,
+      "bytes": 69408
+    },
+    {
+      "id": "tactic-0mxx5-first",
+      "text": "黑车打掉 c3 象。c2 白后原本既护 c3，也横护 e2 象。",
+      "file": "tactic-0mxx5-first-a70c15712e.mp3",
+      "seconds": 6.696,
+      "bytes": 40176
+    },
+    {
+      "id": "master-master-1886-1-0-5",
+      "text": "实战 Bf5，新攻b1格马。对手可走 Qb3，增援正受攻击的c4格兵。另一选择 Nf6，增援正受攻击的d5格兵。两条线的白方评估依次为 +0.34、+0.29。",
+      "file": "master-master-1886-1-0-5-de11f3a199.mp3",
+      "seconds": 18.024,
+      "bytes": 108144
+    },
+    {
+      "id": "master-master-1886-1-0-49",
+      "text": "实战 Bxg4，吃掉g4格象。若对手 Ne2，从e2控制中心的d4，可接 Rb8，新攻b2格象。另一选择 Rxg4，吃掉g4格象，新攻g1格车。两条线的白方评估依次为 -4.26、-3.20。",
+      "file": "master-master-1886-1-0-49-c9d5beddb4.mp3",
+      "seconds": 20.544,
+      "bytes": 123264
+    },
+    {
+      "id": "master-master-1886-1-0-73",
+      "text": "实战 Qxf2，吃掉f2格后，新攻e1格车、e2格马。若对手 Rhf1，新攻f2格后，可接 Rb2+，将军，限制对手的应着。另一选择 Rb2+，将军，限制对手的应着。两条线的白方评估依次为 -7.52、+0.00。",
+      "file": "master-master-1886-1-0-73-5da4cff9b2.mp3",
+      "seconds": 23.352,
+      "bytes": 140112
+    },
+    {
+      "id": "master-master-1889-1-1-10",
+      "text": "实战 O-O，把王转至g1，车同时落在f1。若对手 d6，增援正受攻击的e5格兵，可接 d4，在d4攻击e5格兵，保留兵接触。另一选择 d4，在d4攻击e5格兵，保留兵接触。两条线的白方评估依次为 -0.43、+0.02。",
+      "file": "master-master-1889-1-1-10-6ca1b5c337.mp3",
+      "seconds": 22.248,
+      "bytes": 133488
+    },
+    {
+      "id": "master-master-1889-1-1-56",
+      "text": "实战 Qxa1，吃掉a1格车。若对手 Qxd5，吃掉d5格车，可接 Bxb6，吃掉b6格兵。另一选择 Be1，将象从f2转到e1。两条线的白方评估依次为 +3.69、+1.10。",
+      "file": "master-master-1889-1-1-56-e526dda555.mp3",
+      "seconds": 19.8,
+      "bytes": 118800
+    },
+    {
+      "id": "master-master-1889-1-1-78",
+      "text": "实战 Qc8+，将军，仅有一着能解将。若对手 Kh7，让王脱离g8格的攻击，可接 Qf5+，将军，限制对手的应着。另一选择 Qb5，把后放上己方半开放的b线。两条线的白方评估依次为 +3.36、+3.07。",
+      "file": "master-master-1889-1-1-78-7097146d6f.mp3",
+      "seconds": 22.608,
+      "bytes": 135648
+    },
+    {
+      "id": "master-master-1894-1-2-4",
+      "text": "实战 Bb5，新攻c6格马。若对手 a6，新攻b5格象，可接 Ba4，让象脱离b5格的攻击。另一选择 d4，在d4攻击e5格兵，保留兵接触。两条线的白方评估依次为 +0.41、+0.16。",
+      "file": "master-master-1894-1-2-4-554b50a185.mp3",
+      "seconds": 19.704,
+      "bytes": 118224
+    },
+    {
+      "id": "master-master-1894-1-2-62",
+      "text": "实战 Qxf7+，吃掉f7格后，将军，限制对手的应着。若对手 Kxf7，吃掉f7格后，可接 g4，增援正受攻击的h5格兵。另一选择 Qh3，让后脱离d7格的攻击。两条线的白方评估依次为 +0.04、-4.33。",
+      "file": "master-master-1894-1-2-62-b0218367f2.mp3",
+      "seconds": 22.944,
+      "bytes": 137664
+    },
+    {
+      "id": "master-master-1894-1-2-100",
+      "text": "实战 Rxg4，吃掉g4格车，把g7格兵牵制在王前。若对手 Rxd3，吃掉d3格马，可接 c5，在c5攻击b6格兵，保留兵接触。另一选择 Rh1，让车脱离g1格的攻击。两条线的白方评估依次为 +2.86、-7.30。",
+      "file": "master-master-1894-1-2-100-950a6b1c63.mp3",
+      "seconds": 23.064,
+      "bytes": 138384
+    },
+    {
+      "id": "master-master-1908-1-3-11",
+      "text": "实战 Qxd4，吃掉d4格后。若对手 Nxd4，吃掉d4格后，可接 Bd7，增援正受攻击的c6格兵。另一选择 Qf6，新攻f3格马。两条线的白方评估依次为 -0.15、+0.14。",
+      "file": "master-master-1908-1-3-11-551fca599f.mp3",
+      "seconds": 19.776,
+      "bytes": 118656
+    },
+    {
+      "id": "master-master-1908-1-3-36",
+      "text": "实战 Rd1，新攻d7格马。对手可走 Nb8，让马脱离d7格的攻击。另一选择 h4，将兵从h2转到h4。两条线的白方评估依次为 +0.55、+0.62。",
+      "file": "master-master-1908-1-3-36-aa3e05bc8d.mp3",
+      "seconds": 16.92,
+      "bytes": 101520
+    },
+    {
+      "id": "master-master-1908-1-3-91",
+      "text": "实战 Kxe8，吃掉e8格车。若对手 Nh6，新攻g4格车，可接 Rg2，让车脱离g4格的攻击。另一选择 Kd7，让王脱离d8格的攻击。两条线的白方评估依次为 +6.86、白13步将死。",
+      "file": "master-master-1908-1-3-91-38efa947b7.mp3",
+      "seconds": 20.256,
+      "bytes": 121536
+    },
+    {
+      "id": "master-master-1921-5-4-11",
+      "text": "实战 O-O，把王转至g8，车同时落在f8。另一选择 h6，新攻g5格象。两条线的白方评估依次为 +0.17、+0.16。",
+      "file": "master-master-1921-5-4-11-b6f76ba81e.mp3",
+      "seconds": 13.176,
+      "bytes": 79056
+    },
+    {
+      "id": "master-master-1921-5-4-32",
+      "text": "实战 Bxc8，吃掉c8格车，新攻d7格马。若对手 Rxc8，吃掉c8格象，可接 gxf3，吃掉f3格象。另一选择 gxf3，吃掉f3格象。两条线的白方评估依次为 +0.83、-2.41。",
+      "file": "master-master-1921-5-4-32-afa7989349.mp3",
+      "seconds": 21.192,
+      "bytes": 127152
+    },
+    {
+      "id": "master-master-1921-5-4-64",
+      "text": "实战 Qg5+，将军，限制对手的应着。若对手 Kf8，让王脱离g7格的攻击，可接 Rf5，把车放上己方半开放的f线。另一选择 Re2，让车脱离f2格的攻击。两条线的白方评估依次为 +2.04、+0.18。",
+      "file": "master-master-1921-5-4-64-01b36ad1fd.mp3",
+      "seconds": 22.296,
+      "bytes": 133776
+    },
+    {
+      "id": "master-master-1927-1-5-12",
+      "text": "实战 O-O，把王转至g1，车同时落在f1。对手可走 Bf5，新攻d3格象。另一选择 a3，新攻b4格象。两条线的白方评估依次为 +0.31、+0.03。",
+      "file": "master-master-1927-1-5-12-0406b5ae65.mp3",
+      "seconds": 17.064,
+      "bytes": 102384
+    },
+    {
+      "id": "master-master-1927-1-5-53",
+      "text": "实战 Qxh5，吃掉h5格车。若对手 Re8+，将军，仅有一着能解将，可接 Kh7，让王脱离g8格的攻击。另一选择 Rh6，新攻h5格车。两条线的白方评估依次为 -0.40、-1.92。",
+      "file": "master-master-1927-1-5-53-b2ea9e164f.mp3",
+      "seconds": 20.52,
+      "bytes": 123120
+    },
+    {
+      "id": "master-master-1927-1-5-66",
+      "text": "实战 Qd3+，将军，限制对手的应着。对手可走 g6，将兵从g7转到g6。另一选择 Qc2+，将军，限制对手的应着。两条线的白方评估依次为 -3.45、-3.55。",
+      "file": "master-master-1927-1-5-66-5f1a07434d.mp3",
+      "seconds": 17.688,
+      "bytes": 106128
+    },
+    {
+      "id": "master-master-1935-1-6-11",
+      "text": "实战 Nbd7，新攻e5格马。对手可走 Nxc4，吃掉c4格兵。另一选择 e6，从e6控制中心的d5。两条线的白方评估依次为 +0.45、+0.25。",
+      "file": "master-master-1935-1-6-11-a8e2c995d4.mp3",
+      "seconds": 16.296,
+      "bytes": 97776
+    },
+    {
+      "id": "master-master-1935-1-6-31",
+      "text": "实战 Rxd1+，吃掉d1格车，将军，限制对手的应着。对手可走 Rxd1，吃掉d1格车。另一选择 Qa5，新攻b5格马。两条线的白方评估依次为 +0.59、+0.90。",
+      "file": "master-master-1935-1-6-31-04ea4f1cf8.mp3",
+      "seconds": 18.264,
+      "bytes": 109584
+    },
+    {
+      "id": "master-master-1935-1-6-45",
+      "text": "实战 Bxd5，吃掉d5格象。若对手 Rxd5，吃掉d5格象，新攻e5格马，可接 Rd8，新攻d5格车。另一选择 Bf7，从f7控制中心的d5。两条线的白方评估依次为 +4.38、+4.89。",
+      "file": "master-master-1935-1-6-45-692468ed86.mp3",
+      "seconds": 21,
+      "bytes": 126000
+    },
+    {
+      "id": "master-master-1960-1-7-10",
+      "text": "实战 bxc3，吃掉c3格象。对手可走 Ne7，从e7控制中心的d5。另一选择 Bd2，新攻c3格象。两条线的白方评估依次为 +0.65、-7.37。",
+      "file": "master-master-1960-1-7-10-efeea84280.mp3",
+      "seconds": 16.704,
+      "bytes": 100224
+    },
+    {
+      "id": "master-master-1960-1-7-22",
+      "text": "实战 Qh5+，将军，限制对手的应着。对手可走 Ng6，从g6控制中心的e5。另一选择 Rb1，把车放上己方半开放的b线。两条线的白方评估依次为 +1.21、+0.99。",
+      "file": "master-master-1960-1-7-22-fa056f1488.mp3",
+      "seconds": 18.504,
+      "bytes": 111024
+    },
+    {
+      "id": "master-master-1960-1-7-53",
+      "text": "实战 Rxe3+，吃掉e3格车，将军，限制对手的应着。若对手 fxe3，吃掉e3格车，可接 f4，在f4攻击e3格兵，保留兵接触。另一选择 Kc7，将王从d7转到c7。两条线的白方评估依次为 +5.29、+3.95。",
+      "file": "master-master-1960-1-7-53-c5ae4e5f77.mp3",
+      "seconds": 23.592,
+      "bytes": 141552
+    },
+    {
+      "id": "master-master-1972-1-8-9",
+      "text": "实战 O-O，把王转至g8，车同时落在f8。若对手 Bd3，从d3控制中心的e4，可接 dxc4，吃掉c4格兵，新攻d3格象。另一选择 c5，在c5攻击d4格兵，保留兵接触。两条线的白方评估依次为 +0.11、+0.20。",
+      "file": "master-master-1972-1-8-9-455d3892b5.mp3",
+      "seconds": 23.568,
+      "bytes": 141408
+    },
+    {
+      "id": "master-master-1972-1-8-37",
+      "text": "实战 Rxd1+，吃掉d1格车，将军，仅有一着能解将。若对手 Rxd1，吃掉d1格车，可接 Rc8，占住没有兵阻挡的c线。另一选择 Kf8，将王从g8转到f8。两条线的白方评估依次为 +0.03、+0.21。",
+      "file": "master-master-1972-1-8-37-3027c0d5ea.mp3",
+      "seconds": 22.488,
+      "bytes": 134928
+    },
+    {
+      "id": "master-master-1972-1-8-85",
+      "text": "实战 Ke4，新攻e3格象。对手可走 Bf2，让象脱离e3格的攻击。另一选择 Kf6，从f6控制中心的e5。两条线的白方评估依次为 +4.50、+4.34。",
+      "file": "master-master-1972-1-8-85-6347cd3646.mp3",
+      "seconds": 17.304,
+      "bytes": 103824
+    },
+    {
+      "id": "master-master-1985-1-9-15",
+      "text": "实战 Bxd2+，吃掉d2格象，将军，限制对手的应着。对手可走 Nxd2，吃掉d2格象。另一选择 Bb4，增援正受攻击的c5格兵。两条线的白方评估依次为 +0.37、+1.13。",
+      "file": "master-master-1985-1-9-15-65dbdd7311.mp3",
+      "seconds": 19.224,
+      "bytes": 115344
+    },
+    {
+      "id": "master-master-1985-1-9-54",
+      "text": "实战 Bxb7，吃掉b7格象。若对手 Rxb7，吃掉b7格象，可接 a4，增援正受攻击的b5格兵。另一选择 Bf1，让象脱离g2格的攻击。两条线的白方评估依次为 +2.42、+2.18。",
+      "file": "master-master-1985-1-9-54-ea1adae495.mp3",
+      "seconds": 20.04,
+      "bytes": 120240
+    },
+    {
+      "id": "master-master-1985-1-9-55",
+      "text": "实战 Rxb7，吃掉b7格象。若对手 a4，增援正受攻击的b5格兵，可接 h6，将兵从h7转到h6。另一选择 Kf8，将王从e8转到f8。两条线的白方评估依次为 +2.42、+6.82。",
+      "file": "master-master-1985-1-9-55-ffe63fe00c.mp3",
+      "seconds": 20.28,
+      "bytes": 121680
+    },
+    {
+      "id": "master-master-2000-2-10-8",
+      "text": "实战 e4，新攻d5格马。对手可走 Nxc3，吃掉c3格马，新攻d1格后。另一选择 Nf3，从f3控制中心的d4、e5。两条线的白方评估依次为 +0.32、+0.30。",
+      "file": "master-master-2000-2-10-8-4d12b908d6.mp3",
+      "seconds": 18.24,
+      "bytes": 109440
+    },
+    {
+      "id": "master-master-2000-2-10-50",
+      "text": "实战 Qxf4，吃掉f4格后。对手可走 gxf4，吃掉f4格后。另一选择 Qe3，增援正受攻击的e5格兵。两条线的白方评估依次为 +0.26、+0.04。",
+      "file": "master-master-2000-2-10-50-cb49aab798.mp3",
+      "seconds": 17.688,
+      "bytes": 106128
+    },
+    {
+      "id": "master-master-2000-2-10-69",
+      "text": "实战 Rd2+，将军，限制对手的应着。另一选择 Bc3，新攻b4格车。两条线的白方评估依次为 +1.54、+1.32。",
+      "file": "master-master-2000-2-10-69-ccb7d01724.mp3",
+      "seconds": 13.008,
+      "bytes": 78048
+    },
+    {
+      "id": "master-master-1886-2-11-16",
+      "text": "实战 O-O，把王转至g1，车同时落在f1。若对手 O-O，把王转至g8，车同时落在f8，可接 Bg5，新攻f6格马。另一选择 h3，将兵从h2转到h3。两条线的白方评估依次为 +0.11、+0.12。",
+      "file": "master-master-1886-2-11-16-fe0728cdea.mp3",
+      "seconds": 22.056,
+      "bytes": 132336
+    },
+    {
+      "id": "master-master-1886-2-11-43",
+      "text": "实战 Rxd6，吃掉d6格车。对手可走 Bb4，新攻d6格车。另一选择 Bc8，增援正受攻击的d7格车。两条线的白方评估依次为 +0.25、+6.77。",
+      "file": "master-master-1886-2-11-43-852039a7be.mp3",
+      "seconds": 17.04,
+      "bytes": 102240
+    },
+    {
+      "id": "master-master-1886-2-11-81",
+      "text": "实战 Qxf2+，吃掉f2格后，将军，限制对手的应着。若对手 Rxf2，吃掉f2格后，可接 Bxf3，吃掉f3格兵。另一选择 Re3，增援正受攻击的d3格兵。两条线的白方评估依次为 -6.68、-1.49。",
+      "file": "master-master-1886-2-11-81-5c6515e1d6.mp3",
+      "seconds": 22.344,
+      "bytes": 134064
+    },
+    {
+      "id": "master-master-1889-2-12-4",
+      "text": "实战 Ne5，新攻g4格象。若对手 Bc8，让象脱离g4格的攻击，可接 c4，在c4攻击d5格兵，保留兵接触。另一选择 c4，在c4攻击d5格兵，保留兵接触。两条线的白方评估依次为 +0.66、+0.72。",
+      "file": "master-master-1889-2-12-4-acabdb8f5e.mp3",
+      "seconds": 21.768,
+      "bytes": 130608
+    },
+    {
+      "id": "master-master-1889-2-12-49",
+      "text": "实战 Qxb3，吃掉b3格后，新攻c3格象。若对手 axb3，吃掉b3格后，可接 Bh4，把f2格兵牵制在王前。另一选择 Rxd6，吃掉d6格兵。两条线的白方评估依次为 +5.50、+5.87。",
+      "file": "master-master-1889-2-12-49-7f1bca477c.mp3",
+      "seconds": 21.696,
+      "bytes": 130176
+    },
+    {
+      "id": "master-master-1889-2-12-50",
+      "text": "实战 axb3，吃掉b3格后。若对手 Bh4，把f2格兵牵制在王前，可接 Ke2，将王从e1转到e2。另一选择 dxe7，吃掉e7格象，新攻d8格车、f8格车。两条线的白方评估依次为 +5.40、-4.62。",
+      "file": "master-master-1889-2-12-50-fca9bb3af1.mp3",
+      "seconds": 22.536,
+      "bytes": 135216
+    },
+    {
+      "id": "master-master-1894-2-13-15",
+      "text": "实战 O-O，把王转至g8，车同时落在f8。若对手 O-O，把王转至g1，车同时落在f1，可接 a5，将兵从a7转到a5。另一选择 a5，将兵从a7转到a5。两条线的白方评估依次为 +0.04、+0.07。",
+      "file": "master-master-1894-2-13-15-ea02ffe70a.mp3",
+      "seconds": 21.576,
+      "bytes": 129456
+    },
+    {
+      "id": "master-master-1894-2-13-53",
+      "text": "实战 Kxg6，吃掉g6格车。若对手 Qf5+，将军，仅有一着能解将，新攻c5格马，可接 Kf7，让王脱离g6格的攻击。另一选择 Qe5，把e4格兵牵制在王前。两条线的白方评估依次为 +5.87、+7.30。",
+      "file": "master-master-1894-2-13-53-c4321d94e2.mp3",
+      "seconds": 22.656,
+      "bytes": 135936
+    },
+    {
+      "id": "master-master-1894-2-13-66",
+      "text": "实战 Qxe5，吃掉e5格后，新攻e8格车。若对手 Rxe5，吃掉e5格后，可接 Ke2，将王从e1转到e2。另一选择 Ke2，将王从e1转到e2。两条线的白方评估依次为 +6.39、+5.61。",
+      "file": "master-master-1894-2-13-66-9af4a07d2e.mp3",
+      "seconds": 21,
+      "bytes": 126000
+    },
+    {
+      "id": "master-master-1908-2-14-6",
+      "text": "实战 O-O，把王转至g1，车同时落在f1。若对手 Nxe4，吃掉e4格兵，可接 Re1，新攻e4格马。另一选择 d3，增援正受攻击的e4格兵。两条线的白方评估依次为 +0.20、+0.13。",
+      "file": "master-master-1908-2-14-6-85618d163c.mp3",
+      "seconds": 20.088,
+      "bytes": 120528
+    },
+    {
+      "id": "master-master-1908-2-14-31",
+      "text": "实战 Kxg7，吃掉g7格象。若对手 Nf5+，将军，限制对手的应着，新攻e7格象，可接 Kh8，让王脱离g7格的攻击。另一选择 d5，在d5攻击e4格兵，保留兵接触。两条线的白方评估依次为 +1.41、+6.50。",
+      "file": "master-master-1908-2-14-31-1696433df8.mp3",
+      "seconds": 22.944,
+      "bytes": 137664
+    },
+    {
+      "id": "master-master-1908-2-14-69",
+      "text": "实战 Qg1+，将军，限制对手的应着。若对手 Ne1，增援正受攻击的g2格兵，可接 Rge5，增援正受攻击的e3格象。另一选择 Qh6，将后从h2转到h6。两条线的白方评估依次为 -1.38、-2.89。",
+      "file": "master-master-1908-2-14-69-641ba5bb00.mp3",
+      "seconds": 22.008,
+      "bytes": 132048
+    },
+    {
+      "id": "master-master-1921-10-15-9",
+      "text": "实战 O-O，把王转至g8，车同时落在f8。若对手 Nf3，从f3控制中心的d4、e5，可接 b6，将兵从b7转到b6。另一选择 h6，新攻g5格象。两条线的白方评估依次为 +0.18、+0.14。",
+      "file": "master-master-1921-10-15-9-e409575f8a.mp3",
+      "seconds": 21.288,
+      "bytes": 127728
+    },
+    {
+      "id": "master-master-1921-10-15-65",
+      "text": "实战 Qxd2，吃掉d2格后，新攻d1格车、e2格马。若对手 Rxd2，吃掉d2格后，可接 Nd6，从d6控制中心的e4。另一选择 Qa3，让后脱离b4格的攻击。两条线的白方评估依次为 -1.45、-1.61。",
+      "file": "master-master-1921-10-15-65-633c6babdd.mp3",
+      "seconds": 21.936,
+      "bytes": 131616
+    },
+    {
+      "id": "master-master-1921-10-15-93",
+      "text": "实战 Nf5+，将军，限制对手的应着。若对手 Kf2，让王脱离e3格的攻击，可接 g5，将兵从g6转到g5。另一选择 g5，将兵从g6转到g5。两条线的白方评估依次为 -3.71、-3.56。",
+      "file": "master-master-1921-10-15-93-13fc095104.mp3",
+      "seconds": 20.232,
+      "bytes": 121392
+    },
+    {
+      "id": "master-master-1927-3-16-8",
+      "text": "实战 O-O，把王转至g1，车同时落在f1。若对手 e6，从e6控制中心的d5，可接 c4，从c4控制中心的d5。另一选择 Nc3，从c3控制中心的e4、d5。两条线的白方评估依次为 +0.16、-0.02。",
+      "file": "master-master-1927-3-16-8-14be51576f.mp3",
+      "seconds": 21.168,
+      "bytes": 127008
+    },
+    {
+      "id": "master-master-1927-3-16-29",
+      "text": "实战 Rxc6，吃掉c6格车。若对手 Qxb4，吃掉b4格象，可接 Rc5，新攻b5格马。另一选择 Qxc6，吃掉c6格车，新攻b5格马。两条线的白方评估依次为 +2.53、+4.83。",
+      "file": "master-master-1927-3-16-29-3773442485.mp3",
+      "seconds": 21.048,
+      "bytes": 126288
+    },
+    {
+      "id": "master-master-1927-3-16-78",
+      "text": "实战 Bxg7，吃掉g7格车。若对手 Kxg7，吃掉g7格象，可接 Qf7+，将军，仅有一着能解将。另一选择 Qf5+，将军，限制对手的应着。两条线的白方评估依次为 白5步将死、白6步将死。",
+      "file": "master-master-1927-3-16-78-e8f7a54fb4.mp3",
+      "seconds": 21.048,
+      "bytes": 126288
+    },
+    {
+      "id": "master-master-1935-2-17-10",
+      "text": "实战 Qb5+，将军，限制对手的应着。对手可走 Bd7，新攻b5格后。另一选择 Qa4+，将军，限制对手的应着。两条线的白方评估依次为 +0.06、+0.00。",
+      "file": "master-master-1935-2-17-10-3f5c8f989f.mp3",
+      "seconds": 17.784,
+      "bytes": 106704
+    },
+    {
+      "id": "master-master-1935-2-17-33",
+      "text": "实战 Rxa7，吃掉a7格象。若对手 hxg4，吃掉g4格马，可接 Ra5，把车放上己方半开放的a线。另一选择 Bg7，增援正受攻击的e5格兵。两条线的白方评估依次为 +0.84、+1.00。",
+      "file": "master-master-1935-2-17-33-767ad781b4.mp3",
+      "seconds": 21.336,
+      "bytes": 128016
+    },
+    {
+      "id": "master-master-1935-2-17-77",
+      "text": "实战 Rxc6，吃掉c6格车。若对手 dxc6，吃掉c6格车，新攻b7格后，可接 Qe7，让后脱离b7格的攻击。另一选择 Rc8，新攻c6格车。两条线的白方评估依次为 +2.97、+0.12。",
+      "file": "master-master-1935-2-17-77-e15c837749.mp3",
+      "seconds": 21.24,
+      "bytes": 127440
+    },
+    {
+      "id": "master-master-1960-6-18-7",
+      "text": "实战 O-O，把王转至g8，车同时落在f8。对手可走 O-O，把王转至g1，车同时落在f1。另一选择 c6，从c6控制中心的d5。两条线的白方评估依次为 +0.18、+0.16。",
+      "file": "master-master-1960-6-18-7-9a856ec9b2.mp3",
+      "seconds": 18.672,
+      "bytes": 112032
+    },
+    {
+      "id": "master-master-1960-6-18-48",
+      "text": "实战 Rxb2，吃掉b2格后。若对手 fxe2，吃掉e2格后，可接 Re1，把车放上己方半开放的e线。另一选择 Bxf3，吃掉f3格兵。两条线的白方评估依次为 -4.40、+1.78。",
+      "file": "master-master-1960-6-18-48-d40c658c6b.mp3",
+      "seconds": 20.04,
+      "bytes": 120240
+    },
+    {
+      "id": "master-master-1960-6-18-72",
+      "text": "实战 Ra8+，将军，限制对手的应着。若对手 Kf7，让王脱离g8格的攻击，可接 Ra7+，将军，限制对手的应着。另一选择 Ng3，让马脱离e2格的攻击。两条线的白方评估依次为 -5.78、-6.60。",
+      "file": "master-master-1960-6-18-72-19c75eab1c.mp3",
+      "seconds": 21.648,
+      "bytes": 129888
+    },
+    {
+      "id": "master-master-1972-3-19-17",
+      "text": "实战 O-O，把王转至g8，车同时落在f8。若对手 O-O，把王转至g1，车同时落在f1，可接 Re8，把车放上己方半开放的e线。另一选择 a6，将兵从a7转到a6。两条线的白方评估依次为 +0.72、+0.78。",
+      "file": "master-master-1972-3-19-17-f490d42b48.mp3",
+      "seconds": 22.728,
+      "bytes": 136368
+    },
+    {
+      "id": "master-master-1972-3-19-29",
+      "text": "实战 Ng4，新攻e3格马。若对手 Nxg4，吃掉g4格马，可接 hxg4，吃掉g4格马。另一选择 Rf8，将车从e8转到f8。两条线的白方评估依次为 +0.25、+1.56。",
+      "file": "master-master-1972-3-19-29-37141df572.mp3",
+      "seconds": 20.184,
+      "bytes": 121104
+    },
+    {
+      "id": "master-master-1972-3-19-64",
+      "text": "实战 Rxe4，吃掉e4格车，新攻e8格车。对手可走 Rxe4，吃掉e4格车，新攻e1格车、f4格象。另一选择 Re3，占住没有兵阻挡的e线。两条线的白方评估依次为 -1.61、-2.33。",
+      "file": "master-master-1972-3-19-64-25a96ea74a.mp3",
+      "seconds": 19.752,
+      "bytes": 118512
+    },
+    {
+      "id": "master-master-1985-4-20-11",
+      "text": "实战 Bxf6，吃掉f6格象。对手可走 e3，增援正受攻击的d4格兵。另一选择 gxf6，吃掉f6格象。两条线的白方评估依次为 +0.19、+1.22。",
+      "file": "master-master-1985-4-20-11-ee4074bc99.mp3",
+      "seconds": 16.8,
+      "bytes": 100800
+    },
+    {
+      "id": "master-master-1985-4-20-65",
+      "text": "实战 Rxc2，吃掉c2格车。若对手 Bxc2，吃掉c2格车，可接 Bd8，让象脱离g5格的攻击。另一选择 Qg6，增援正受攻击的g5格象。两条线的白方评估依次为 +0.24、+0.29。",
+      "file": "master-master-1985-4-20-65-b206c7883d.mp3",
+      "seconds": 20.544,
+      "bytes": 123264
+    },
+    {
+      "id": "master-master-1985-4-20-84",
+      "text": "实战 Qe6+，将军，限制对手的应着。对手可走 Kh8，让王脱离g8格的攻击。另一选择 Qa6，将后从g6转到a6。两条线的白方评估依次为 +1.59、+1.01。",
+      "file": "master-master-1985-4-20-84-f6ce7be640.mp3",
+      "seconds": 17.904,
+      "bytes": 107424
+    },
+    {
+      "id": "master-master-2000-10-21-7",
+      "text": "实战 O-O，把王转至g8，车同时落在f8。若对手 Bd3，从d3控制中心的e4，可接 d5，在d5攻击c4格兵，保留兵接触。另一选择 d5，在d5攻击c4格兵，保留兵接触。两条线的白方评估依次为 +0.11、+0.19。",
+      "file": "master-master-2000-10-21-7-3029e6554f.mp3",
+      "seconds": 22.584,
+      "bytes": 135504
+    },
+    {
+      "id": "master-master-2000-10-21-27",
+      "text": "实战 Nxf6，吃掉f6格象。若对手 Bxe6，吃掉e6格兵，新攻c8格车，可接 Rc7，让车脱离c8格的攻击。另一选择 Bxf6，吃掉f6格象。两条线的白方评估依次为 -0.04、+0.34。",
+      "file": "master-master-2000-10-21-27-09b2bad7bf.mp3",
+      "seconds": 21.624,
+      "bytes": 129744
+    },
+    {
+      "id": "master-master-2000-10-21-38",
+      "text": "实战 Rxc8，吃掉c8格车，新攻f8格车。对手可走 Rxc8，吃掉c8格车。另一选择 Nd6，新攻c8格车。两条线的白方评估依次为 +2.56、+0.19。",
+      "file": "master-master-2000-10-21-38-e0e3fda9e3.mp3",
+      "seconds": 17.808,
+      "bytes": 106848
+    },
+    {
+      "id": "master-master-1886-3-22-5",
+      "text": "实战 Bf5，新攻b1格马。对手可走 Qb3，增援正受攻击的c4格兵。另一选择 Nf6，增援正受攻击的d5格兵。两条线的白方评估依次为 +0.31、+0.23。",
+      "file": "master-master-1886-3-22-5-02e8967092.mp3",
+      "seconds": 17.952,
+      "bytes": 107712
+    },
+    {
+      "id": "master-master-1886-3-22-59",
+      "text": "实战 dxe4，吃掉e4格象。若对手 Kh2，将王从g1转到h2，可接 Bxh4，吃掉h4格兵，新攻g3格马。另一选择 Bxe4，吃掉e4格象。两条线的白方评估依次为 -3.01、-0.42。",
+      "file": "master-master-1886-3-22-59-4d4b86a160.mp3",
+      "seconds": 21.024,
+      "bytes": 126144
+    },
+    {
+      "id": "master-master-1886-3-22-78",
+      "text": "实战 Rh7+，将军，限制对手的应着。对手可走 Kf8，让王脱离g7格的攻击。另一选择 Qf2，将后从d2转到f2。两条线的白方评估依次为 +4.05、+1.41。",
+      "file": "master-master-1886-3-22-78-9286f1de84.mp3",
+      "seconds": 18.432,
+      "bytes": 110592
+    },
+    {
+      "id": "master-master-1889-3-23-10",
+      "text": "实战 O-O，把王转至g1，车同时落在f1。对手可走 Nf6，增援正受攻击的d7格象。另一选择 c4，从c4控制中心的d5。两条线的白方评估依次为 +0.31、+0.24。",
+      "file": "master-master-1889-3-23-10-4d0ace495f.mp3",
+      "seconds": 18.528,
+      "bytes": 111168
+    },
+    {
+      "id": "master-master-1889-3-23-74",
+      "text": "实战 Re5+，将军，限制对手的应着。若对手 Kd7，让王脱离e7格的攻击，可接 Kf3，增援正受攻击的f2格兵。另一选择 R1d2，增援正受攻击的f2格兵。两条线的白方评估依次为 +3.52、+3.55。",
+      "file": "master-master-1889-3-23-74-1492d95bda.mp3",
+      "seconds": 22.368,
+      "bytes": 134208
+    },
+    {
+      "id": "master-master-1889-3-23-158",
+      "text": "实战 bxc4，吃掉c4格车。若对手 Kc8，新攻d7格车，可接 Rd6，新攻e6格马。另一选择 Kf5，新攻e6格马。两条线的白方评估依次为 +6.01、-2.05。",
+      "file": "master-master-1889-3-23-158-827bb3bed0.mp3",
+      "seconds": 18.72,
+      "bytes": 112320
+    },
+    {
+      "id": "master-master-1894-3-24-4",
+      "text": "实战 Bb5，新攻c6格马。对手可走 a6，新攻b5格象。另一选择 d4，在d4攻击e5格兵，保留兵接触。两条线的白方评估依次为 +0.39、+0.03。",
+      "file": "master-master-1894-3-24-4-831d6675ed.mp3",
+      "seconds": 16.32,
+      "bytes": 97920
+    },
+    {
+      "id": "master-master-1894-3-24-49",
+      "text": "实战 Rxf8，吃掉f8格车。若对手 Nxf8，吃掉f8格车，新攻d7格车，可接 Re7，让车脱离d7格的攻击。另一选择 Qd3，新攻e3格象。两条线的白方评估依次为 +2.81、+3.83。",
+      "file": "master-master-1894-3-24-49-3f9beefb54.mp3",
+      "seconds": 21.432,
+      "bytes": 128592
+    },
+    {
+      "id": "master-master-1894-3-24-74",
+      "text": "实战 Qxd3，吃掉d3格后。若对手 Nxd3+，吃掉d3格后，将军，限制对手的应着，可接 Kb1，新攻a2格车。另一选择 Qd1，让后脱离e2格的攻击。两条线的白方评估依次为 +3.96、-10.35。",
+      "file": "master-master-1894-3-24-74-a4a6738cad.mp3",
+      "seconds": 21.576,
+      "bytes": 129456
+    },
+    {
+      "id": "master-master-1908-3-25-8",
+      "text": "实战 O-O，把王转至g1，车同时落在f1。对手可走 Nxe4，吃掉e4格兵。另一选择 d3，增援正受攻击的e4格兵。两条线的白方评估依次为 +0.30、+0.11。",
+      "file": "master-master-1908-3-25-8-ad7958d1c3.mp3",
+      "seconds": 17.472,
+      "bytes": 104832
+    },
+    {
+      "id": "master-master-1908-3-25-44",
+      "text": "实战 Nh6+，将军，限制对手的应着。若对手 Kg7，新攻h6格马，可接 g5，新攻f6格象。另一选择 g5，新攻f6格象。两条线的白方评估依次为 -0.54、-0.54。",
+      "file": "master-master-1908-3-25-44-62caa34680.mp3",
+      "seconds": 18.672,
+      "bytes": 112032
+    },
+    {
+      "id": "master-master-1908-3-25-69",
+      "text": "实战 d1=Q+，在d1升后，将军，限制对手的应着。若对手 Kxf2，吃掉f2格车，可接 Qf3+，将军，限制对手的应着，新攻e3格车、g2格马。另一选择 d1=N，在d1升马，新攻e3格车。两条线的白方评估依次为 黑12步将死、-8.07。",
+      "file": "master-master-1908-3-25-69-ef4ad1c315.mp3",
+      "seconds": 25.224,
+      "bytes": 151344
+    },
+    {
+      "id": "master-master-1921-11-26-11",
+      "text": "实战 O-O，把王转至g8，车同时落在f8。若对手 Rc1，将车从a1转到c1，可接 h6，新攻g5格象。另一选择 h6，新攻g5格象。两条线的白方评估依次为 +0.17、+0.20。",
+      "file": "master-master-1921-11-26-11-9b2ab5edaa.mp3",
+      "seconds": 19.776,
+      "bytes": 118656
+    },
+    {
+      "id": "master-master-1921-11-26-56",
+      "text": "实战 Rxc6，吃掉c6格车，新攻c8格车。对手可走 Rxc6，吃掉c6格车。另一选择 a6，让兵脱离a5格的攻击。两条线的白方评估依次为 +0.73、+0.63。",
+      "file": "master-master-1921-11-26-56-46d0e86808.mp3",
+      "seconds": 17.904,
+      "bytes": 107424
+    },
+    {
+      "id": "master-master-1921-11-26-82",
+      "text": "实战 Qb7+，将军，限制对手的应着。对手可走 Kg8，让王脱离f7格的攻击。另一选择 d5，在d5攻击e6格兵，保留兵接触。两条线的白方评估依次为 +2.43、+2.14。",
+      "file": "master-master-1921-11-26-82-917721116a.mp3",
+      "seconds": 18.648,
+      "bytes": 111888
+    },
+    {
+      "id": "master-master-1927-7-27-15",
+      "text": "实战 O-O，把王转至g8，车同时落在f8。对手可走 a3，新攻b4格象。另一选择 dxc4，吃掉c4格兵。两条线的白方评估依次为 +0.32、+0.30。",
+      "file": "master-master-1927-7-27-15-6f18f202f5.mp3",
+      "seconds": 17.112,
+      "bytes": 102672
+    },
+    {
+      "id": "master-master-1927-7-27-26",
+      "text": "实战 bxc3，吃掉c3格象。若对手 Nxc5，吃掉c5格兵，新攻b3格马，可接 Qd1，增援正受攻击的d5格兵。另一选择 Ke2，让王脱离e1格的攻击。两条线的白方评估依次为 +0.38、-5.15。",
+      "file": "master-master-1927-7-27-26-2b1a052877.mp3",
+      "seconds": 21.648,
+      "bytes": 129888
+    },
+    {
+      "id": "master-master-1927-7-27-64",
+      "text": "实战 Qxb4，吃掉b4格后，新攻d6格车。若对手 axb4，吃掉b4格后，可接 Re5，从e5控制中心的e4、d5。另一选择 Kf1，让王脱离e1格的攻击。两条线的白方评估依次为 +6.29、+5.09。",
+      "file": "master-master-1927-7-27-64-ecfec75f43.mp3",
+      "seconds": 22.344,
+      "bytes": 134064
+    },
+    {
+      "id": "master-master-1935-3-28-8",
+      "text": "实战 bxc3，吃掉c3格象。若对手 dxe4，吃掉e4格兵，可接 Qg4，从g4控制中心的e4。另一选择 Ke2，让王脱离e1格的攻击。两条线的白方评估依次为 -0.08、-6.43。",
+      "file": "master-master-1935-3-28-8-2bfc11d951.mp3",
+      "seconds": 19.944,
+      "bytes": 119664
+    },
+    {
+      "id": "master-master-1935-3-28-42",
+      "text": "实战 O-O，把王转至g1，车同时落在f1。若对手 a5，将兵从a7转到a5，可接 Ne2，让马脱离g3格的攻击。另一选择 a5，新攻b6格马。两条线的白方评估依次为 +3.44、+4.28。",
+      "file": "master-master-1935-3-28-42-b2d5872b34.mp3",
+      "seconds": 20.232,
+      "bytes": 121392
+    },
+    {
+      "id": "master-master-1935-3-28-64",
+      "text": "实战 Nxc6，吃掉c6格象。若对手 Rg8，把g2格兵牵制在王前，可接 Ne5，将马从c6转到e5。另一选择 Qc7，让后脱离b7格的攻击。两条线的白方评估依次为 +7.75、+7.43。",
+      "file": "master-master-1935-3-28-64-85564b667b.mp3",
+      "seconds": 20.832,
+      "bytes": 124992
+    },
+    {
+      "id": "master-master-1960-7-29-7",
+      "text": "实战 Bf5，新攻e4格马。若对手 Ng3，新攻f5格象，可接 Bg6，让象脱离f5格的攻击。另一选择 Nf6，新攻e4格马。两条线的白方评估依次为 +0.32、+0.20。",
+      "file": "master-master-1960-7-29-7-129339f44b.mp3",
+      "seconds": 19.68,
+      "bytes": 118080
+    },
+    {
+      "id": "master-master-1960-7-29-51",
+      "text": "实战 Nxd7，吃掉d7格车。对手可走 Rxd7+，吃掉d7格马，将军，限制对手的应着。另一选择 Kf8，让王脱离e7格的攻击。两条线的白方评估依次为 +0.02、+8.67。",
+      "file": "master-master-1960-7-29-51-c1ad778831.mp3",
+      "seconds": 19.08,
+      "bytes": 114480
+    },
+    {
+      "id": "master-master-1960-7-29-94",
+      "text": "实战 f8=Q，在f8升后，新攻a8格车。若对手 Rxf8，吃掉f8格后，可接 Nxf8，吃掉f8格车。另一选择 f8=R，在f8升车，新攻a8格车。两条线的白方评估依次为 +6.47、+5.49。",
+      "file": "master-master-1960-7-29-94-dfa2c8ce59.mp3",
+      "seconds": 22.224,
+      "bytes": 133344
+    },
+    {
+      "id": "master-master-1972-5-30-12",
+      "text": "实战 bxc3，吃掉c3格象。若对手 d6，增援正受攻击的c5格兵，可接 h3，将兵从h2转到h3。另一选择 Kf1，让王脱离e1格的攻击。两条线的白方评估依次为 +0.20、-6.86。",
+      "file": "master-master-1972-5-30-12-f285721939.mp3",
+      "seconds": 19.968,
+      "bytes": 119808
+    },
+    {
+      "id": "master-master-1972-5-30-28",
+      "text": "实战 O-O，把王转至g1，车同时落在f1。若对手 O-O，把王转至g8，车同时落在f8，可接 Be2，将象从d3转到e2。另一选择 h3，将兵从h2转到h3。两条线的白方评估依次为 -0.16、-0.38。",
+      "file": "master-master-1972-5-30-28-06a917ff47.mp3",
+      "seconds": 22.176,
+      "bytes": 133056
+    },
+    {
+      "id": "master-master-1972-5-30-46",
+      "text": "实战 Rxf8+，吃掉f8格车，将军，限制对手的应着。若对手 Rxf8，吃掉f8格车，新攻f1格车，可接 Rxf8+，吃掉f8格车，将军，限制对手的应着。另一选择 Bd2，将象从e1转到d2。两条线的白方评估依次为 -0.76、-0.84。",
+      "file": "master-master-1972-5-30-46-70574c9f2b.mp3",
+      "seconds": 26.088,
+      "bytes": 156528
+    },
+    {
+      "id": "master-master-1985-5-31-8",
+      "text": "实战 O-O，把王转至g1，车同时落在f1。对手可走 Nxe4，吃掉e4格兵。另一选择 d3，增援正受攻击的e4格兵。两条线的白方评估依次为 +0.35、+0.11。",
+      "file": "master-master-1985-5-31-8-ae094c4202.mp3",
+      "seconds": 17.568,
+      "bytes": 105408
+    },
+    {
+      "id": "master-master-1985-5-31-27",
+      "text": "实战 Bxa8，吃掉a8格车。若对手 d5，新攻c6格马，可接 Ne7，让马脱离c6格的攻击。另一选择 Rxa8，吃掉a8格车。两条线的白方评估依次为 +0.41、+0.84。",
+      "file": "master-master-1985-5-31-27-c2a2978778.mp3",
+      "seconds": 19.272,
+      "bytes": 115632
+    },
+    {
+      "id": "master-master-1985-5-31-74",
+      "text": "实战 Rxe8，吃掉e8格车，新攻a8格后、f8格象。若对手 Qxe8，吃掉e8格车，可接 Nf3，从f3控制中心的d4、e5。另一选择 Nc2，增援正受攻击的e3格车。两条线的白方评估依次为 -1.14、-2.55。",
+      "file": "master-master-1985-5-31-74-6b0d4937cd.mp3",
+      "seconds": 23.112,
+      "bytes": 138672
+    },
+    {
+      "id": "master-master-2000-1-32-14",
+      "text": "实战 Qxd8+，吃掉d8格后，将军，仅有一着能解将。对手可走 Kxd8，吃掉d8格后。另一选择 Qe2，让后脱离d1格的攻击。两条线的白方评估依次为 +0.19、-0.13。",
+      "file": "master-master-2000-1-32-14-530643c554.mp3",
+      "seconds": 18.648,
+      "bytes": 111888
+    },
+    {
+      "id": "master-master-2000-1-32-24",
+      "text": "实战 Rad1，新攻d7格象。若对手 Ne7，从e7控制中心的d5，可接 Ne2，从e2控制中心的d4。另一选择 Rfd1，新攻d7格象。两条线的白方评估依次为 +0.25、+0.05。",
+      "file": "master-master-2000-1-32-24-373d2afe59.mp3",
+      "seconds": 20.304,
+      "bytes": 121824
+    },
+    {
+      "id": "master-master-2000-1-32-33",
+      "text": "实战 a5，将兵从a7转到a5。对手可走 Rfe1，将车从f1转到e1。另一选择 Rb8，将车从a8转到b8。两条线的白方评估依次为 +0.04、+0.21。",
+      "file": "master-master-2000-1-32-33-ae953fb5cd.mp3",
+      "seconds": 17.736,
+      "bytes": 106416
+    },
+    {
+      "id": "master-master-1886-4-33-6",
+      "text": "实战 O-O，把王转至g1，车同时落在f1。对手可走 Nxe4，吃掉e4格兵。另一选择 d3，增援正受攻击的e4格兵。两条线的白方评估依次为 +0.28、+0.17。",
+      "file": "master-master-1886-4-33-6-135dd22903.mp3",
+      "seconds": 17.496,
+      "bytes": 104976
+    },
+    {
+      "id": "master-master-1886-4-33-40",
+      "text": "实战 Qe8+，将军，限制对手的应着，新攻c8格象。若对手 Nf8，增援正受攻击的h7格兵，可接 Re1，占住没有兵阻挡的e线。另一选择 Bxg6，吃掉g6格马。两条线的白方评估依次为 +0.13、+0.05。",
+      "file": "master-master-1886-4-33-40-cdb0a5c6eb.mp3",
+      "seconds": 22.824,
+      "bytes": 136944
+    },
+    {
+      "id": "master-master-1886-4-33-74",
+      "text": "实战 Rxd8，吃掉d8格车，新攻e8格象。若对手 Nxd8，吃掉d8格车，可接 Qxb7，吃掉b7格后。另一选择 Bc2，增援正受攻击的d1格车。两条线的白方评估依次为 -5.44、-6.79。",
+      "file": "master-master-1886-4-33-74-0df15b1252.mp3",
+      "seconds": 20.712,
+      "bytes": 124272
+    },
+    {
+      "id": "master-master-1889-4-34-6",
+      "text": "实战 gxf3，吃掉f3格象。若对手 dxc4，吃掉c4格兵，可接 e4，从e4控制中心的d5。另一选择 exf3，吃掉f3格象。两条线的白方评估依次为 +0.69、+0.23。",
+      "file": "master-master-1889-4-34-6-1d9ed6314c.mp3",
+      "seconds": 19.92,
+      "bytes": 119520
+    },
+    {
+      "id": "master-master-1889-4-34-25",
+      "text": "实战 Qxa1+，吃掉a1格车，将军，限制对手的应着。若对手 Ke2，让王脱离e1格的攻击，可接 Qxb2，吃掉b2格兵，新攻d2格象、c3格马。另一选择 Qxb4，吃掉b4格兵，新攻c3格马。两条线的白方评估依次为 +6.46、+9.12。",
+      "file": "master-master-1889-4-34-25-1b57eee4dd.mp3",
+      "seconds": 25.92,
+      "bytes": 155520
+    },
+    {
+      "id": "master-master-1889-4-34-39",
+      "text": "实战 Qxc7，吃掉c7格后，新攻c1格车。若对手 Rxc7+，吃掉c7格后，将军，仅有一着能解将，可接 Kb8，让王脱离c8格的攻击。",
+      "file": "master-master-1889-4-34-39-c6bec79b77.mp3",
+      "seconds": 14.736,
+      "bytes": 88416
+    },
+    {
+      "id": "master-master-1894-4-35-17",
+      "text": "实战 O-O，把王转至g8，车同时落在f8。若对手 O-O，把王转至g1，车同时落在f1，可接 Bg4，新攻f3格马。另一选择 a6，新攻b5格象。两条线的白方评估依次为 +0.28、+0.38。",
+      "file": "master-master-1894-4-35-17-c0aa15ec10.mp3",
+      "seconds": 21.48,
+      "bytes": 128880
+    },
+    {
+      "id": "master-master-1894-4-35-45",
+      "text": "实战 Qxb3，吃掉b3格后，新攻a2格象。若对手 Bxb3+，吃掉b3格后，将军，限制对手的应着，可接 Kf8，让王脱离g8格的攻击。另一选择 Rf8，增援正受攻击的f7格后。两条线的白方评估依次为 +1.97、+5.49。",
+      "file": "master-master-1894-4-35-45-9b6a80d28a.mp3",
+      "seconds": 24.744,
+      "bytes": 148464
+    },
+    {
+      "id": "master-master-1894-4-35-80",
+      "text": "实战 d5+，将军，限制对手的应着。若对手 Kd7，让王脱离c6格的攻击，可接 Rg1，把车放上己方半开放的g线。另一选择 Rc1+，将军，限制对手的应着。两条线的白方评估依次为 +2.87、+4.20。",
+      "file": "master-master-1894-4-35-80-0b06fbda9c.mp3",
+      "seconds": 21.672,
+      "bytes": 130032
+    },
+    {
+      "id": "master-master-1908-4-36-6",
+      "text": "实战 O-O，把王转至g1，车同时落在f1。对手可走 Nxe4，吃掉e4格兵。另一选择 d3，增援正受攻击的e4格兵。两条线的白方评估依次为 +0.26、+0.16。",
+      "file": "master-master-1908-4-36-6-289b6815ff.mp3",
+      "seconds": 17.448,
+      "bytes": 104688
+    },
+    {
+      "id": "master-master-1908-4-36-51",
+      "text": "实战 Rxd6，吃掉d6格车。若对手 e5，新攻f6格后、d6格车，可接 Rxf4，吃掉f4格兵，新攻f3格后。另一选择 Qe7，让后脱离f6格的攻击。两条线的白方评估依次为 -4.71、-0.60。",
+      "file": "master-master-1908-4-36-51-736adabbb3.mp3",
+      "seconds": 21.408,
+      "bytes": 128448
+    },
+    {
+      "id": "master-master-1908-4-36-54",
+      "text": "实战 gxf4，吃掉f4格车。对手可走 Qg6+，将军，限制对手的应着。另一选择 Qe2，让后脱离f3格的攻击。两条线的白方评估依次为 -4.58、-5.02。",
+      "file": "master-master-1908-4-36-54-e753d1c2b5.mp3",
+      "seconds": 17.616,
+      "bytes": 105696
+    },
+    {
+      "id": "master-master-1921-14-37-6",
+      "text": "实战 O-O，把王转至g1，车同时落在f1。若对手 Nxe4，吃掉e4格兵，可接 Re1，新攻e4格马。另一选择 d3，增援正受攻击的e4格兵。两条线的白方评估依次为 +0.24、+0.16。",
+      "file": "master-master-1921-14-37-6-388c129aad.mp3",
+      "seconds": 20.208,
+      "bytes": 121248
+    },
+    {
+      "id": "master-master-1921-14-37-61",
+      "text": "实战 Nxf3，吃掉f3格车，新攻d2格后、d4格马。对手可走 Nxf3，吃掉f3格马，新攻h4格后。另一选择 b5，在b5攻击c4格兵，保留兵接触。两条线的白方评估依次为 -2.15、-0.36。",
+      "file": "master-master-1921-14-37-61-f1995dbfb5.mp3",
+      "seconds": 20.832,
+      "bytes": 124992
+    },
+    {
+      "id": "master-master-1921-14-37-87",
+      "text": "实战 Qxg3，吃掉g3格后，新攻e3格车。若对手 Rxg3，吃掉g3格后，可接 Ra3，新攻c3格马。另一选择 Qf4，新攻e3格车。两条线的白方评估依次为 -5.01、-4.31。",
+      "file": "master-master-1921-14-37-87-45a74284ad.mp3",
+      "seconds": 20.304,
+      "bytes": 121824
+    },
+    {
+      "id": "master-master-1927-11-38-17",
+      "text": "实战 Nxf6，吃掉f6格象。若对手 Nxc4，吃掉c4格兵，新攻a5格后，可接 Qc7，让后脱离a5格的攻击。另一选择 Bxc3，吃掉c3格马，新攻d2格马。两条线的白方评估依次为 +0.31、+0.28。",
+      "file": "master-master-1927-11-38-17-a90b3ff908.mp3",
+      "seconds": 22.8,
+      "bytes": 136800
+    },
+    {
+      "id": "master-master-1927-11-38-65",
+      "text": "实战 Rxd1+，吃掉d1格车，将军，限制对手的应着。若对手 Rxd1，吃掉d1格车，可接 Bc6，新攻f3格象。另一选择 Bc6，新攻f3格象。两条线的白方评估依次为 -0.15、+0.00。",
+      "file": "master-master-1927-11-38-65-850b497710.mp3",
+      "seconds": 21.144,
+      "bytes": 126864
+    },
+    {
+      "id": "master-master-1927-11-38-127",
+      "text": "实战 d1=Q，在d1升后。若对手 Qg2，新攻f1格后，可接 Qxg2+，吃掉g2格后，将军，仅有一着能解将。另一选择 d1=R，在d1升车。两条线的白方评估依次为 -10.28、-6.11。",
+      "file": "master-master-1927-11-38-127-c3774c940b.mp3",
+      "seconds": 20.064,
+      "bytes": 120384
+    },
+    {
+      "id": "master-master-1935-4-39-13",
+      "text": "实战 Qa5，新攻c3格马，把c3格马牵制在王前。若对手 b4，新攻a5格后，可接 Qf5，新攻f4格象。另一选择 b5，新攻c4格后。两条线的白方评估依次为 -0.21、-0.65。",
+      "file": "master-master-1935-4-39-13-e0208636d8.mp3",
+      "seconds": 19.536,
+      "bytes": 117216
+    },
+    {
+      "id": "master-master-1935-4-39-55",
+      "text": "实战 Nxc2，吃掉c2格后。若对手 Rxc2，吃掉c2格马，新攻c3格象，可接 h5，将兵从h7转到h5。另一选择 Qf6，增援正受攻击的c3格象。两条线的白方评估依次为 -3.44、+5.14。",
+      "file": "master-master-1935-4-39-55-474479bf43.mp3",
+      "seconds": 21.624,
+      "bytes": 129744
+    },
+    {
+      "id": "master-master-1935-4-39-85",
+      "text": "实战 Bxd2，吃掉d2格车。若对手 gxh5，吃掉h5格兵，可接 g5，让兵脱离g6格的攻击。另一选择 hxg4，吃掉g4格兵。两条线的白方评估依次为 -8.03、-6.48。",
+      "file": "master-master-1935-4-39-85-e4fee01e02.mp3",
+      "seconds": 19.392,
+      "bytes": 116352
+    },
+    {
+      "id": "master-master-1960-8-40-13",
+      "text": "实战 O-O，把王转至g8，车同时落在f8。若对手 Nd2，从d2控制中心的e4，可接 d6，从d6控制中心的e5。另一选择 d6，从d6控制中心的e5。两条线的白方评估依次为 +0.85、+0.50。",
+      "file": "master-master-1960-8-40-13-74d9ccf4a7.mp3",
+      "seconds": 20.424,
+      "bytes": 122544
+    },
+    {
+      "id": "master-master-1960-8-40-29",
+      "text": "实战 Bxf6，吃掉f6格象，新攻c3格马。对手可走 a5，新攻b6格马。另一选择 Bf5，新攻c2格后。两条线的白方评估依次为 +1.38、+6.59。",
+      "file": "master-master-1960-8-40-29-7dec354657.mp3",
+      "seconds": 17.064,
+      "bytes": 102384
+    },
+    {
+      "id": "master-master-1960-8-40-61",
+      "text": "实战 Qxc3，吃掉c3格后，新攻c4格马。若对手 bxc3，吃掉c3格后，可接 Bb5，新攻c4格马。另一选择 Rf8，增援正受攻击的f6格后。两条线的白方评估依次为 -0.04、+2.05。",
+      "file": "master-master-1960-8-40-61-73525fcd1c.mp3",
+      "seconds": 21.672,
+      "bytes": 130032
+    },
+    {
+      "id": "master-master-1972-6-41-9",
+      "text": "实战 O-O，把王转至g8，车同时落在f8。对手可走 e3，从e3控制中心的d4。另一选择 h6，新攻g5格象。两条线的白方评估依次为 +0.19、+0.23。",
+      "file": "master-master-1972-6-41-9-585feaa292.mp3",
+      "seconds": 16.8,
+      "bytes": 100800
+    },
+    {
+      "id": "master-master-1972-6-41-30",
+      "text": "实战 O-O，把王转至g1，车同时落在f1。若对手 Qa7，增援正受攻击的a6格兵，可接 Be2，让象脱离b5格的攻击。另一选择 Be2，让象脱离b5格的攻击。两条线的白方评估依次为 +0.00、-0.09。",
+      "file": "master-master-1972-6-41-30-3647dcecde.mp3",
+      "seconds": 21.936,
+      "bytes": 131616
+    },
+    {
+      "id": "master-master-1972-6-41-75",
+      "text": "实战 gxf6，吃掉f6格车。若对手 Rxf6，吃掉f6格兵，可接 Rh7，增援正受攻击的h6格兵。另一选择 g6，将兵从g7转到g6。两条线的白方评估依次为 +8.58、白5步将死。",
+      "file": "master-master-1972-6-41-75-e13dd4c59e.mp3",
+      "seconds": 20.952,
+      "bytes": 125712
+    },
+    {
+      "id": "master-master-1985-11-42-7",
+      "text": "实战 O-O，把王转至g8，车同时落在f8。对手可走 Bg5，新攻f6格马。另一选择 b6，将兵从b7转到b6。两条线的白方评估依次为 +0.18、+0.21。",
+      "file": "master-master-1985-11-42-7-9a7886fdf0.mp3",
+      "seconds": 17.4,
+      "bytes": 104400
+    },
+    {
+      "id": "master-master-1985-11-42-20",
+      "text": "实战 O-O，把王转至g1，车同时落在f1。若对手 Be7，增援正受攻击的f6格马，可接 Re1，把车放上己方半开放的e线。另一选择 Bd3，从d3控制中心的e4。两条线的白方评估依次为 +0.41、+0.17。",
+      "file": "master-master-1985-11-42-20-d20bc0f87a.mp3",
+      "seconds": 22.632,
+      "bytes": 135792
+    },
+    {
+      "id": "master-master-1985-11-42-45",
+      "text": "实战 Rxd7，吃掉d7格后，新攻d5格象。若对手 Re8+，将军，仅有一着能解将，可接 Kh7，让王脱离g8格的攻击。另一选择 Bc8，新攻d7格后。两条线的白方评估依次为 +7.02、+9.32。",
+      "file": "master-master-1985-11-42-45-3115e231ed.mp3",
+      "seconds": 21.648,
+      "bytes": 129888
+    },
+    {
+      "id": "master-master-2000-3-43-14",
+      "text": "实战 Qxd8+，吃掉d8格后，将军，仅有一着能解将。对手可走 Kxd8，吃掉d8格后。另一选择 Qe2，让后脱离d1格的攻击。两条线的白方评估依次为 +0.18、-0.07。",
+      "file": "master-master-2000-3-43-14-c0f85f66e4.mp3",
+      "seconds": 18.672,
+      "bytes": 112032
+    },
+    {
+      "id": "master-master-2000-3-43-42",
+      "text": "实战 Rxf3，吃掉f3格象。对手可走 Bxf6，吃掉f6格马。另一选择 gxf3，吃掉f3格象。两条线的白方评估依次为 +0.38、+0.00。",
+      "file": "master-master-2000-3-43-42-d7473d25aa.mp3",
+      "seconds": 17.088,
+      "bytes": 102528
+    },
+    {
+      "id": "master-master-2000-3-43-79",
+      "text": "实战 Nxf2，吃掉f2格车。若对手 Re8+，将军，限制对手的应着，新攻f8格车，可接 Kd7，新攻e8格车。另一选择 Kb7，将王从c8转到b7。两条线的白方评估依次为 +0.17、+3.52。",
+      "file": "master-master-2000-3-43-79-e981b05e17.mp3",
+      "seconds": 22.008,
+      "bytes": 132048
+    },
+    {
+      "id": "master-master-1886-5-44-14",
+      "text": "实战 Ne5，新攻c6格马。对手可走 e6，增援正受攻击的d5格兵。另一选择 Bd2，将象从c1转到d2。两条线的白方评估依次为 +0.22、+0.20。",
+      "file": "master-master-1886-5-44-14-53fe8d596a.mp3",
+      "seconds": 16.344,
+      "bytes": 98064
+    },
+    {
+      "id": "master-master-1886-5-44-21",
+      "text": "实战 O-O，把王转至g8，车同时落在f8。若对手 Bd3，从d3控制中心的e4，可接 Be7，将象从d6转到e7。另一选择 Bd7，增援正受攻击的c6格马。两条线的白方评估依次为 +0.52、+0.47。",
+      "file": "master-master-1886-5-44-21-bfc450bd8a.mp3",
+      "seconds": 22.248,
+      "bytes": 133488
+    },
+    {
+      "id": "master-master-1886-5-44-54",
+      "text": "实战 Rg2，新攻g7格马，把g7格马牵制在王前。若对手 Ne7，增援正受攻击的d5格兵，可接 Kh2，将王从g1转到h2。另一选择 Kh2，将王从g1转到h2。两条线的白方评估依次为 +5.92、+5.74。",
+      "file": "master-master-1886-5-44-54-473c64137f.mp3",
+      "seconds": 22.944,
+      "bytes": 137664
+    },
+    {
+      "id": "master-master-1889-5-45-10",
+      "text": "实战 O-O，把王转至g1，车同时落在f1。若对手 Nf6，从f6控制中心的e4、d5，可接 d4，在d4攻击e5格兵，保留兵接触。另一选择 d4，在d4攻击e5格兵，保留兵接触。两条线的白方评估依次为 -0.44、-0.07。",
+      "file": "master-master-1889-5-45-10-8d295a1b39.mp3",
+      "seconds": 23.52,
+      "bytes": 141120
+    },
+    {
+      "id": "master-master-1889-5-45-17",
+      "text": "实战 O-O，把王转至g8，车同时落在f8。若对手 Na3，将马从b1转到a3，可接 exd4，吃掉d4格兵。另一选择 Rf8，增援正受攻击的f7格兵。两条线的白方评估依次为 +0.26、+1.54。",
+      "file": "master-master-1889-5-45-17-5907ebaf19.mp3",
+      "seconds": 21.936,
+      "bytes": 131616
+    },
+    {
+      "id": "master-master-1889-5-45-47",
+      "text": "实战 Nxf3，吃掉f3格车，新攻d2格后、g5格马。若对手 Nxf3，吃掉f3格马，可接 Nf4，从f4控制中心的d5。另一选择 Nxc4，吃掉c4格象，新攻d2格后。两条线的白方评估依次为 -8.17、-8.16。",
+      "file": "master-master-1889-5-45-47-105631004b.mp3",
+      "seconds": 23.4,
+      "bytes": 140400
+    },
+    {
+      "id": "master-master-1894-7-46-14",
+      "text": "实战 O-O-O，把王转至c1，车同时落在d1。对手可走 a6，新攻b5格象。另一选择 d5，新攻c6格马。两条线的白方评估依次为 +1.31、+1.68。",
+      "file": "master-master-1894-7-46-14-f209df18d9.mp3",
+      "seconds": 15.864,
+      "bytes": 95184
+    },
+    {
+      "id": "master-master-1894-7-46-30",
+      "text": "实战 Qxd5，吃掉d5格象，把f7格兵牵制在王前。若对手 Re5，新攻d5格后，可接 Qxb7，吃掉b7格兵，新攻a8格车。另一选择 exd5，吃掉d5格象。两条线的白方评估依次为 -0.17、-0.44。",
+      "file": "master-master-1894-7-46-30-61813f1a89.mp3",
+      "seconds": 22.272,
+      "bytes": 133632
+    },
+    {
+      "id": "master-master-1894-7-46-88",
+      "text": "实战 Qxf5+，吃掉f5格后，将军，限制对手的应着。若对手 Kd6，让王脱离c5格的攻击，可接 Qf6+，将军，限制对手的应着，新攻e7格车、h8格马。另一选择 b4+，将军，限制对手的应着。两条线的白方评估依次为 +10.23、+8.01。",
+      "file": "master-master-1894-7-46-88-35d9711c86.mp3",
+      "seconds": 26.088,
+      "bytes": 156528
+    },
+    {
+      "id": "master-master-1908-5-47-8",
+      "text": "实战 O-O，把王转至g1，车同时落在f1。对手可走 Nxe4，吃掉e4格兵。另一选择 d3，增援正受攻击的e4格兵。两条线的白方评估依次为 +0.34、+0.08。",
+      "file": "master-master-1908-5-47-8-9adbeeadfb.mp3",
+      "seconds": 17.568,
+      "bytes": 105408
+    },
+    {
+      "id": "master-master-1908-5-47-28",
+      "text": "实战 Nxd4，吃掉d4格马。对手可走 exd4，吃掉d4格马。另一选择 Bb1，让象脱离c2格的攻击。两条线的白方评估依次为 +0.18、-1.18。",
+      "file": "master-master-1908-5-47-28-24f50572f7.mp3",
+      "seconds": 16.344,
+      "bytes": 98064
+    },
+    {
+      "id": "master-master-1908-5-47-55",
+      "text": "实战 d3+，将军，限制对手的应着。若对手 Kh1，让王脱离g1格的攻击，可接 Nd7，新攻e5格象。另一选择 Bxe5，吃掉e5格象。两条线的白方评估依次为 +6.49、+7.20。",
+      "file": "master-master-1908-5-47-55-85dd6b3e8a.mp3",
+      "seconds": 19.512,
+      "bytes": 117072
+    },
+    {
+      "id": "master-master-1921-1-48-11",
+      "text": "实战 O-O，把王转至g8，车同时落在f8。对手可走 Rc1，将车从a1转到c1。另一选择 h6，新攻g5格象。两条线的白方评估依次为 +0.16、+0.25。",
+      "file": "master-master-1921-1-48-11-b1bd39f34f.mp3",
+      "seconds": 17.592,
+      "bytes": 105552
+    },
+    {
+      "id": "master-master-1921-1-48-53",
+      "text": "实战 Rxd1+，吃掉d1格车，将军，限制对手的应着。若对手 Qxd1，吃掉d1格车，可接 Rd8，新攻d1格后。另一选择 Re8，占住没有兵阻挡的e线。两条线的白方评估依次为 +0.05、+0.00。",
+      "file": "master-master-1921-1-48-53-750afc0587.mp3",
+      "seconds": 21.36,
+      "bytes": 128160
+    },
+    {
+      "id": "master-master-1921-1-48-74",
+      "text": "实战 Qxg5，吃掉g5格后，把g6格兵牵制在王前。若对手 hxg5，吃掉g5格后，可接 Kf2，将王从g2转到f2。另一选择 Qd4，让后脱离c5格的攻击。两条线的白方评估依次为 +0.20、-0.01。",
+      "file": "master-master-1921-1-48-74-0ac2cfd1df.mp3",
+      "seconds": 22.416,
+      "bytes": 134496
+    },
+    {
+      "id": "master-master-1927-12-49-11",
+      "text": "实战 O-O，把王转至g8，车同时落在f8。对手可走 Rc1，将车从a1转到c1。另一选择 h6，新攻g5格象。两条线的白方评估依次为 +0.18、+0.25。",
+      "file": "master-master-1927-12-49-11-04687e561e.mp3",
+      "seconds": 17.544,
+      "bytes": 105264
+    },
+    {
+      "id": "master-master-1927-12-49-35",
+      "text": "实战 Bxf6，吃掉f6格象，新攻e5格马。若对手 Bh7+，将军，限制对手的应着，可接 Kf8，让王脱离g8格的攻击。另一选择 gxf6，吃掉f6格象，新攻e5格马。两条线的白方评估依次为 +0.27、+2.44。",
+      "file": "master-master-1927-12-49-35-215acd8597.mp3",
+      "seconds": 24.168,
+      "bytes": 145008
+    },
+    {
+      "id": "master-master-1927-12-49-54",
+      "text": "实战 Rxc7+，吃掉c7格车，将军，限制对手的应着。若对手 Rxc7，吃掉c7格车，可接 g3，将兵从g2转到g3。另一选择 g3，将兵从g2转到g3。两条线的白方评估依次为 +0.12、+0.05。",
+      "file": "master-master-1927-12-49-54-de58ae1d5f.mp3",
+      "seconds": 21.744,
+      "bytes": 130464
     }
   ]
 }
