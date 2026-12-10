@@ -1,8 +1,3 @@
-assert(forks.every(([, n]) => n >= 3));
-assert.equal(stats.tactic, 70);
-assert.equal(stats.strategy, 16);
-assert.equal(stats.mate, 60);
-assert.equal(stats.ending, 16);
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import {
@@ -76,6 +71,11 @@ const forks = openings.map((s) => [
     (row) => new Set(row.map((x) => x.m)).size > 1,
   ).length,
 ]);
+assert(forks.every(([, n]) => n >= 3));
+assert.equal(stats.tactic, 70);
+assert.equal(stats.strategy, 16);
+assert.equal(stats.mate, 60);
+assert.equal(stats.ending, 16);
 const pg = loadNotation("1. e4 e5 {中心接触} (1... c5 2. Nf3) 2. Nf3 *");
 assert.equal(pg.lines.length, 2);
 assert(pg.lines[0].notes.includes("中心接触"));
