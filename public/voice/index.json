@@ -399,7 +399,7 @@
       "id": "spanish-line-3",
       "text": "黑方王失去易位权但后已换掉，进入以兵形和双象为中心的中局。",
       "file": "spanish-line-3-3d3935f291.mp3",
-      "seconds": 6,
+      "seconds": 6.0,
       "bytes": 36000
     },
     {
@@ -445,6 +445,13 @@
       "bytes": 21024
     },
     {
+      "id": "scotch-line-5",
+      "text": "5...Bc5 把王象出到 c5，白方用 e5 赶马。黑方的 ...d5 也攻击 c4 象，连串吃子后白车沿 e 线将军。到 11.Nce4，白马既保护 f6 兵又攻击 c5 象，轮黑方设法化解。",
+      "file": "scotch-line-5-5636ba152d.mp3",
+      "seconds": 17.616,
+      "bytes": 105696
+    },
+    {
       "id": "sicilian-goal",
       "text": "黑方从侧翼攻击 d4，比较开放中心与准备 c3 的节奏。",
       "file": "sicilian-goal-447f6ef258.mp3",
@@ -478,6 +485,13 @@
       "file": "sicilian-line-4-76d89cb7d0.mp3",
       "seconds": 4.92,
       "bytes": 29520
+    },
+    {
+      "id": "sicilian-line-5",
+      "text": "6.Be2 为短易位腾出道路。黑方用 ...e5 获得空间，同时留下 d5 前哨。双方王安顿以后，白方判断哪匹马适合进入 d5，黑方决定何时用 ...b5 扩展后翼。",
+      "file": "sicilian-line-5-d4ef594eb0.mp3",
+      "seconds": 15.12,
+      "bytes": 90720
     },
     {
       "id": "french-goal",
@@ -515,6 +529,20 @@
       "bytes": 28656
     },
     {
+      "id": "french-line-5",
+      "text": "3...c5 让白方立即决定怎样处理 d4。白方先在 d5 交换，再以 dxc5 带走黑 c 兵。到 9.c3，黑方留下 d5 孤兵和活跃的子力，适合比较封锁兵与主动突破。",
+      "file": "french-line-5-a94491da19.mp3",
+      "seconds": 16.104,
+      "bytes": 96624
+    },
+    {
+      "id": "french-line-6",
+      "text": "3...Nf6 攻击 e4，白方用 Bg5 把黑马钉在后前。黑方以 ...dxe4 释放中心，再用象回吃 f6。短易位后，白方可比较如何处理 f6 象，以及何时用 Bd3、O-O 完成出子。",
+      "file": "french-line-6-d8111591be.mp3",
+      "seconds": 16.896,
+      "bytes": 101376
+    },
+    {
       "id": "caro-goal",
       "text": "黑方以 c6 支持 d5，练兵形变化和白格象的发展。",
       "file": "caro-goal-021bd0806a.mp3",
@@ -548,6 +576,20 @@
       "file": "caro-line-4-feb552a48a.mp3",
       "seconds": 4.176,
       "bytes": 25056
+    },
+    {
+      "id": "caro-line-5",
+      "text": "4.Nc3 保护 e4 格并出子。黑方走 ...e6 后，g4 带先手赶象。随后 ...c5 立即攻击 d4。走到 h4 后，试比较继续追象的收益与白王还留在中心的代价。",
+      "file": "caro-line-5-99a990e91d.mp3",
+      "seconds": 16.008,
+      "bytes": 96048
+    },
+    {
+      "id": "caro-line-6",
+      "text": "6.h4 和 8.h5 抢到空间，也把黑象赶回 h7。白方用 Bd3 兑掉这枚象，后在 d3 支援王翼。白方长易位后，判断该先用车争 d 线，还是利用 h5 兵压制黑王的落脚点。",
+      "file": "caro-line-6-86d5204dce.mp3",
+      "seconds": 16.752,
+      "bytes": 100512
     },
     {
       "id": "queens-goal",
@@ -585,6 +627,20 @@
       "bytes": 28368
     },
     {
+      "id": "queens-line-5",
+      "text": "4.cxd5 exd5 使白方 c 兵和黑方 e 兵消失。走 Nge2 保留 f 兵推进的通道。两王短易位后，白方可以比较 f3-e4 的中心计划与 b4-b5 的少数兵进攻。",
+      "file": "queens-line-5-524550be86.mp3",
+      "seconds": 16.176,
+      "bytes": 97056
+    },
+    {
+      "id": "queens-line-6",
+      "text": "3.e4 用两兵占住中心。黑方立即以 ...e5 冲击 d4，白象收回 c4 兵后，黑 e 兵深入 d4。白方先短易位，再比较拿回 d4 兵与用车占 e 线哪个更有先手。",
+      "file": "queens-line-6-a47b12ed0c.mp3",
+      "seconds": 15.336,
+      "bytes": 92016
+    },
+    {
       "id": "indian-goal",
       "text": "白方占据中心后，判断黑方将从何处冲击。",
       "file": "indian-goal-95dd9778c5.mp3",
@@ -618,6 +674,13 @@
       "file": "indian-line-4-90e7816ff5.mp3",
       "seconds": 5.304,
       "bytes": 31824
+    },
+    {
+      "id": "indian-line-5",
+      "text": "8.d5 封住中心，黑马退到 e7 后可以配合 ...f5。白方把马调回 e1，让 f 兵支援 e4。当黑方推进 ...g5、白方打出 c5，可在同一局面比较两翼谁先打开线路。",
+      "file": "indian-line-5-0714b83d63.mp3",
+      "seconds": 15.864,
+      "bytes": 95184
     },
     {
       "id": "free-thought",
@@ -2401,7 +2464,7 @@
       "id": "ending-opposition-1-intro",
       "text": "两王隔一格相对。白先走时，查哪些绕行仍能被黑王挡住。",
       "file": "ending-opposition-1-intro-1238b4660a.mp3",
-      "seconds": 6,
+      "seconds": 6.0,
       "bytes": 36000
     },
     {
@@ -3108,7 +3171,7 @@
       "id": "master-master-1935-1-6-45",
       "text": "实战 Bxd5，吃掉d5格象。若对手 Rxd5，吃掉d5格象，新攻e5格马，可接 Rd8，新攻d5格车。另一选择 Bf7，从f7控制中心的d5。两条线的白方评估依次为 +4.38、+4.89。",
       "file": "master-master-1935-1-6-45-692468ed86.mp3",
-      "seconds": 21,
+      "seconds": 21.0,
       "bytes": 126000
     },
     {
@@ -3255,7 +3318,7 @@
       "id": "master-master-1894-2-13-66",
       "text": "实战 Qxe5，吃掉e5格后，新攻e8格车。若对手 Rxe5，吃掉e5格后，可接 Ke2，将王从e1转到e2。另一选择 Ke2，将王从e1转到e2。两条线的白方评估依次为 +6.39、+5.61。",
       "file": "master-master-1894-2-13-66-9af4a07d2e.mp3",
-      "seconds": 21,
+      "seconds": 21.0,
       "bytes": 126000
     },
     {
