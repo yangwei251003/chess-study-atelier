@@ -1,0 +1,715 @@
+[
+  {
+    "id": "tactic-00bou",
+    "category": "tactic",
+    "topic": "双将",
+    "theme": "doubleCheck",
+    "title": "双将 · 同一着启动车与象",
+    "subtitle": "实战例 1 · 白先",
+    "description": "对手刚走 f6。黑兵进 f6 后，黑王仍在 e8。找一着出象，同时让白车能够直接接触黑王。",
+    "fen": "r1b1k1nr/pppp2pp/3b1p2/3N2B1/3p4/8/PP1KBPPP/4R2R w kq - 0 12",
+    "lines": [
+      {
+        "name": "实战题解",
+        "moves": [
+          "e2h5",
+          "e8f8",
+          "e1e8"
+        ],
+        "notes": [
+          "e2 象到 h5，一面沿 h5–g6–f7–e8 将军，一面让出 e 线。e1 车也同时将军。",
+          "黑王选择 f8。另一条合法逃线是 d8，两种解将都要移动王。",
+          "e1 车升到第八横线。h5 象保护 e8，黑王不能吃车。"
+        ]
+      },
+      {
+        "name": "另一应将 · Kd8",
+        "moves": [
+          "e2h5",
+          "e8d8",
+          "e1e8"
+        ],
+        "notes": [
+          "e2 象到 h5，一面沿 h5–g6–f7–e8 将军，一面让出 e 线。e1 车也同时将军。",
+          "Kd8 使王改到 d8。按新的王位重新确定收束点。",
+          "Re8# 后，e8 格车将军。对手无合法解将，达到同一限步目标。"
+        ]
+      }
+    ],
+    "source": {
+      "sourceId": "00bou",
+      "title": "Lichess 实战题 00bou · CC0",
+      "url": "https://lichess.org/training/00bou",
+      "gameUrl": "https://lichess.org/game/MIYxu2Dz/black#22",
+      "license": "CC0-1.0"
+    },
+    "accepted": [
+      "e2h5"
+    ],
+    "goal": "主线中找到双将，并在不同应对下于2着内将死。",
+    "topicEvidence": {
+      "ply": 0,
+      "king": "e8",
+      "checkers": [
+        {
+          "square": "e1",
+          "piece": "R"
+        },
+        {
+          "square": "h5",
+          "piece": "B"
+        }
+      ],
+      "legalReplies": [
+        "e8d8",
+        "e8f8"
+      ],
+      "mateIn": 2,
+      "verifiedLeaves": 2,
+      "nodes": 200
+    },
+    "proof": {
+      "tree": {
+        "e2h5": {
+          "e8f8": {
+            "e1e8": {}
+          },
+          "e8d8": {
+            "e1e8": {}
+          }
+        }
+      },
+      "maxMoves": 2
+    },
+    "answerBasis": "题解主线来自 Lichess；机制经规则复验，首着经完整原生 Stockfish 19 复核。"
+  },
+  {
+    "id": "tactic-00TJN",
+    "category": "tactic",
+    "topic": "双将",
+    "theme": "doubleCheck",
+    "title": "双将 · 先引王，再打开斜线",
+    "subtitle": "实战例 2 · 白先",
+    "description": "对手刚走 Bxb1。黑王在 g8，白车占 d5，白象在 a2。先算如何改变王的位置，再寻找同时亮出的两条攻击线。",
+    "fen": "r3r1k1/pp3pB1/2q3pp/3R4/8/P4Q2/BP3PPP/1b4K1 w - - 0 24",
+    "lines": [
+      {
+        "name": "实战题解",
+        "moves": [
+          "f3f7",
+          "g8f7",
+          "d5d7"
+        ],
+        "notes": [
+          "白后在 f7 吃兵将军。将黑王引到 f7，a2 象与 d5 车才有共同目标。",
+          "黑王吃后进入 f7。a2–f7 斜线上还隔着白方自己的 d5 车。",
+          "车从 d5 转 d7，沿第七横线将军，也打开 a2 象到 f7 的斜线。两线同时生效，黑王无路。"
+        ]
+      },
+      {
+        "name": "另一应将 · Kh7",
+        "moves": [
+          "f3f7",
+          "g8h7",
+          "g7f6"
+        ],
+        "notes": [
+          "白后在 f7 吃兵将军。将黑王引到 f7，a2 象与 d5 车才有共同目标。",
+          "Kh7 使王改到 h7。按新的王位重新确定收束点。",
+          "Bf6# 后，f7 格后将军。对手无合法解将，达到同一限步目标。"
+        ]
+      },
+      {
+        "name": "另一应将 · Kh7",
+        "moves": [
+          "f3f7",
+          "g8h7",
+          "g7e5"
+        ],
+        "notes": [
+          "白后在 f7 吃兵将军。将黑王引到 f7，a2 象与 d5 车才有共同目标。",
+          "Kh7 使王改到 h7。按新的王位重新确定收束点。",
+          "Be5# 后，f7 格后将军。对手无合法解将，达到同一限步目标。"
+        ]
+      },
+      {
+        "name": "另一应将 · Kh7",
+        "moves": [
+          "f3f7",
+          "g8h7",
+          "g7d4"
+        ],
+        "notes": [
+          "白后在 f7 吃兵将军。将黑王引到 f7，a2 象与 d5 车才有共同目标。",
+          "Kh7 使王改到 h7。按新的王位重新确定收束点。",
+          "Bd4# 后，f7 格后将军。对手无合法解将，达到同一限步目标。"
+        ]
+      },
+      {
+        "name": "另一应将 · Kh7",
+        "moves": [
+          "f3f7",
+          "g8h7",
+          "g7c3"
+        ],
+        "notes": [
+          "白后在 f7 吃兵将军。将黑王引到 f7，a2 象与 d5 车才有共同目标。",
+          "Kh7 使王改到 h7。按新的王位重新确定收束点。",
+          "Bc3# 后，f7 格后将军。对手无合法解将，达到同一限步目标。"
+        ]
+      }
+    ],
+    "source": {
+      "sourceId": "00TJN",
+      "title": "Lichess 实战题 00TJN · CC0",
+      "url": "https://lichess.org/training/00TJN",
+      "gameUrl": "https://lichess.org/game/G6iE2Sej/black#46",
+      "license": "CC0-1.0"
+    },
+    "accepted": [
+      "f3f7"
+    ],
+    "goal": "主线中找到双将，并在不同应对下于2着内将死。",
+    "topicEvidence": {
+      "ply": 2,
+      "king": "f7",
+      "checkers": [
+        {
+          "square": "a2",
+          "piece": "B"
+        },
+        {
+          "square": "d7",
+          "piece": "R"
+        }
+      ],
+      "legalReplies": [],
+      "mateIn": 2,
+      "verifiedLeaves": 5,
+      "nodes": 138
+    },
+    "proof": {
+      "tree": {
+        "f3f7": {
+          "g8h7": {
+            "g7f6": {},
+            "g7e5": {},
+            "g7d4": {},
+            "g7c3": {}
+          },
+          "g8f7": {
+            "d5d7": {}
+          }
+        }
+      },
+      "maxMoves": 2
+    },
+    "answerBasis": "题解主线来自 Lichess；机制经规则复验，首着经完整原生 Stockfish 19 复核。"
+  },
+  {
+    "id": "tactic-02zCV",
+    "category": "tactic",
+    "topic": "双将",
+    "theme": "doubleCheck",
+    "title": "双将 · 弃后腾开 h 线",
+    "subtitle": "实战例 3 · 黑先",
+    "description": "对手刚走 Ne4。白王停在 h1。黑 h3 兵挡住了 h8 车的路线，怎样借白棋的回吃把这枚兵带离 h 线？",
+    "fen": "r4k1r/1pp2pp1/1b1p1P2/pP6/P2PNnq1/1Q3N1p/5P2/R1B1RB1K b - - 1 21",
+    "lines": [
+      {
+        "name": "实战题解",
+        "moves": [
+          "g4g2",
+          "f1g2",
+          "h3g2",
+          "h1g1",
+          "h8h1"
+        ],
+        "notes": [
+          "黑后走入 g2 将军。g2 紧邻白王，也是 h3 兵能够斜吃的格子。",
+          "白象从 f1 吃后，g2 变成黑兵的吃子目标。",
+          "h3 兵斜吃到 g2，兵从 g2 将军，h8 车则沿腾开的 h 线同时将军。",
+          "白王只能由 h1 逃到 g1。黑兵在 g2 继续控制 h1。",
+          "黑车抵达 h1 将死。白王在 g1 不能吃掉受 g2 兵保护的车。"
+        ]
+      }
+    ],
+    "source": {
+      "sourceId": "02zCV",
+      "title": "Lichess 实战题 02zCV · CC0",
+      "url": "https://lichess.org/training/02zCV",
+      "gameUrl": "https://lichess.org/game/v38zZpfY#41",
+      "license": "CC0-1.0"
+    },
+    "accepted": [
+      "g4g2"
+    ],
+    "goal": "主线中找到双将，并在不同应对下于3着内将死。",
+    "topicEvidence": {
+      "ply": 2,
+      "king": "h1",
+      "checkers": [
+        {
+          "square": "g2",
+          "piece": "p"
+        },
+        {
+          "square": "h8",
+          "piece": "r"
+        }
+      ],
+      "legalReplies": [
+        "h1g1"
+      ],
+      "mateIn": 3,
+      "verifiedLeaves": 1,
+      "nodes": 5114
+    },
+    "proof": {
+      "tree": {
+        "g4g2": {
+          "f1g2": {
+            "h3g2": {
+              "h1g1": {
+                "h8h1": {}
+              }
+            }
+          }
+        }
+      },
+      "maxMoves": 3
+    },
+    "answerBasis": "题解主线来自 Lichess；机制经规则复验，首着经完整原生 Stockfish 19 复核。"
+  },
+  {
+    "id": "tactic-05bmj",
+    "category": "tactic",
+    "topic": "双将",
+    "theme": "doubleCheck",
+    "title": "双将 · 升变与车线同时到位",
+    "subtitle": "实战例 4 · 白先",
+    "description": "对手刚走 b1=Q。黑方刚刚升后，白方也有一枚兵接近底线。比较各升变子的攻击方向，并检查 g 线会发生什么变化。",
+    "fen": "R4bk1/5rP1/5pR1/8/2r5/p5P1/6K1/1q6 w - - 0 42",
+    "lines": [
+      {
+        "name": "实战题解",
+        "moves": [
+          "g7f8q",
+          "g8h7",
+          "f8f7"
+        ],
+        "notes": [
+          "g7 兵在 f8 吃象升后，新后沿第八横线将军。g7 腾空，g6 白车也沿 g 线将军。",
+          "黑王的唯一合法着是 Kh7。留意 f7 黑车以及新后的下一个攻击方向。",
+          "新后在 f7 吃车，横向将军。g6 车封住靠近它的逃格，形成将死。"
+        ]
+      },
+      {
+        "name": "另一收束 · Qg8#",
+        "moves": [
+          "g7f8q",
+          "g8h7",
+          "f8g8"
+        ],
+        "notes": [
+          "g7 兵在 f8 吃象升后，新后沿第八横线将军。g7 腾空，g6 白车也沿 g 线将军。",
+          "黑王的唯一合法着是 Kh7。留意 f7 黑车以及新后的下一个攻击方向。",
+          "Qg8# 后，g8 格后将军。对手无合法解将，达到同一限步目标。"
+        ]
+      },
+      {
+        "name": "另一收束 · Qh6#",
+        "moves": [
+          "g7f8q",
+          "g8h7",
+          "f8h6"
+        ],
+        "notes": [
+          "g7 兵在 f8 吃象升后，新后沿第八横线将军。g7 腾空，g6 白车也沿 g 线将军。",
+          "黑王的唯一合法着是 Kh7。留意 f7 黑车以及新后的下一个攻击方向。",
+          "Qh6# 后，h6 格后将军。对手无合法解将，达到同一限步目标。"
+        ]
+      },
+      {
+        "name": "另一收束 · Rh6#",
+        "moves": [
+          "g7f8q",
+          "g8h7",
+          "g6h6"
+        ],
+        "notes": [
+          "g7 兵在 f8 吃象升后，新后沿第八横线将军。g7 腾空，g6 白车也沿 g 线将军。",
+          "黑王的唯一合法着是 Kh7。留意 f7 黑车以及新后的下一个攻击方向。",
+          "Rh6# 后，h6 格车将军。对手无合法解将，达到同一限步目标。"
+        ]
+      }
+    ],
+    "source": {
+      "sourceId": "05bmj",
+      "title": "Lichess 实战题 05bmj · CC0",
+      "url": "https://lichess.org/training/05bmj",
+      "gameUrl": "https://lichess.org/game/aWfK0QI1/black#82",
+      "license": "CC0-1.0"
+    },
+    "accepted": [
+      "g7f8q"
+    ],
+    "goal": "主线中找到双将，并在不同应对下于2着内将死。",
+    "topicEvidence": {
+      "ply": 0,
+      "king": "g8",
+      "checkers": [
+        {
+          "square": "g6",
+          "piece": "R"
+        },
+        {
+          "square": "f8",
+          "piece": "Q"
+        }
+      ],
+      "legalReplies": [
+        "g8h7"
+      ],
+      "mateIn": 2,
+      "verifiedLeaves": 4,
+      "nodes": 180
+    },
+    "proof": {
+      "tree": {
+        "g7f8q": {
+          "g8h7": {
+            "f8g8": {},
+            "f8f7": {},
+            "f8h6": {},
+            "g6h6": {}
+          }
+        }
+      },
+      "maxMoves": 2
+    },
+    "answerBasis": "题解主线来自 Lichess；机制经规则复验，首着经完整原生 Stockfish 19 复核。"
+  },
+  {
+    "id": "tactic-038rm",
+    "category": "tactic",
+    "topic": "双将",
+    "theme": "doubleCheck",
+    "title": "双将 · 在被将时反以双将",
+    "subtitle": "实战例 5 · 黑先",
+    "description": "对手刚走 f3+。白方 f3+ 正将黑王。能否在解将的同一着取得先手，并让白方来不及照看 f4 马？",
+    "fen": "7r/p6p/1b3Q1p/8/2qn1Nk1/5P2/PP6/R4RK1 b - - 0 27",
+    "lines": [
+      {
+        "name": "实战题解",
+        "moves": [
+          "d4f3",
+          "g1h1",
+          "c4f4",
+          "f6f4",
+          "g4f4"
+        ],
+        "notes": [
+          "d4 马吃掉 f3 的将军兵，从 f3 攻击 g1 白王；d4 腾空，b6 象也沿长斜线将军。",
+          "白王走 h1。双将发生后，另外一着合法应将为 Kg2。",
+          "黑后从 c4 横吃 f4 马。g4 黑王保护 f4，即使白方换后也收不回轻子。",
+          "白后在 f4 回吃黑后并将军，试图简化局面。",
+          "黑王吃回 f4 白后。与题目起点相比，黑方净得一马一兵。"
+        ]
+      }
+    ],
+    "source": {
+      "sourceId": "038rm",
+      "title": "Lichess 实战题 038rm · CC0",
+      "url": "https://lichess.org/training/038rm",
+      "gameUrl": "https://lichess.org/game/ha6P9yhP#53",
+      "license": "CC0-1.0"
+    },
+    "accepted": [
+      "d4f3"
+    ],
+    "goal": "先摆脱被将，再以双将抢先手，算到换后后净得的子力。",
+    "topicEvidence": {
+      "ply": 0,
+      "king": "g1",
+      "checkers": [
+        {
+          "square": "f3",
+          "piece": "n"
+        },
+        {
+          "square": "b6",
+          "piece": "b"
+        }
+      ],
+      "legalReplies": [
+        "g1g2",
+        "g1h1"
+      ]
+    },
+    "answerBasis": "题解主线来自 Lichess；机制经规则复验，首着经完整原生 Stockfish 19 复核。"
+  },
+  {
+    "id": "tactic-00rAM",
+    "category": "tactic",
+    "topic": "过载",
+    "theme": "overloading",
+    "title": "过载 · 底线车的两项职责",
+    "subtitle": "实战例 1 · 黑先",
+    "description": "对手刚走 b4。白方刚推 b4。比较 d 线上的白象与 a1 白车，找出谁同时担负两个方向的防守。",
+    "fen": "3rr1k1/1p3pq1/p1n1b2p/2b3p1/QP6/P2BPNB1/5PPP/R2R2K1 b - - 0 20",
+    "lines": [
+      {
+        "name": "实战题解",
+        "moves": [
+          "d8d3",
+          "d1d3",
+          "g7a1"
+        ],
+        "notes": [
+          "黑车在 d3 吃象，向 d1 白车提出第一道难题。它在原位既护 d3 象，也沿底线护 a1 车。",
+          "若 d1 车上 d3 回吃，就放弃了沿第一横线保护 a1 的职责。 若守方改走，另可推演 21. Be5 Qh7 22. Rxd3 Qxd3。",
+          "黑后从 g7 沿长斜线吃 a1 车并将军。此时 a1 已没有白子直接保护。"
+        ]
+      }
+    ],
+    "source": {
+      "sourceId": "00rAM",
+      "title": "Lichess 实战题 00rAM · CC0",
+      "url": "https://lichess.org/training/00rAM",
+      "gameUrl": "https://lichess.org/game/tkkuVJDA#39",
+      "license": "CC0-1.0"
+    },
+    "accepted": [
+      "d8d3"
+    ],
+    "goal": "利用同一守子兼顾两项职责的局面，算到第二个目标被兑现。",
+    "topicEvidence": {
+      "defender": {
+        "square": "d1",
+        "piece": "R"
+      },
+      "firstTarget": {
+        "square": "d3",
+        "piece": "B"
+      },
+      "secondTarget": {
+        "square": "a1",
+        "piece": "R"
+      }
+    },
+    "answerBasis": "题解主线来自 Lichess；机制经规则复验，首着经完整原生 Stockfish 19 复核。"
+  },
+  {
+    "id": "tactic-0ClcP",
+    "category": "tactic",
+    "topic": "过载",
+    "theme": "overloading",
+    "title": "过载 · 让白后在两翼之间选择",
+    "subtitle": "实战例 2 · 黑先",
+    "description": "对手刚走 Bc5。白后在 c6，白王却在 g1。观察哪两枚白象接受这位守子的保护，计算带将的第一击。",
+    "fen": "3r1k2/2p2pp1/2Qb1n2/2B5/6q1/6P1/PP4Br/4RRK1 b - - 5 23",
+    "lines": [
+      {
+        "name": "实战题解",
+        "moves": [
+          "h2g2",
+          "c6g2",
+          "d6c5"
+        ],
+        "notes": [
+          "黑车从 h2 吃 g2 象并将军。c6 白后既斜护 g2，也沿 c 线护 c5 象。",
+          "若白后赴 g2 回吃，它与 c5 的联系中断。这里还要检查用王吃车是否安全。 若守方改走，另可推演 24. Kxg2 Qxg3+ 25. Kh1 Qh2#。",
+          "d6 黑象吃 c5 白象，又沿 c5–d4–e3–f2–g1 将军。黑车换到两象，黑方保持先手。"
+        ]
+      }
+    ],
+    "source": {
+      "sourceId": "0ClcP",
+      "title": "Lichess 实战题 0ClcP · CC0",
+      "url": "https://lichess.org/training/0ClcP",
+      "gameUrl": "https://lichess.org/game/dzab4hWN#45",
+      "license": "CC0-1.0"
+    },
+    "accepted": [
+      "h2g2"
+    ],
+    "goal": "利用同一守子兼顾两项职责的局面，算到第二个目标被兑现。",
+    "topicEvidence": {
+      "defender": {
+        "square": "c6",
+        "piece": "Q"
+      },
+      "firstTarget": {
+        "square": "g2",
+        "piece": "B"
+      },
+      "secondTarget": {
+        "square": "c5",
+        "piece": "B"
+      }
+    },
+    "answerBasis": "题解主线来自 Lichess；机制经规则复验，首着经完整原生 Stockfish 19 复核。"
+  },
+  {
+    "id": "tactic-0MeYe",
+    "category": "tactic",
+    "topic": "过载",
+    "theme": "overloading",
+    "title": "过载 · 攻底线前先把守车引开",
+    "subtitle": "实战例 3 · 白先",
+    "description": "对手刚走 Nxc3。黑方的车占据 a8、a3。若直接碰 a8，哪枚车能回防？算一条能够改变这项防守关系的中间着。",
+    "fen": "r5k1/5ppp/3qp3/1pNp4/3P4/r1n4P/3Q1PP1/R4RK1 w - - 0 26",
+    "lines": [
+      {
+        "name": "实战题解",
+        "moves": [
+          "d2c3",
+          "a3c3",
+          "a1a8",
+          "d6f8",
+          "a8f8"
+        ],
+        "notes": [
+          "白后吃掉 c3 马，暂时把后放到 a3 车的攻击范围。a3 车同时还是 a8 黑车的保护子。",
+          "若黑车横到 c3 吃后，它不再能沿 a 线守住 a8。 若守方改走，另可推演 26...Rxa1 27. Rxa1 Rxa1+ 28. Qxa1。",
+          "白车从 a1 贯穿 a 线，在 a8 吃车并将军；完成了对第二个目标的打击。",
+          "黑后在 f8 遮住第八横线。比较此时白车与黑后的相对位置。",
+          "白车在 f8 吃后将军。看似亏后的开头，经过两次带将的吃子收回了投入。"
+        ]
+      }
+    ],
+    "source": {
+      "sourceId": "0MeYe",
+      "title": "Lichess 实战题 0MeYe · CC0",
+      "url": "https://lichess.org/training/0MeYe",
+      "gameUrl": "https://lichess.org/game/YNn9oGXN/black#50",
+      "license": "CC0-1.0"
+    },
+    "accepted": [
+      "d2c3"
+    ],
+    "goal": "利用同一守子兼顾两项职责的局面，算到第二个目标被兑现。",
+    "topicEvidence": {
+      "defender": {
+        "square": "a3",
+        "piece": "r"
+      },
+      "firstTarget": {
+        "square": "c3",
+        "piece": "n"
+      },
+      "secondTarget": {
+        "square": "a8",
+        "piece": "r"
+      }
+    },
+    "answerBasis": "题解主线来自 Lichess；机制经规则复验，首着经完整原生 Stockfish 19 复核。"
+  },
+  {
+    "id": "tactic-0Uq8t",
+    "category": "tactic",
+    "topic": "过载",
+    "theme": "overloading",
+    "title": "过载 · 先将军，再收回被弃的后",
+    "subtitle": "实战例 4 · 白先",
+    "description": "对手刚走 g3。黑后在 g5，既联系 f5 象，也沿斜线联系 d8 车。算清白方若先弃后，究竟应先取哪枚子。",
+    "fen": "3r1k2/6p1/p7/5bq1/8/2P3p1/PPBR1Q2/2K5 w - - 0 31",
+    "lines": [
+      {
+        "name": "实战题解",
+        "moves": [
+          "f2f5",
+          "g5f5",
+          "d2d8",
+          "f8e7",
+          "c2f5"
+        ],
+        "notes": [
+          "白后在 f5 吃象将军。黑后若由 g5 收下它，就要放弃对 d8 车的远程保护。",
+          "黑后回吃到 f5。现在白 c2 象瞄着 f5 黑后，d2 白车则瞄着 d8 黑车。 若守方改走，另可推演 31...Ke8 32. Ba4+ Ke7 33. Qxg5+。",
+          "先走 Rxd8+。黑王必须应将，白方保留了下一手吃 f5 后的时间。",
+          "黑王走 e7，暂时化解底线将军，但 f5 黑后仍在 c2 象的斜线上。",
+          "白象吃掉 f5 黑后。先以带将的车着抢一个节奏，才能先后兑现两个目标。"
+        ]
+      }
+    ],
+    "source": {
+      "sourceId": "0Uq8t",
+      "title": "Lichess 实战题 0Uq8t · CC0",
+      "url": "https://lichess.org/training/0Uq8t",
+      "gameUrl": "https://lichess.org/game/RY1pr2mn/black#60",
+      "license": "CC0-1.0"
+    },
+    "accepted": [
+      "f2f5"
+    ],
+    "goal": "利用同一守子兼顾两项职责的局面，算到第二个目标被兑现。",
+    "topicEvidence": {
+      "defender": {
+        "square": "g5",
+        "piece": "q"
+      },
+      "firstTarget": {
+        "square": "f5",
+        "piece": "b"
+      },
+      "secondTarget": {
+        "square": "d8",
+        "piece": "r"
+      }
+    },
+    "answerBasis": "题解主线来自 Lichess；机制经规则复验，首着经完整原生 Stockfish 19 复核。"
+  },
+  {
+    "id": "tactic-0MxX5",
+    "category": "tactic",
+    "topic": "过载",
+    "theme": "overloading",
+    "title": "过载 · 用过载制造带将的马叉",
+    "subtitle": "实战例 5 · 黑先",
+    "description": "对手刚走 Ne3。白方 c2 后在两枚象之间来回照应。找出哪一枚象一旦失去后援，黑马会落在将军兼攻后的格子。",
+    "fen": "6k1/3r1pb1/4q1p1/2p1p3/p4nP1/PrBPN3/2Q1BP1R/2R3K1 b - - 11 35",
+    "lines": [
+      {
+        "name": "实战题解",
+        "moves": [
+          "b3c3",
+          "c2c3",
+          "f4e2"
+        ],
+        "notes": [
+          "黑车打掉 c3 象。c2 白后原本既护 c3，也横护 e2 象。",
+          "白后若在 c3 回吃车，e2 象就失去了唯一的直接保护。后本身还落到黑马可能攻击的格子。 若守方改走，另可推演 36. Bf1 Rxc2 37. Rxc2 Qd6。",
+          "f4 马在 e2 吃象，将 g1 白王，同时攻击 c3 白后和 c1 白车。过载在这里接上了马叉。"
+        ]
+      }
+    ],
+    "source": {
+      "sourceId": "0MxX5",
+      "title": "Lichess 实战题 0MxX5 · CC0",
+      "url": "https://lichess.org/training/0MxX5",
+      "gameUrl": "https://lichess.org/game/rBhjEXXY#69",
+      "license": "CC0-1.0"
+    },
+    "accepted": [
+      "b3c3"
+    ],
+    "goal": "利用同一守子兼顾两项职责的局面，算到第二个目标被兑现。",
+    "topicEvidence": {
+      "defender": {
+        "square": "c2",
+        "piece": "Q"
+      },
+      "firstTarget": {
+        "square": "c3",
+        "piece": "B"
+      },
+      "secondTarget": {
+        "square": "e2",
+        "piece": "B"
+      }
+    },
+    "answerBasis": "题解主线来自 Lichess；机制经规则复验，首着经完整原生 Stockfish 19 复核。"
+  }
+]
