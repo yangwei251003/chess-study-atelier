@@ -1,0 +1,264 @@
+[
+  {
+    "id": "scotch",
+    "name": "苏格兰弃兵 · 马克斯·朗格进攻",
+    "intro": "5...Bc5 把王象出到 c5，白方用 e5 赶马。黑方的 ...d5 也攻击 c4 象，连串吃子后白车沿 e 线将军。到 11.Nce4，白马既保护 f6 兵又攻击 c5 象，轮黑方设法化解。",
+    "moves": [
+      "e4",
+      "e5",
+      "Nf3",
+      "Nc6",
+      "d4",
+      "exd4",
+      "Bc4",
+      "Nf6",
+      "O-O",
+      "Bc5",
+      "e5",
+      "d5",
+      "exf6",
+      "dxc4",
+      "Re1+",
+      "Be6",
+      "Ng5",
+      "Qd5",
+      "Nc3",
+      "Qf5",
+      "Nce4"
+    ],
+    "source": {
+      "title": "Lichess 开局目录 · C56 · Max Lange Attack, Long Variation",
+      "url": "https://github.com/lichess-org/chess-openings/blob/48a8c0e733facfdc9a3723fe882e51ec28014074/c.tsv?plain=1#L971"
+    }
+  },
+  {
+    "id": "sicilian",
+    "name": "奈道尔夫 · 短易位后争夺 d5",
+    "intro": "6.Be2 为短易位腾出道路。黑方用 ...e5 获得空间，同时留下 d5 前哨。双方王安顿以后，白方判断哪匹马适合进入 d5，黑方决定何时用 ...b5 扩展后翼。",
+    "moves": [
+      "e4",
+      "c5",
+      "Nf3",
+      "d6",
+      "d4",
+      "cxd4",
+      "Nxd4",
+      "Nf6",
+      "Nc3",
+      "a6",
+      "Be2",
+      "e5",
+      "Nb3",
+      "Be7",
+      "O-O",
+      "O-O"
+    ],
+    "source": {
+      "title": "Lichess 开局目录 · B92 · Opocensky Variation, Traditional Line",
+      "url": "https://github.com/lichess-org/chess-openings/blob/48a8c0e733facfdc9a3723fe882e51ec28014074/b.tsv?plain=1#L767"
+    }
+  },
+  {
+    "id": "french",
+    "name": "塔拉什 · 黑方立即冲击中心",
+    "intro": "3...c5 让白方立即决定怎样处理 d4。白方先在 d5 交换，再以 dxc5 带走黑 c 兵。到 9.c3，黑方留下 d5 孤兵和活跃的子力，适合比较封锁兵与主动突破。",
+    "moves": [
+      "e4",
+      "e6",
+      "d4",
+      "d5",
+      "Nd2",
+      "c5",
+      "exd5",
+      "exd5",
+      "Ngf3",
+      "Nc6",
+      "Bb5",
+      "Bd6",
+      "dxc5",
+      "Bxc5",
+      "O-O",
+      "Ne7",
+      "c3"
+    ],
+    "source": {
+      "title": "Lichess 开局目录 · C09 · Tarrasch Variation, Open System, Main Line",
+      "url": "https://github.com/lichess-org/chess-openings/blob/48a8c0e733facfdc9a3723fe882e51ec28014074/c.tsv?plain=1#L96"
+    }
+  },
+  {
+    "id": "french",
+    "name": "古典防御 · 伯恩变例换掉中心兵",
+    "intro": "3...Nf6 攻击 e4，白方用 Bg5 把黑马钉在后前。黑方以 ...dxe4 释放中心，再用象回吃 f6。短易位后，白方可比较如何处理 f6 象，以及何时用 Bd3、O-O 完成出子。",
+    "moves": [
+      "e4",
+      "e6",
+      "d4",
+      "d5",
+      "Nc3",
+      "Nf6",
+      "Bg5",
+      "dxe4",
+      "Nxe4",
+      "Be7",
+      "Bxf6",
+      "Bxf6",
+      "Nf3",
+      "O-O"
+    ],
+    "source": {
+      "title": "Lichess 开局目录 · C13 · Burn Variation, Main Line",
+      "url": "https://github.com/lichess-org/chess-openings/blob/48a8c0e733facfdc9a3723fe882e51ec28014074/c.tsv?plain=1#L144"
+    }
+  },
+  {
+    "id": "caro",
+    "name": "推进变例 · 用王翼兵追赶白格象",
+    "intro": "4.Nc3 保护 e4 格并出子。黑方走 ...e6 后，g4 带先手赶象。随后 ...c5 立即攻击 d4。走到 h4 后，试比较继续追象的收益与白王还留在中心的代价。",
+    "moves": [
+      "e4",
+      "c6",
+      "d4",
+      "d5",
+      "e5",
+      "Bf5",
+      "Nc3",
+      "e6",
+      "g4",
+      "Bg6",
+      "Nge2",
+      "c5",
+      "h4"
+    ],
+    "source": {
+      "title": "Lichess 开局目录 · B12 · Van der Wiel Attack",
+      "url": "https://github.com/lichess-org/chess-openings/blob/48a8c0e733facfdc9a3723fe882e51ec28014074/b.tsv?plain=1#L306"
+    }
+  },
+  {
+    "id": "caro",
+    "name": "古典防御 · 长易位后的 h 兵",
+    "intro": "6.h4 和 8.h5 抢到空间，也把黑象赶回 h7。白方用 Bd3 兑掉这枚象，后在 d3 支援王翼。白方长易位后，判断该先用车争 d 线，还是利用 h5 兵压制黑王的落脚点。",
+    "moves": [
+      "e4",
+      "c6",
+      "d4",
+      "d5",
+      "Nc3",
+      "dxe4",
+      "Nxe4",
+      "Bf5",
+      "Ng3",
+      "Bg6",
+      "h4",
+      "h6",
+      "Nf3",
+      "Nd7",
+      "h5",
+      "Bh7",
+      "Bd3",
+      "Bxd3",
+      "Qxd3",
+      "e6",
+      "Bd2",
+      "Ngf6",
+      "O-O-O",
+      "Be7"
+    ],
+    "source": {
+      "title": "Lichess 开局目录 · B19 · Lobron System（第 4 回合转置）",
+      "url": "https://github.com/lichess-org/chess-openings/blob/48a8c0e733facfdc9a3723fe882e51ec28014074/b.tsv?plain=1#L371"
+    }
+  },
+  {
+    "id": "queens",
+    "name": "拒弃兵 · 卡尔斯巴德兵形",
+    "intro": "4.cxd5 exd5 使白方 c 兵和黑方 e 兵消失。走 Nge2 保留 f 兵推进的通道。两王短易位后，白方可以比较 f3-e4 的中心计划与 b4-b5 的少数兵进攻。",
+    "moves": [
+      "d4",
+      "d5",
+      "c4",
+      "e6",
+      "Nc3",
+      "Nf6",
+      "cxd5",
+      "exd5",
+      "Bg5",
+      "c6",
+      "e3",
+      "Be7",
+      "Bd3",
+      "Nbd7",
+      "Nge2",
+      "O-O",
+      "O-O",
+      "Re8",
+      "Qc2",
+      "Nf8"
+    ],
+    "source": {
+      "title": "Lichess 开局目录 · D36 · Exchange Variation, Reshevsky Variation",
+      "url": "https://github.com/lichess-org/chess-openings/blob/48a8c0e733facfdc9a3723fe882e51ec28014074/d.tsv?plain=1#L380"
+    }
+  },
+  {
+    "id": "queens",
+    "name": "接受弃兵 · 先用双兵占中心",
+    "intro": "3.e4 用两兵占住中心。黑方立即以 ...e5 冲击 d4，白象收回 c4 兵后，黑 e 兵深入 d4。白方先短易位，再比较拿回 d4 兵与用车占 e 线哪个更有先手。",
+    "moves": [
+      "d4",
+      "d5",
+      "c4",
+      "dxc4",
+      "e4",
+      "e5",
+      "Bxc4",
+      "exd4",
+      "Nf3",
+      "Nc6",
+      "O-O"
+    ],
+    "source": {
+      "title": "Lichess 开局目录 · D20 · Central Variation, McDonnell Defense, Somov Gambit",
+      "url": "https://github.com/lichess-org/chess-openings/blob/48a8c0e733facfdc9a3723fe882e51ec28014074/d.tsv?plain=1#L234"
+    }
+  },
+  {
+    "id": "indian",
+    "name": "王翼印度 · 封闭中心后的双翼竞速",
+    "intro": "8.d5 封住中心，黑马退到 e7 后可以配合 ...f5。白方把马调回 e1，让 f 兵支援 e4。当黑方推进 ...g5、白方打出 c5，可在同一局面比较两翼谁先打开线路。",
+    "moves": [
+      "d4",
+      "Nf6",
+      "c4",
+      "g6",
+      "Nc3",
+      "Bg7",
+      "e4",
+      "d6",
+      "Nf3",
+      "O-O",
+      "Be2",
+      "e5",
+      "O-O",
+      "Nc6",
+      "d5",
+      "Ne7",
+      "Ne1",
+      "Nd7",
+      "Be3",
+      "f5",
+      "f3",
+      "f4",
+      "Bf2",
+      "g5",
+      "Rc1",
+      "Ng6",
+      "c5"
+    ],
+    "source": {
+      "title": "Lichess 开局目录 · E98 · Classical System, Kozul Gambit",
+      "url": "https://github.com/lichess-org/chess-openings/blob/48a8c0e733facfdc9a3723fe882e51ec28014074/e.tsv?plain=1#L365"
+    }
+  }
+]
