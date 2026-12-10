@@ -1,0 +1,547 @@
+{
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "rate": "+9%",
+  "pitch": "+0Hz",
+  "clips": [
+    {
+      "id": "italian-threat",
+      "text": "黑方刚走 …Nf6。黑马从 f6 攻击 e4 的白兵。你打算先护住中心，还是借这个节奏反击？",
+      "file": "italian-threat-5a4e7ea938.mp3",
+      "seconds": 9.672
+    },
+    {
+      "id": "italian-goal",
+      "text": "辨认对手的威胁，选择出子、护兵或反击中心的时机。",
+      "file": "italian-goal-93bad6ca6e.mp3",
+      "seconds": 5.16
+    },
+    {
+      "id": "italian-line-1",
+      "text": "d3 支撑 e4 兵，同时打开 c1 象的斜线。完成易位后再准备中心推进。",
+      "file": "italian-line-1-7c4f0569f8.mp3",
+      "seconds": 7.8
+    },
+    {
+      "id": "italian-line-1-ply-1",
+      "text": "白方两步推进王兵，占住 e4，也为王翼象腾出了通道。",
+      "file": "italian-line-1-ply-1-701e316af2.mp3",
+      "seconds": 5.304
+    },
+    {
+      "id": "italian-line-1-ply-2",
+      "text": "黑方对称占住 e5。双方的中心兵相互顶住，下一步要靠子力来争夺中心。",
+      "file": "italian-line-1-ply-2-0dce40b281.mp3",
+      "seconds": 7.104
+    },
+    {
+      "id": "italian-line-1-ply-3",
+      "text": "白马到 f3，直接攻击 e5 兵，同时为王翼易位腾出一格。",
+      "file": "italian-line-1-ply-3-257f30f8f0.mp3",
+      "seconds": 5.64
+    },
+    {
+      "id": "italian-line-1-ply-4",
+      "text": "黑马到 c6，出子时顺便保护 e5。现在如果白马直接吃兵，黑马就能回吃。",
+      "file": "italian-line-1-ply-4-99a6582ef2.mp3",
+      "seconds": 7.416
+    },
+    {
+      "id": "italian-line-1-ply-5",
+      "text": "白象到 c4，沿斜线看住 f7。先记住这条线，再看黑方用马还是象出子。",
+      "file": "italian-line-1-ply-5-9dba1e761d.mp3",
+      "seconds": 7.392
+    },
+    {
+      "id": "italian-line-1-ply-6",
+      "text": "黑马到 f6，立即攻击 e4 白兵。白方可以补防，也可以先制造威胁，让黑方应对。",
+      "file": "italian-line-1-ply-6-f922a5cf21.mp3",
+      "seconds": 7.944
+    },
+    {
+      "id": "italian-line-1-ply-7",
+      "text": "白方走 d3，d 兵保护 e4，也打开了 c1 象的斜线。先稳住中心，再寻找推进时机。",
+      "file": "italian-line-1-ply-7-cf652308cc.mp3",
+      "seconds": 8.328
+    },
+    {
+      "id": "italian-line-1-ply-8",
+      "text": "黑象到 c5，投入对 f2 的争夺。白方已保护 e4，现在有时间先安置自己的王。",
+      "file": "italian-line-1-ply-8-38163de63a.mp3",
+      "seconds": 7.728
+    },
+    {
+      "id": "italian-line-1-ply-9",
+      "text": "白方短易位，王离开中心，车也可以由 f1 转到 e1 支援中心。",
+      "file": "italian-line-1-ply-9-940bb16534.mp3",
+      "seconds": 6.336
+    },
+    {
+      "id": "italian-line-1-ply-10",
+      "text": "黑方走 d6，为 e5 再添保护，并为 c8 象打开斜线。中心暂时维持封闭。",
+      "file": "italian-line-1-ply-10-223aceb362.mp3",
+      "seconds": 7.776
+    },
+    {
+      "id": "italian-line-1-ply-11",
+      "text": "白方走 c3，为未来的 d4 准备兵力支持。但 c3 被占后，b1 马需要另找出路。",
+      "file": "italian-line-1-ply-11-5fe4c41f99.mp3",
+      "seconds": 8.376
+    },
+    {
+      "id": "italian-line-1-ply-12",
+      "text": "黑方也短易位。两王都已安置，接下来要比较中心突破前双方的子力协调。",
+      "file": "italian-line-1-ply-12-abf0ca9aa4.mp3",
+      "seconds": 7.152
+    },
+    {
+      "id": "italian-line-1-ply-13",
+      "text": "白车到 e1，从后面支援 e4 兵。以后 d 兵前进时，这份保护就更重要。",
+      "file": "italian-line-1-ply-13-5addbca056.mp3",
+      "seconds": 7.08
+    },
+    {
+      "id": "italian-line-1-ply-14",
+      "text": "黑方推进 a 兵，给 c5 象留下 a7 退路。现在可以比较白方立即冲击中心与继续调马的区别。",
+      "file": "italian-line-1-ply-14-d07c302b55.mp3",
+      "seconds": 9.168
+    },
+    {
+      "id": "italian-line-2",
+      "text": "以 d4 挑战黑方 e5 兵，争取用中心线上的先手补偿物质。核对黑方吃兵后的强制着。",
+      "file": "italian-line-2-74212aba84.mp3",
+      "seconds": 8.592
+    },
+    {
+      "id": "italian-line-2-ply-7",
+      "text": "白方立刻走 d4，攻击 e5。与其直接保护 e4，白方选择先迫使黑方作出中心决定。",
+      "file": "italian-line-2-ply-7-6c5e341c04.mp3",
+      "seconds": 8.232
+    },
+    {
+      "id": "italian-line-2-ply-8",
+      "text": "黑方用 e 兵吃到 d4，换掉进攻它的白兵。黑马仍然盯着 e4。",
+      "file": "italian-line-2-ply-8-5f1bf0e728.mp3",
+      "seconds": 5.904
+    },
+    {
+      "id": "italian-line-2-ply-9",
+      "text": "白方短易位，暂时把 e4 兵留给黑马。白车到 f1 后可以很快利用 e 线。",
+      "file": "italian-line-2-ply-9-881e56b039.mp3",
+      "seconds": 7.32
+    },
+    {
+      "id": "italian-line-2-ply-10",
+      "text": "黑马吃掉 e4 兵，离开 f6。黑王仍在 e8，白方可以用车争取一个节奏。",
+      "file": "italian-line-2-ply-10-3ddedb7828.mp3",
+      "seconds": 7.344
+    },
+    {
+      "id": "italian-line-2-ply-11",
+      "text": "白车到 e1 攻击黑马。黑马身后是本方王，黑方需要同时处理钉住和中心压力。",
+      "file": "italian-line-2-ply-11-a336a3fe1a.mp3",
+      "seconds": 7.704
+    },
+    {
+      "id": "italian-line-2-ply-12",
+      "text": "黑方走 d5。这个兵既保护 e4 马，又攻击 c4 白象，逼白方作出回应。",
+      "file": "italian-line-2-ply-12-70d2b777a2.mp3",
+      "seconds": 7.56
+    },
+    {
+      "id": "italian-line-2-ply-13",
+      "text": "白象吃掉 d5 兵，拆掉黑马的兵保护。注意黑后仍能沿 d 线回吃。",
+      "file": "italian-line-2-ply-13-3a1860b5a7.mp3",
+      "seconds": 6.768
+    },
+    {
+      "id": "italian-line-2-ply-14",
+      "text": "黑后吃回 d5 白象，再次保护 e4 马。但后在中心，也可能成为白方发展子力的目标。",
+      "file": "italian-line-2-ply-14-53330abc06.mp3",
+      "seconds": 8.76
+    },
+    {
+      "id": "italian-line-2-ply-15",
+      "text": "白方出马到 c3，同时攻击 d5 后与 e4 马。请先算黑后的应着，再判断这次先手值多少。",
+      "file": "italian-line-2-ply-15-ae76b4fd60.mp3",
+      "seconds": 8.808
+    },
+    {
+      "id": "italian-line-3",
+      "text": "黑象先到 c5。白方用 c3 支持 d4，黑方可用将军争取兑子和出子时间。",
+      "file": "italian-line-3-bc84aebcb5.mp3",
+      "seconds": 7.752
+    },
+    {
+      "id": "italian-line-3-ply-6",
+      "text": "黑象到 c5，开始瞄准 f2。黑方这一步还没有用马攻击 e4，白方可以安排自己的中心推进。",
+      "file": "italian-line-3-ply-6-57f13f8f72.mp3",
+      "seconds": 8.64
+    },
+    {
+      "id": "italian-line-3-ply-7",
+      "text": "白方先走 c3，准备以 d4 冲击 e5。换兵后，c 兵有机会回吃到 d4，维持双兵中心。",
+      "file": "italian-line-3-ply-7-e9737b06dc.mp3",
+      "seconds": 8.616
+    },
+    {
+      "id": "italian-line-3-ply-8",
+      "text": "黑马到 f6 攻击 e4。白方已经准备好 c3 兵，可以用中心推进来应对。",
+      "file": "italian-line-3-ply-8-3691983e58.mp3",
+      "seconds": 7.296
+    },
+    {
+      "id": "italian-line-3-ply-9",
+      "text": "白方推进 d4，同时攻击 c5 象与 e5 兵。注意双方接下来的吃子次序。",
+      "file": "italian-line-3-ply-9-5443f18e96.mp3",
+      "seconds": 7.272
+    },
+    {
+      "id": "italian-line-3-ply-10",
+      "text": "黑方用 e 兵吃掉 d4 兵，先消除对 c5 象的攻击。",
+      "file": "italian-line-3-ply-10-b6a0c7b213.mp3",
+      "seconds": 5.184
+    },
+    {
+      "id": "italian-line-3-ply-11",
+      "text": "白方 c 兵吃回 d4，重新攻击 c5 象，建立 d4、e4 两个中心兵。",
+      "file": "italian-line-3-ply-11-3fea19f2fb.mp3",
+      "seconds": 6.888
+    },
+    {
+      "id": "italian-line-3-ply-12",
+      "text": "黑象退到 b4，同时将军。c3 和 d2 都已腾空，使这条斜线突然畅通。",
+      "file": "italian-line-3-ply-12-cfad243154.mp3",
+      "seconds": 7.44
+    },
+    {
+      "id": "italian-line-3-ply-13",
+      "text": "白方用 c1 象走到 d2 挡将，也顺势出动了一个新子。",
+      "file": "italian-line-3-ply-13-d525530e43.mp3",
+      "seconds": 5.256
+    },
+    {
+      "id": "italian-line-3-ply-14",
+      "text": "黑象吃掉 d2 白象，继续将军，迫使白方先处理王的安全。",
+      "file": "italian-line-3-ply-14-7217272b38.mp3",
+      "seconds": 5.712
+    },
+    {
+      "id": "italian-line-3-ply-15",
+      "text": "白方用 b1 马吃回 d2。它在解将的同时完成出动，接下来要留意 e4 兵的防守。",
+      "file": "italian-line-3-ply-15-2a5f76ed9b.mp3",
+      "seconds": 8.064
+    },
+    {
+      "id": "italian-line-4",
+      "text": "白马与白象共同瞄准 f7。黑方以中心反击换取主动，白方需要计算后续先手。",
+      "file": "italian-line-4-32a1205a3c.mp3",
+      "seconds": 7.824
+    },
+    {
+      "id": "italian-line-4-ply-7",
+      "text": "白马跳到 g5，与 c4 象共同瞄准 f7。黑方需要马上改变这条攻击线。",
+      "file": "italian-line-4-ply-7-0b3d07d4f3.mp3",
+      "seconds": 7.272
+    },
+    {
+      "id": "italian-line-4-ply-8",
+      "text": "黑方推进 d5，阻断 c4 象通往 f7 的斜线，同时攻击白象，以中心反击王翼进攻。",
+      "file": "italian-line-4-ply-8-5c62a0fbe7.mp3",
+      "seconds": 8.28
+    },
+    {
+      "id": "italian-line-4-ply-9",
+      "text": "白方 e 兵吃到 d5。中心兵被换掉，但白方自己的 d5 兵也挡在 c4 象前面。",
+      "file": "italian-line-4-ply-9-2ca13cfd40.mp3",
+      "seconds": 7.704
+    },
+    {
+      "id": "italian-line-4-ply-10",
+      "text": "黑方 c6 马跳到 a5，从侧面攻击 c4 象。白象现在可以考虑带将军离开。",
+      "file": "italian-line-4-ply-10-5349e77771.mp3",
+      "seconds": 7.848
+    },
+    {
+      "id": "italian-line-4-ply-11",
+      "text": "白象转到 b5 将军。由于 c6 马已经离开，这条斜线一直通到 e8 王。",
+      "file": "italian-line-4-ply-11-824a566b90.mp3",
+      "seconds": 7.296
+    },
+    {
+      "id": "italian-line-4-ply-12",
+      "text": "黑方用 c6 兵挡将，同时反攻 b5 象。黑方愿意让兵形改变，以争取出子节奏。",
+      "file": "italian-line-4-ply-12-42d36d9b1c.mp3",
+      "seconds": 8.016
+    },
+    {
+      "id": "italian-line-4-ply-13",
+      "text": "白方 d5 兵吃到 c6，消除对 b5 象的兵攻，接下来要算黑方的回吃。",
+      "file": "italian-line-4-ply-13-9228160c0f.mp3",
+      "seconds": 6.72
+    },
+    {
+      "id": "italian-line-4-ply-14",
+      "text": "黑方 b 兵吃回 c6，再次攻击 b5 象。白方多兵，黑方得到节奏和半开放的 b 线。",
+      "file": "italian-line-4-ply-14-9be9e56fe9.mp3",
+      "seconds": 8.184
+    },
+    {
+      "id": "italian-line-5",
+      "text": "先保护白王并保留兵形弹性。判断何时 d4 比多走一步准备着更迫切。",
+      "file": "italian-line-5-f3eb2c1cd3.mp3",
+      "seconds": 7.152
+    },
+    {
+      "id": "italian-line-5-ply-7",
+      "text": "白方走 d3，先稳住 e4，暂时保留中心张力。白方可以在王安全之后再准备 d4。",
+      "file": "italian-line-5-ply-7-cac37f3220.mp3",
+      "seconds": 7.752
+    },
+    {
+      "id": "italian-line-5-ply-8",
+      "text": "黑马走到 f6 攻击 e4，但 d3 白兵已经提供保护，白方不必为这次攻击再多走一着。",
+      "file": "italian-line-5-ply-8-1174aa0c89.mp3",
+      "seconds": 8.16
+    },
+    {
+      "id": "italian-line-5-ply-10",
+      "text": "黑方也完成短易位。两边王翼都已安置，中心兵何时推进，开始影响整盘棋的方向。",
+      "file": "italian-line-5-ply-10-2ac6045bf7.mp3",
+      "seconds": 7.776
+    },
+    {
+      "id": "italian-line-5-ply-11",
+      "text": "白方推进 c3，给 d4 增加支持，如果白象退到 b3，以后还可转到腾空的 c2。",
+      "file": "italian-line-5-ply-11-3f801755d3.mp3",
+      "seconds": 7.656
+    },
+    {
+      "id": "italian-line-5-ply-12",
+      "text": "黑方走 d6 巩固 e5，并打开 c8 象的斜线。白方需要判断中心交换会让哪一方出子更顺。",
+      "file": "italian-line-5-ply-12-bb4866da5b.mp3",
+      "seconds": 8.76
+    },
+    {
+      "id": "spanish-goal",
+      "text": "围绕 e5 兵的守卫者，比较保留象对和主动交换。",
+      "file": "spanish-goal-20f8e00207.mp3",
+      "seconds": 4.872
+    },
+    {
+      "id": "spanish-line-1",
+      "text": "象退到 a4 保持牵制的可能，白车走 e1 后为中心兵提供后援。",
+      "file": "spanish-line-1-f3d1efc0eb.mp3",
+      "seconds": 6.216
+    },
+    {
+      "id": "spanish-line-2",
+      "text": "白方造成重兵，黑方获得双象和开放线路；比较进入残局的代价。",
+      "file": "spanish-line-2-afdb472eb6.mp3",
+      "seconds": 6.096
+    },
+    {
+      "id": "spanish-line-3",
+      "text": "黑方王失去易位权但后已换掉，进入以兵形和双象为中心的中局。",
+      "file": "spanish-line-3-3d3935f291.mp3",
+      "seconds": 6.0
+    },
+    {
+      "id": "spanish-line-4",
+      "text": "保住中心兵，先完成出子，再决定是否打开中心。",
+      "file": "spanish-line-4-2dab0e5783.mp3",
+      "seconds": 4.752
+    },
+    {
+      "id": "scotch-goal",
+      "text": "用早一步 d4 打开中心，练中心换兵后的子力协调。",
+      "file": "scotch-goal-b682b0473b.mp3",
+      "seconds": 4.992
+    },
+    {
+      "id": "scotch-line-1",
+      "text": "黑象压住 d4，白象支援后，黑后可从 f6 增援威胁。",
+      "file": "scotch-line-1-96d1b2a650.mp3",
+      "seconds": 5.736
+    },
+    {
+      "id": "scotch-line-2",
+      "text": "白方以推进 e5 抢空间，黑方依托中心线路展开反击。",
+      "file": "scotch-line-2-b2987699ef.mp3",
+      "seconds": 5.328
+    },
+    {
+      "id": "scotch-line-3",
+      "text": "白象先出动，形成与意大利开局相通的局面。",
+      "file": "scotch-line-3-2c72f386a7.mp3",
+      "seconds": 4.32
+    },
+    {
+      "id": "scotch-line-4",
+      "text": "白后居中，黑方争取带先手出子。",
+      "file": "scotch-line-4-f7c9aa54ce.mp3",
+      "seconds": 3.504
+    },
+    {
+      "id": "sicilian-goal",
+      "text": "黑方从侧翼攻击 d4，比较开放中心与准备 c3 的节奏。",
+      "file": "sicilian-goal-447f6ef258.mp3",
+      "seconds": 5.496
+    },
+    {
+      "id": "sicilian-line-1",
+      "text": "半开放 c 线为黑车提供目标；白方保有空间和较快出子的机会。",
+      "file": "sicilian-line-1-dbebfcb11c.mp3",
+      "seconds": 6.072
+    },
+    {
+      "id": "sicilian-line-2",
+      "text": "白方准备双兵中心。黑方先冲击 e4，白方比较用兵推进还是换兵。",
+      "file": "sicilian-line-2-cad0f90aa0.mp3",
+      "seconds": 6.648
+    },
+    {
+      "id": "sicilian-line-3",
+      "text": "白中心获得空间，黑马反复攻击中心链根。",
+      "file": "sicilian-line-3-9bfec5e4f4.mp3",
+      "seconds": 4.224
+    },
+    {
+      "id": "sicilian-line-4",
+      "text": "双方先做侧翼象，白方在王翼推进前应保护中心。",
+      "file": "sicilian-line-4-76d89cb7d0.mp3",
+      "seconds": 4.92
+    },
+    {
+      "id": "french-goal",
+      "text": "认清兵链的基点，判断换兵、推进或支援。",
+      "file": "french-goal-8315fecf2e.mp3",
+      "seconds": 4.248
+    },
+    {
+      "id": "french-line-1",
+      "text": "白方占有空间。黑方冲击 d4 兵链基点，后从 b6 加压。",
+      "file": "french-line-1-4fe7a138d7.mp3",
+      "seconds": 6.216
+    },
+    {
+      "id": "french-line-2",
+      "text": "对称兵形下，开放 e 线和轻子位置决定主动权。",
+      "file": "french-line-2-58c3100f6b.mp3",
+      "seconds": 4.608
+    },
+    {
+      "id": "french-line-3",
+      "text": "马从 d2 出动，白方保留 c 兵支援中心。",
+      "file": "french-line-3-51cc2abaf7.mp3",
+      "seconds": 4.176
+    },
+    {
+      "id": "french-line-4",
+      "text": "黑方改变白兵结构，白方以空间和双象寻求主动。",
+      "file": "french-line-4-9c9dde3619.mp3",
+      "seconds": 4.776
+    },
+    {
+      "id": "caro-goal",
+      "text": "黑方以 c6 支持 d5，练兵形变化和白格象的发展。",
+      "file": "caro-goal-021bd0806a.mp3",
+      "seconds": 5.232
+    },
+    {
+      "id": "caro-line-1",
+      "text": "黑象先走到兵链外，再用 c5 冲击白方中心。",
+      "file": "caro-line-1-a971ddc79a.mp3",
+      "seconds": 4.512
+    },
+    {
+      "id": "caro-line-2",
+      "text": "黑象受到白马与 h 兵追赶，注意王翼兵格的交换。",
+      "file": "caro-line-2-363b379cb8.mp3",
+      "seconds": 4.68
+    },
+    {
+      "id": "caro-line-3",
+      "text": "白方保留中心 d 兵并快速出子，黑方沿 c 线寻找空间。",
+      "file": "caro-line-3-77869e2bcf.mp3",
+      "seconds": 5.304
+    },
+    {
+      "id": "caro-line-4",
+      "text": "c4 冲击黑 d 兵，考察孤后兵的活动性。",
+      "file": "caro-line-4-feb552a48a.mp3",
+      "seconds": 4.176
+    },
+    {
+      "id": "queens-goal",
+      "text": "以 c 兵引走守卫中央的黑兵，观察黑方选择固守还是接受。",
+      "file": "queens-goal-d7d18d3895.mp3",
+      "seconds": 5.496
+    },
+    {
+      "id": "queens-line-1",
+      "text": "黑方支撑 d5，白方尽早把黑格象出动到兵链外。",
+      "file": "queens-line-1-0d1eaacee0.mp3",
+      "seconds": 4.752
+    },
+    {
+      "id": "queens-line-2",
+      "text": "白象取回 c4 兵，黑方立即用 c5 还击白中心。",
+      "file": "queens-line-2-b925c5f9aa.mp3",
+      "seconds": 5.064
+    },
+    {
+      "id": "queens-line-3",
+      "text": "黑方以 c6 支持 d5，轻子可以在 e 兵出动前发展。",
+      "file": "queens-line-3-b6da4bdd1d.mp3",
+      "seconds": 4.968
+    },
+    {
+      "id": "queens-line-4",
+      "text": "白方选择伦敦结构，黑方及时以 c5 挑战 d4。",
+      "file": "queens-line-4-c8a9f17730.mp3",
+      "seconds": 4.728
+    },
+    {
+      "id": "indian-goal",
+      "text": "白方占据中心后，判断黑方将从何处冲击。",
+      "file": "indian-goal-95dd9778c5.mp3",
+      "seconds": 4.2
+    },
+    {
+      "id": "indian-line-1",
+      "text": "白方兵在中心并排，黑方以 e5 决定中心接触点。",
+      "file": "indian-line-1-01bf7c59e7.mp3",
+      "seconds": 4.92
+    },
+    {
+      "id": "indian-line-2",
+      "text": "黑象钉住 c3 马；白方比较双象、重兵与中心控制。",
+      "file": "indian-line-2-3f3b8bee3f.mp3",
+      "seconds": 5.376
+    },
+    {
+      "id": "indian-line-3",
+      "text": "黑象从 a6 对 c4 施压，白方用 b3 增援。",
+      "file": "indian-line-3-a227ae6523.mp3",
+      "seconds": 5.112
+    },
+    {
+      "id": "indian-line-4",
+      "text": "黑方让白方建立兵中心，随后以远射象和兵突破攻击它。",
+      "file": "indian-line-4-90e7816ff5.mp3",
+      "seconds": 5.304
+    },
+    {
+      "id": "free-thought",
+      "text": "先检查双方的将军、吃子和直接威胁。需要比较续着时，可以让本机教练计算当前局面。",
+      "file": "free-thought-7f44c09032.mp3",
+      "seconds": 8.328
+    },
+    {
+      "id": "observe-and-try",
+      "text": "观察对方上一步怎样改变了局面，再试走你的应法。",
+      "file": "observe-and-try-b82ac8e1c7.mp3",
+      "seconds": 4.488
+    }
+  ]
+}
