@@ -13,13 +13,16 @@ export function playUci(game, text) {
 }
 
 // Keep the repetition context when the caller has it. A standalone FEN cannot supply it.
-export function rootCommand(fen, rootFen, history) {
-  if (!history?.length) return 'position fen ' + new Chess(fen).fen()
+export function rootPosition(fen, rootFen, history) {
+  if (!history?.length) {
+    const board = new Chess(fen)
+    return {board, command:'position fen ' + board.fen()}
+  }
   const game = new Chess(rootFen || DEFAULT_POSITION)
   const start = game.fen()
   for (const text of history) playUci(game, text)
   if (game.fen() !== new Chess(fen).fen()) throw new Error('局面和历史着序不一致')
-  return 'position fen ' + start + ' moves ' + history.join(' ')
+  return {board:game, command:'position fen ' + start + ' moves ' + history.join(' ')}
 }
 
 function activity(piece, square) {
@@ -112,7 +115,17 @@ export function explain(fen, pv) {
 
 export function quickAnalysis(fen) {
   const game=new Chess(fen)
+  if (game.isGameOver()) return terminalResult(game)
   const first=cheap(game), line=first?[uci(first)]:[]
   if(first){playUci(game,line[0]);const second=cheap(game);if(second)line.push(uci(second))}
   return {move:line[0]||'',pv:line,depth:first?1:0,score:null,source:first?'本机快速候选':'终局',explanation:first?explain(fen,line):'此局面没有合法着。',replyLines:[],alternatives:[]}
+}
+
+export function terminalResult(board) {
+  const mate=board.isCheckmate()
+  const reason=mate?'当前局面已将死。':board.isThreefoldRepetition()?'相同局面已出现三次。':
+    board.isStalemate()?'轮到走棋的一方未被将军，但没有合法着，形成逼和。':
+    board.isInsufficientMaterial()?'现有子力不足以将死。':'当前局面已和棋。'
+  return {move:'',pv:[],depth:0,score:mate?null:0,...(mate?{winner:other(board.turn())}:{}),
+    source:'终局',explanation:reason,replyLines:[],alternatives:[]}
 }

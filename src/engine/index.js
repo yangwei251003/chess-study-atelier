@@ -1,5 +1,5 @@
 import { Chess } from 'chess.js'
-import { explain, playUci, quickAnalysis, rootCommand, verifiedMoves } from './coach.js'
+import { explain, playUci, quickAnalysis, rootPosition, terminalResult, verifiedMoves } from './coach.js'
 import { borrowEngine, subscribe } from './worker-client.js'
 export { quickAnalysis } from './coach.js'
 export { warmEngine, isEngineReady, releaseEngine } from './worker-client.js'
@@ -82,14 +82,12 @@ function along(command,move) {return command + (command.includes(' moves ') ? ' 
 function detail(fen,row) {return {...row,explanation:explain(fen,row.pv)}}
 
 async function run(fen, opts, signal) {
-  const board = new Chess(fen)
-  const position = rootCommand(fen,opts.rootFen,opts.history)
+  const {board,command:position} = rootPosition(fen,opts.rootFen,opts.history)
+  const moverSign = board.turn()==='w' ? 1 : -1
   const subscribeOff = subscribe(opts.onStatus)
   const status = text => {try {opts.onStatus?.(text)} catch {}}
   try {
-    if (board.isGameOver()) return {move:'',pv:[],depth:0,score:board.isCheckmate()?null:0,
-      ...(board.isCheckmate()?{winner:board.turn()==='w'?'b':'w'}:{}),source:'终局',
-      explanation:board.isCheckmate()?'当前局面已将死。':'当前局面已和棋。',replyLines:[],alternatives:[]}
+    if (board.isGameOver()) return terminalResult(board)
     let engine
     try {engine=await withSignal(borrowEngine(),signal)}
     catch(error) {
@@ -123,7 +121,7 @@ async function run(fen, opts, signal) {
         status('在相同条件下比较实战着')
         const pair=await search(engine,position,fen,Math.max(80,pairBudget),2,signal,[primary.move,compareMove])
         const best=pair.find(row=>row.move===primary.move),played=pair.find(row=>row.move===compareMove)
-        const loss=best?.score!=null && played?.score!=null ? Math.round((best.score-played.score)*(board.turn()==='b'?1:-1)*100)/100 : null
+        const loss=best?.score!=null && played?.score!=null ? Math.round((best.score-played.score)*moverSign*100)/100 : null
         result.comparison={best:primary.move,played:compareMove,depth:Math.min(...pair.map(row=>row.depth)),
           lines:pair.map(row=>detail(fen,row)),loss,explanation:played?explain(fen,played.pv):'这次短搜索尚未给出实战着的完整比较。'}
       }
