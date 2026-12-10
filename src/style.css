@@ -1,3 +1,14 @@
+.voice-storage {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  align-items: center;
+  margin-top: 13px;
+}
+.voice-storage small {
+  color: var(--muted);
+  width: 100%;
+}
 .mobile-collapse {
   display: none;
 }

@@ -179,6 +179,7 @@ function prefs() {
       .join("") +
       (audio.offlineInfo
         ? '<div class="voice-storage">' +
+          btn("voice-demo", "volume-2", "试听晓晓", "outline") +
           btn("voice-pack", "headphones", "保存微软晓晓离线语音", "outline") +
           '<small id="voice-space" role="status"></small></div>'
         : ""),
@@ -459,6 +460,16 @@ async function click(e) {
   }
   if (id === "settings" || id === "board-prefs") return prefs();
   if (id === "music") return music();
+  if (id === "voice-demo") {
+    if (!audio.state.voice) {
+      audio.setVoice(true);
+      const toggle = document.querySelector('[data-pref="voice"]');
+      if (toggle) toggle.checked = true;
+    }
+    const ok = await audio.speak("", "italian-threat");
+    if (!ok) toast("试听未能开始，请重新点击。");
+    return;
+  }
   if (id === "voice-pack") {
     b.disabled = true;
     const out = el("voice-space");

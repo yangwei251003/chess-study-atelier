@@ -14,4 +14,6 @@
 | 学习计划 | 修改时长、换题、完成与历史补卡；两个账户配对后的后台同步见 [双端验证](sync-verification.md) |
 | 离线 | 首次在线加载完成后，断网刷新能恢复棋局，仍能打开专题和棋谱。设备需事先缓存引擎和离线录音包才能在断网时使用相应资源 |
 
-可在仓库根运行 `npm run validate`、`node scripts/exercises/verify-web.cjs` 及 `node scripts/extra-tactics/verify.cjs` 复查教材。设备侧时延取决于 CPU、温度和浏览器后台调度。移动端测试覆盖 390 像素触屏布局和 WebKit，无连接的实体手机可供本轮试听、散热及续航测试。
+可在仓库根运行 `npm run validate`、`node scripts/exercises/verify-web.cjs` 及 `node scripts/extra-tactics/verify.cjs` 复查教材。使用 390 像素宽、150 毫秒网络延迟、350,000 字节/秒下行的 Chromium 模拟环境，本机生产站单次冷开至可点棋格为 1.09 秒，首课指导可试演，未见横向溢出。32 个引擎样本的 650 毫秒档实测 P95 为 660 毫秒。语音索引共 582 段录音，另有一个微软词片音轨，583 个文件全部离线保存后可读出新局面的三着续变。[动画与语音实测](motion-check.md)
+
+设备侧时延取决于 CPU、温度和浏览器后台调度。移动端测试覆盖 390 像素触屏布局和 WebKit，无连接的实体手机可供本轮试听、散热及续航测试。
