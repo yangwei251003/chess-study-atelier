@@ -1,4 +1,5 @@
 import tracks from './music-tracks.json';
+import { Chess } from 'chess.js';
 
 const base = new URL(import.meta.env.BASE_URL, document.baseURI);
 const key = 'chess-atelier.audio.v1';
@@ -18,6 +19,94 @@ function savedSettings() {
 }
 
 export function createAudio(onChange) {
+  const voiceRoot = asset('voice/');
+  const voiceCache = window.caches?.open('atelier-voice:' + voiceRoot).catch(() => null);
+  let vocabulary, downloading, vocabularyReady;
+  async function readVoice(file, fresh = false, required = false) {
+    const url = new URL(file, voiceRoot).href,
+      cache = await voiceCache;
+    if (required && !cache) throw Error('浏览器未提供持久音频缓存');
+    const prior = await cache?.match(url);
+    if (prior && !fresh) return prior;
+    let response;
+    try {
+      response = await fetch(url, { cache: fresh ? 'no-cache' : 'default' });
+    } catch (error) {
+      if (prior) return prior;
+      throw error;
+    }
+    if (!response.ok) {
+      if (prior) return prior;
+      throw Error('未能下载棋室语音');
+    }
+    if (cache) {
+      try {
+        await cache.put(url, response.clone());
+      } catch (error) {
+        if (required) throw error;
+      }
+    }
+    return response;
+  }
+  function words() {
+    return (vocabulary ??= readVoice('notation.json', true)
+      .then((r) => r.json())
+      .catch((e) => {
+        vocabulary = undefined;
+        throw e;
+      }));
+  }
+  function warmWords() {
+    return (vocabularyReady ??= words()
+      .then((w) => readVoice(w.file))
+      .then(() => true)
+      .catch(() => {
+        vocabularyReady = undefined;
+        return false;
+      }));
+  }
+  async function pack() {
+    const [lib, bank] = await Promise.all([index(), words()]);
+    if (!lib) throw Error('语音目录未就绪');
+    return [
+      ...new Map(
+        [...lib.byId.values(), bank].map((c) => [c.file, { file: c.file, bytes: c.bytes || 0 }])
+      ).values()
+    ];
+  }
+  async function offlineInfo() {
+    const [items, cache] = await Promise.all([pack(), voiceCache]);
+    const keys = new Set(((await cache?.keys()) || []).map((k) => k.url));
+    const downloaded = items.filter((c) => keys.has(new URL(c.file, voiceRoot).href)).length;
+    return {
+      total: items.length,
+      bytes: items.reduce((n, c) => n + c.bytes, 0),
+      downloaded,
+      ready: downloaded === items.length
+    };
+  }
+  function prepareOffline(progress) {
+    if (downloading) return downloading;
+    downloading = (async () => {
+      await Promise.all([readVoice('index.json', true, true), readVoice('notation.json', true, true)]);
+      const items = await pack();
+      let cursor = 0,
+        done = 0;
+      progress?.(0, items.length);
+      async function worker() {
+        while (cursor < items.length) {
+          const item = items[cursor++];
+          await readVoice(item.file, false, true);
+          progress?.(++done, items.length);
+        }
+      }
+      await Promise.all(Array.from({ length: 4 }, worker));
+      return { files: items.length, bytes: items.reduce((n, c) => n + c.bytes, 0) };
+    })().finally(() => {
+      downloading = undefined;
+    });
+    return downloading;
+  }
   const saved = savedSettings(),
     selected = tracks.find((t) => t.id === saved.trackId) || tracks[0];
   const state = {
@@ -176,11 +265,13 @@ export function createAudio(onChange) {
   }
   function deviceVoice() {
     const voices = window.speechSynthesis?.getVoices() || [];
-    const mandarin = voices.filter((v) => /^zh[-_](CN|Hans)/i.test(v.lang) && /microsoft|微软/i.test(v.name));
+    const mandarin = voices.filter(
+      (v) => v.localService && /^zh[-_](CN|Hans)/i.test(v.lang) && /microsoft|微软/i.test(v.name)
+    );
     return mandarin.find((v) => /xiaoxiao|晓晓/i.test(v.name)) || mandarin[0];
   }
   function index() {
-    return (library ??= fetch(asset('voice/index.json'))
+    return (library ??= readVoice('index.json', true)
       .then(async (r) => {
         if (!r.ok) throw Error('Voice recordings unavailable');
         const lib = await r.json();
@@ -256,7 +347,7 @@ export function createAudio(onChange) {
     const ctx = audioContext();
     if (!ctx) throw Error('No audio context');
     if (bufferCache.has(file)) return bufferCache.get(file);
-    const item = fetch(asset('voice/' + file)).then(async (r) => {
+    const item = readVoice(file).then(async (r) => {
       if (!r.ok) throw Error('Voice file unavailable');
       return ctx.decodeAudioData(await r.arrayBuffer());
     });
@@ -321,8 +412,88 @@ export function createAudio(onChange) {
       synth.speak(utter);
     });
   }
-  async function speak(text, id) {
-    if (disposed || !state.voice || !(text || id)) return false;
+  async function fallbackLine(payload, token) {
+    if (!payload?.pv?.length) return false;
+    let game;
+    if (payload.fen) {
+      try {
+        game = new Chess(payload.fen);
+      } catch {
+        return false;
+      }
+    }
+    const groups = [];
+    for (const [i, m] of payload.pv.slice(0, 3).entries()) {
+      if (typeof m !== 'string' || !/^([a-h][1-8]){2}[qbnr]?$/.test(m)) break;
+      const from = m.slice(0, 2),
+        to = m.slice(2, 4),
+        promotion = m[4];
+      let move;
+      if (game) {
+        try {
+          move = game.move({ from, to, promotion });
+        } catch {
+          break;
+        }
+      }
+      const tokens = [['recommend', 'reply', 'continue'][i]];
+      if (move?.isKingsideCastle() || move?.isQueensideCastle()) {
+        tokens.push(move.isKingsideCastle() ? 'short' : 'long');
+      } else {
+        if (move) tokens.push('piece-' + move.piece);
+        tokens.push('from', from, move?.captured ? 'capture' : 'to', to);
+        if (move?.isEnPassant()) tokens.push('ep');
+        if (promotion) tokens.push('promote', 'piece-' + promotion);
+      }
+      if (game?.isCheckmate()) tokens.push('mate');
+      else if (game?.isCheck()) tokens.push('check');
+      groups.push(tokens);
+    }
+    if (!groups.length) return false;
+    const bank = await words(),
+      buffer = await decoded(bank.file);
+    if (token !== voiceToken || context.state !== 'running') return false;
+    state.voiceStatus = 'recorded';
+    notify();
+    return new Promise((resolve) => {
+      const nodes = [];
+      let when = context.currentTime + 0.018,
+        finished = false;
+      function finish(ok) {
+        if (finished) return;
+        finished = true;
+        for (const source of nodes) {
+          source.onended = null;
+          try {
+            source.stop();
+          } catch {}
+          source.disconnect();
+        }
+        endVoice = undefined;
+        resolve(ok);
+      }
+      endVoice = () => finish(false);
+      for (const group of groups) {
+        for (const token of group) {
+          const part = bank.tokens[token];
+          if (!part) {
+            finish(false);
+            return;
+          }
+          const node = context.createBufferSource();
+          node.buffer = buffer;
+          node.connect(context.destination);
+          nodes.push(node);
+          node.start(when, part[0], part[1]);
+          when += part[1] + 0.025;
+        }
+        when += 0.16;
+      }
+      nodes.at(-1).onended = () => finish(true);
+    });
+  }
+  async function speak(text, id, line) {
+    if (disposed || !state.voice || !(text || id || line?.pv?.length)) return false;
     stopVoice();
     const token = voiceToken,
       lib = await index();
@@ -337,12 +508,13 @@ export function createAudio(onChange) {
       if (clip) success = await recorded(clip, token).catch(() => false);
       if (!success && token === voiceToken) {
         const voice = deviceVoice();
-        if (voice) {
+        if (voice && (text || clip?.text)) {
           state.voiceStatus = 'device';
           notify();
           success = await native(text || clip?.text, voice);
         }
       }
+      if (!success && token === voiceToken && line) success = await fallbackLine(line, token);
     } catch {}
     if (token === voiceToken) {
       state.speaking = false;
@@ -356,7 +528,10 @@ export function createAudio(onChange) {
   queueMicrotask(() => {
     if (disposed) return;
     if (state.music) void playback();
-    if (state.voice) void index();
+    if (state.voice) {
+      void index();
+      void warmWords();
+    }
     notify();
   });
   return {
@@ -371,6 +546,11 @@ export function createAudio(onChange) {
     next,
     setVolume,
     speak,
+    speakLine(payload) {
+      return speak(payload?.explanation || '', undefined, payload);
+    },
+    offlineInfo,
+    prepareOffline,
     stopVoice,
     dispose() {
       disposed = true;

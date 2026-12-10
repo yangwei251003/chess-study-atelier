@@ -49,7 +49,7 @@ async def main():
     if len({row["id"] for row in items}) != len(items):
         raise ValueError("Each coaching clip needs its own ID")
     OUTPUT.mkdir(parents=True, exist_ok=True)
-    limit = asyncio.Semaphore(3)
+    limit = asyncio.Semaphore(6)
     async def render(row):
         src = row.get("spoken", row["text"]).strip()
         if not re.fullmatch(r"[a-z0-9-]+", row["id"]) or not src:
@@ -73,7 +73,8 @@ async def main():
                         pending.unlink(missing_ok=True)
                         if attempt == 2: raise
                         await asyncio.sleep(1.5 * (attempt + 1))
-            return {"id":row["id"], "text":row["text"], "file":filename, "seconds":duration}
+            return {"id":row["id"], "text":row["text"], "file":filename,
+                    "seconds":duration, "bytes":target.stat().st_size}
     clips = await asyncio.gather(*(render(row) for row in items))
     index = {"voice":VOICE, "rate":RATE, "pitch":"+0Hz", "clips":clips}
     pending = OUTPUT / "index.part.json"
