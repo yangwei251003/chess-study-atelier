@@ -144,12 +144,11 @@ export function loadNotation(raw) {
     if (all.length !== 1) throw Error("请每次导入一局 PGN。");
     const game = all[0];
     fen = new Chess(game.headers.get("FEN") || DEFAULT_POSITION).fen();
-    const white = game.headers.get("White"),
-      black = game.headers.get("Black");
-    title =
-      white && black
-        ? white + " － " + black
-        : game.headers.get("Event") || "我的棋谱";
+    const header = (name) => {
+      const value = game.headers.get(name)?.trim();
+      return value && !/^\?+$/.test(value) ? value : "";
+    };
+    const white = header("White"), black = header("Black");
     function descend(node, g, moves, notes) {
       if (moves.length > 900 || lines.length > 250)
         throw Error("此棋谱超出单局容量。");
@@ -175,6 +174,11 @@ export function loadNotation(raw) {
     descend(game.moves, new Chess(fen), [], []);
     if (!lines[0]?.moves.length)
       throw Error("没有读到可推演着法，请检查记谱。");
+    const players = white && black
+      ? white + " － " + black
+      : white ? "白方 " + white : black ? "黑方 " + black : "";
+    const opening = lines[0].moves.slice(0, 2).join(" ");
+    title = players || header("Event") || opening + " · " + new Date().toLocaleString("zh-CN", { hour12: false });
   }
   return {
     id: "import-" + crypto.randomUUID(),

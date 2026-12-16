@@ -171,12 +171,12 @@ export function reader(ctx) {
       '<div class="reader-heading"><div><div class="eyebrow"><i></i>' +
       esc(group[s.category]) +
       "<em></em>" +
-      esc(s.eco || s.topic || "棋局研读") +
+      esc(s.category === "import" ? (s.initial ? "FEN" : "PGN") : s.eco || s.topic || "棋局研读") +
       "</div><h1>" +
       esc(s.title) +
-      "</h1><p>" +
-      esc(s.en || s.subtitle || s.topic) +
-      "</p></div>" +
+      "</h1>" +
+      (s.category === "import" ? "" : "<p>" + esc(s.en || s.subtitle || s.topic) + "</p>") +
+      "</div>" +
       btn("library", "library", "课程目录", "outline directory") +
       '</div><div class="workgrid"><section class="boardcol"><div class="boardcard"><header class="boardhead"><span>' +
       ico("box", 15) +

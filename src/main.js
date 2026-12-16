@@ -243,7 +243,7 @@ function importBox() {
   const imports = read("imports", []);
   modal(
     "导入私人棋谱",
-    '<p>粘贴含变例、评注的单局 PGN，或从一个 FEN 局面开始。棋谱仅保存在这台设备。</p><textarea id="paste" rows="6" placeholder="1. e4 e5 (1... c5) 2. Nf3 或 FEN"></textarea><input type="file" id="pgn-file" accept=".pgn,.fen,.txt"><p id="import-err" role="alert"></p>' +
+    '<p>粘贴含变例、评注的单局 PGN，或从一个 FEN 局面开始。棋谱仅保存在这台设备。</p><label>棋谱名称（可选）<input id="import-title" maxlength="64" placeholder="留空按选手、赛事或首着命名"></label><textarea id="paste" rows="6" placeholder="1. e4 e5 (1... c5) 2. Nf3 或 FEN"></textarea><input type="file" id="pgn-file" accept=".pgn,.fen,.txt"><p id="import-err" role="alert"></p>' +
       btn("do-import", "upload", "打开棋盘", "dark") +
       imports
         .map(
@@ -512,6 +512,7 @@ async function click(e) {
     try {
       const s = loadNotation(el("paste").value),
         imports = read("imports", []);
+      s.title = el("import-title").value.trim() || s.title;
       save("imports", [s, ...imports]);
       studies.push(s);
       el("dialog").close();
