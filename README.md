@@ -54,3 +54,7 @@ npm run preview
 <img src="docs/media/mobile.png" width="310" alt="手机竖屏上的意大利开局、指导按钮与着法记录">
 
 </details>
+
+## 关键一着 · 间隔复习
+
+[学习计划](https://yangwei251003.github.io/chess-study-atelier/#plan) 根据已有错题和答对记录生成复习卡。背谱时偏离指定线会记为一次偏离，其他可行变例不等于坏棋。优先重练常错点，到期答对按 1、3、7、14、30 天排期。沿用课程事件存储，未新增云端配置。

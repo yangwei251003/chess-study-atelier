@@ -1,6 +1,7 @@
 import { el, esc, ico, btn, group } from "./ui";
 import { last, read, allEvents, record } from "./storage";
 import { Chess, play } from "./game";
+import { schedule, restoreCard } from "./recall";
 const symbols = { p: "♟", r: "♜", b: "♝", n: "♞", q: "♛", k: "♚" };
 function diagram(study) {
   let g = new Chess(study.fen);
@@ -231,11 +232,26 @@ export function planner(ctx) {
       today = dayKey(new Date()),
       date = dayAfter(c.start, day),
       items = tasks(c, day);
-    const mistakes = new Map();
-    for (const e of allEvents().filter((e) => e.kind === "mistake")) {
-      const fixed = last("done", "review|" + e.key);
-      if (!fixed || fixed.at < e.at || Date.now() - fixed.at >= 3 * 86400000)
-        mistakes.set(e.key, e.value);
+    const now = Date.now();
+    const cards = schedule(allEvents(), now).map(m=>restoreCard(m,ctx.find(m.study))).filter(Boolean);
+    const ready = cards.filter(m=>m.due<=now), later = cards.filter(m=>m.due>now);
+    function entry(m) {
+      const study = ctx.find(m.study);
+      const side = m.fen.split(" ")[1] === "w" ? "白" : "黑";
+      const next = m.due<=now ? "现在复习" : new Date(m.due).toLocaleString("zh-CN",{
+        month:"numeric",day:"numeric",hour:"2-digit",minute:"2-digit"
+      });
+      const similar=peer(study);
+      return `<div class="reviewitem recall">
+        <div class="recall-top">${diagram({fen:m.fen})}
+        <div><strong>${esc(study.title)}</strong><br>${esc(m.name)}
+        <small>${side}方走 · 第 ${Math.floor(m.trail.length/2)+1} 回合</small>
+        <small>偏离 ${m.misses} 次 · 连续回忆 ${m.streak} 次</small></div></div>
+        <button class="recall-go" data-recall="${esc(m.id)}">${m.due<=now?next:'提前练习 · '+next} →</button>
+        <details><summary>看两着的分歧</summary>
+          <p>上次走了 ${esc(m.playedSan)}，本线要求 <b>${esc(m.san)}</b>。${m.alternative?'上次的走法属于另一条谱线。':'这里只比较指定续着，不评定棋力。'}</p>
+          ${similar?' <button class="textbtn" data-review="'+esc(similar.id)+'">换一道相似题</button>':''}
+        </details></div>`
     }
     const marks = new Map();
     for (const e of allEvents().filter((e) => e.kind === "mark"))
@@ -310,29 +326,11 @@ export function planner(ctx) {
         })
         .join("") +
       '</section><aside class="card journal"><h2>待复习</h2>' +
-      [...mistakes.values()]
-        .reverse()
-        .slice(0, 24)
-        .map(
-          (m, i) =>
-            '<div class="reviewitem"><button data-error="' +
-            esc(m.study) +
-            '" data-fen="' +
-            esc(m.fen) +
-            '">' +
-            ico("repeat-2", 15) +
-            esc(ctx.find(m.study)?.title) +
-            "</button><small>实着 " +
-            esc(m.played) +
-            " · 重试原局面</small>" +
-            (peer(ctx.find(m.study))
-              ? '<button class="textbtn" data-review="' +
-                esc(peer(ctx.find(m.study)).id) +
-                '">换一道相似题</button>'
-              : "") +
-            "</div>",
-        )
-        .join("") +
+      `<div class="recall-list"><h3>关键一着 · ${ready.length} 局到期</h3>
+      <p>常错局面优先。到期答对后隔 1、3、7、14、30 天复习。提前答对不延后，走错立即重练。</p>
+      ${!cards.length && ctx.find("italian")?'<button class="recall-go" data-action="sample-recall">试练一着 · 意大利开局 →</button><p>白方走。试着巩固中心，偏离时会生成第一张卡。</p>':''}
+      ${ready.map(entry).join("")}
+      ${later.length?' <details class="later"><summary>已排期 · '+later.length+' 局</summary>'+later.map(entry).join("")+'</details>':''}</div>` +
       due
         .filter((e) => ctx.find(e.key))
         .map(
@@ -345,7 +343,7 @@ export function planner(ctx) {
             "</button>",
         )
         .join("") +
-      (!due.length && !mistakes.size
+      (!due.length && !cards.length
         ? "<p>标为待复习的课程和练错的局面会出现在这里。</p>"
         : "") +
       "</aside></div>";

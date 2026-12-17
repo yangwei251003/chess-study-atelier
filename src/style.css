@@ -1365,3 +1365,12 @@ textarea {
     transition: none !important;
   }
 }
+.recall-list{font-size:14px;line-height:1.6}
+.recall-list summary{cursor:pointer;padding:9px 0}
+.recall-top{display:flex;align-items:center;gap:14px;margin:8px 0;overflow-wrap:anywhere}
+.recall-top .mini{width:98px;flex:none;transform:none;box-shadow:none}
+.recall-top .mini i{font-size:11px;min-width:0}
+.recall-go{display:block;background:#254938;color:#fff9dc;width:100%;padding:12px;border-radius:9px;margin-top:12px}
+.recall-go:hover{background:#325947}
+.recall-notice{padding:8px 0;font-weight:bold}
+.recall-list .later{padding:10px 0;border-top:1px solid var(--line)}

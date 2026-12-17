@@ -20,6 +20,7 @@ import {
 import { read, save, last, record } from "./storage";
 import { el, esc, ico, btn, ib, toast, modal, group, safeLink } from "./ui";
 export function reader(ctx) {
+  let recall = null;
   let collapsed = false,
     lastDecision = null,
     drillEnd = false;
@@ -65,6 +66,7 @@ export function reader(ctx) {
   };
   function checkpoint() {
     return {
+      recall,
       id: s.id,
       line,
       p,
@@ -84,7 +86,9 @@ export function reader(ctx) {
   }
   const matched = () => {
     const seen = new Set();
-    return (idx.pos.get(key(g.fen())) || []).filter(
+    const branches = [...(idx.pos.get(key(g.fen())) || [])];
+    // The same move may belong to several lines until the fork.
+    return branches.sort((a,b)=>Number(b.l===line && b.p===p)-Number(a.l===line && a.p===p)).filter(
       (x) => !seen.has(x.m) && seen.add(x.m),
     );
   };
@@ -160,6 +164,7 @@ export function reader(ctx) {
     flipped = opts.flipped ?? false;
     anchor = opts.anchor || null;
     review = !!opts.review;
+    recall = opts.recall ?? null;
     markEnd = opts.markEnd || "";
     feedback = "";
     tab = "coach";
@@ -332,6 +337,8 @@ export function reader(ctx) {
           '<div class="threat"><span>威胁线路</span><b>f6</b>' +
           ico("arrow-right", 15) +
           "<b>e4</b></div>";
+      if (recall) h += '<div class="recall-notice">关键一着 · ' + esc(recall.name) +
+        '</div>' + btn("plan", "calendar-days", "回到复习卡", "outline");
       if (feedback)
         h += '<p class="feedback" role="status">' + esc(feedback) + "</p>";
       if (hint) {
@@ -632,6 +639,7 @@ export function reader(ctx) {
     return true;
   }
   function goto(n, l = line) {
+    recall = null;
     const old = [...trail],
       detached = mode === "free" || mode === "try";
     stop();
@@ -695,6 +703,7 @@ export function reader(ctx) {
     drillEnd = false;
     if (!anchor && m !== "read")
       anchor = { line, p, trail: [...trail], flipped };
+    recall = null;
     mode = m;
     review = m === "memorize";
     feedback =
@@ -785,7 +794,7 @@ export function reader(ctx) {
       why = idea();
     if (
       mode === "memorize" &&
-      m !== expected &&
+      expected && m !== expected &&
       !(s.category === "mate" && proven)
     ) {
       mistake(m, expected, why);
@@ -813,6 +822,8 @@ export function reader(ctx) {
       anchor = { p, line, trail: [...trail], flipped };
       mode = "try";
     }
+    const single = recall && mode==="memorize" &&
+      key(recall.fen)===key(g.fen()) && expected===recall.target;
     if (match) {
       line = match.l;
       p = match.p;
@@ -831,8 +842,16 @@ export function reader(ctx) {
       record(
         "done",
         "review|" + s.id + "|" + key(replay(s.fen, trail.slice(0, -1)).fen()),
-        { at: Date.now() },
+        { at: Date.now(), target: expected },
       );
+    if (single && okExercise) {
+      recall = null;
+      feedback = "已完成关键一着。已有错题卡的排期可在学习计划查看。";
+      store();
+      chrome();
+      toast(feedback);
+      return;
+    }
     if (outcome(g).end) {
       if (atExercise && okExercise) record("mark", s.id, "掌握");
       return;

@@ -1,6 +1,7 @@
 import "./style.css";
+import { schedule, restoreCard } from "./recall";
 import { createAudio } from "./audio";
-import { DEFAULT_POSITION, loadNotation, replay } from "./game";
+import { DEFAULT_POSITION, indexed, loadNotation, replay } from "./game";
 import { reader } from "./reader";
 import { library, planner } from "./library";
 import {
@@ -358,23 +359,21 @@ async function click(e) {
     openStudy(find(d.review), { p: 0, mode: "memorize", review: true });
     return;
   }
-  if (d.error) {
-    const m = allEvents()
-      .filter(
-        (e) =>
-          e.kind === "mistake" &&
-          e.value.study === d.error &&
-          e.value.fen === d.fen,
-      )
-      .at(-1)?.value;
-    if (m)
-      openStudy(find(m.study), {
-        line: m.line || 0,
-        trail: m.trail,
-        p: m.trail.length,
-        mode: "memorize",
-        review: true,
-      });
+  if (id === "sample-recall") {
+    const s = find("italian");
+    if (!s) return toast("请先加载意大利开局。");
+    const g = replay(s.fen, s.lines[0].moves.slice(0,6));
+    openStudy(s,{p:6, line:0, mode:"memorize", review:true,
+      recall:{fen:g.fen(),target:indexed(s).paths[0][6],name:s.lines[0].name}});
+    return;
+  }
+  if (d.recall) {
+    const item = schedule(allEvents()).find(m=>m.id===d.recall);
+    const study = item && find(item.study);
+    const card = restoreCard(item,study);
+    if (!card) return toast("局面已更新，请重新打开学习计划。");
+    openStudy(study, {line:card.line,trail:[...card.trail],p:card.trail.length,
+      mode:"memorize",review:true,recall:{fen:card.fen,target:card.target,name:card.name}});
     return;
   }
   if (d.cat) {
@@ -641,6 +640,7 @@ async function init() {
   }
   loading = false;
   if (!ready) resume();
+  if (location.hash === "#plan") plan.show();
   get("master-analysis")
     .then((data) => {
       master = data;
