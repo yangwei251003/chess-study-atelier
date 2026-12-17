@@ -33,6 +33,7 @@ let section = "reader",
   plan,
   audio,
   loading = true,
+  requested = location.hash === "#plan" ? "plan" : "",
   pending,
   studies = [],
   master = {};
@@ -332,6 +333,13 @@ async function click(e) {
   if (!b) return;
   const d = b.dataset,
     id = d.action;
+  if (navs.some(([route])=>route===id)) {
+    requested = id;
+    if (loading || pending) {
+      toast("正在读取棋谱，加载后自动打开所选页面。");
+      return;
+    }
+  }
   if (loading && !(id === "settings" || id === "close")) {
     toast("正在打开课程");
     return;
@@ -633,6 +641,8 @@ async function init() {
     await pending;
   } catch (err) {
     if (ready) {
+      pending = null;
+      if (requested === "plan") plan.show();
       toast("进阶专题下载中断，当前开局仍可练习。");
       return;
     }
@@ -640,7 +650,7 @@ async function init() {
   }
   loading = false;
   if (!ready) resume();
-  if (location.hash === "#plan") plan.show();
+  if (requested && requested !== "reader") navAction(requested);
   get("master-analysis")
     .then((data) => {
       master = data;
